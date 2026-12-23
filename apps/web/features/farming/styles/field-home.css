@@ -1,0 +1,261 @@
+.field-home {
+  max-width: 1480px;
+  margin: auto;
+  padding: clamp(14px, 2.4vw, 38px);
+  color: var(--ink);
+}
+.field-home header,
+.field-home header p,
+.field-home a,
+.field-home label,
+.field-choices button,
+.field-steps,
+.field-steps span {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.field-home header,
+.field-choices button {
+  justify-content: space-between;
+}
+.field-home header {
+  margin-bottom: 22px;
+}
+.field-home header p {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  font-weight: 650;
+  color: var(--accent-strong);
+  margin: 0 0 6px;
+}
+.field-home h1 {
+  font-size: clamp(24px, 3vw, 40px);
+  line-height: 1.35;
+  letter-spacing: -0.035em;
+  font-weight: 650;
+  margin: 0;
+}
+.field-home a,
+.field-home label {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--panel);
+  font-size: 14px;
+  padding: 11px 14px;
+  color: var(--ink);
+}
+.field-home a:hover,
+.field-home label:focus-within {
+  border-color: var(--accent);
+}
+.field-home a svg:first-child,
+.field-home label svg {
+  color: var(--accent-strong);
+}
+.field-grid {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: minmax(0, 1fr) minmax(315px, 30%);
+  height: clamp(490px, calc(100dvh - 275px), 860px);
+}
+.field-grid aside,
+.field-globe {
+  border-radius: 18px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  min-height: 0;
+  overflow: hidden;
+}
+.field-globe {
+  position: relative;
+}
+.field-home .field-globe .atlas-scene {
+  height: 100%;
+  border: none;
+}
+.field-globe > a {
+  position: absolute;
+  left: 16px;
+  top: 16px;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 8px 12px;
+}
+.field-home .atlas-scene-hint {
+  background: var(--panel);
+  color: var(--muted);
+  border: 1px solid var(--line);
+}
+.field-home .atlas-fallback-note {
+  display: none;
+}
+.field-home .atlas-fallback-region {
+  color: var(--agri-strong, var(--accent));
+  stroke: var(--panel);
+  stroke-width: 0.7px;
+}
+.field-home .atlas-fallback-region:hover,
+.field-home .atlas-fallback-region.is-selected {
+  color: var(--accent);
+  opacity: 0.65;
+}
+.field-grid aside {
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.field-home label {
+  background: var(--panel-2);
+  padding: 10px 12px;
+}
+.farm-process .field-home input[type="search"] {
+  padding: 0;
+  box-shadow: none;
+  min-width: 0;
+  flex: 1;
+  background: none;
+  border: 0;
+  outline: none;
+  color: inherit;
+}
+.field-choices {
+  overflow-y: scroll;
+  scrollbar-color: var(--line) transparent;
+  scrollbar-width: thin;
+  flex: 1;
+}
+.field-choices button {
+  padding: 11px 12px;
+  width: 100%;
+  color: inherit;
+  border-bottom: 1px solid var(--line);
+  font-size: 14px;
+  line-height: 1.65;
+  cursor: pointer;
+}
+.field-choices svg {
+  color: var(--muted);
+}
+.field-choices button:is(:focus-visible, :hover) {
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+  border-radius: 9px;
+}
+.field-steps {
+  justify-content: center;
+  margin: 18px auto;
+  gap: clamp(10px, 4vw, 70px);
+  font-size: 13px;
+  color: var(--muted);
+}
+.field-steps b {
+  display: grid;
+  place-items: center;
+  width: 23px;
+  height: 23px;
+  border-radius: 50%;
+  background: var(--panel-3);
+  font-size: 11px;
+}
+.field-steps span:first-child {
+  color: var(--accent-strong);
+}
+.field-steps span:first-child b {
+  background: var(--accent-soft);
+}
+@media (max-width: 820px) {
+  .field-grid {
+    grid-template-columns: 1fr;
+    height: auto;
+    gap: 12px;
+    grid-template-rows: clamp(330px, 52svh, 540px) auto;
+  }
+  .field-home header {
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+  }
+  .field-home header p {
+    letter-spacing: 0;
+    font-size: 10px;
+  }
+  .field-home a {
+    font-size: 12px;
+    padding: 8px;
+    gap: 6px;
+  }
+  .field-home header a svg:last-child,
+  .field-steps {
+    display: none;
+  }
+  .field-choices {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .field-choices button {
+    font-size: 13px;
+    padding: 12px 6px;
+  }
+  .field-home .atlas-scene-hint {
+    font-size: 10px;
+  }
+}
+
+.field-header-hint {
+  display: block;
+  margin-top: 7px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.65;
+}
+.field-choices button > span {
+  min-width: 0;
+  text-align: left;
+}
+.field-choices button small {
+  display: block;
+  margin-top: 1px;
+  color: var(--faint);
+  font-size: 9px;
+  line-height: 1.4;
+}
+.field-choices button.is-selected {
+  margin: 3px 0;
+  padding: 10px 12px;
+  border: 1px solid var(--accent-line);
+  border-radius: 9px;
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+}
+.field-choices button.is-selected small { color: var(--accent-strong); }
+.home-region-confirm {
+  margin: 0 0 8px;
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.55;
+}
+.farm-process .field-home .home-ai-preview-actions button {
+  display: inline-flex;
+  flex: 1 1 auto;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 10px;
+  border: 1px solid var(--accent);
+  border-radius: 8px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-size: 11px;
+  font-weight: 650;
+}
+.home-region-empty {
+  display: grid;
+  justify-items: start;
+  gap: 7px;
+  border-color: var(--line);
+}
+.home-region-empty > svg { color: var(--accent-strong); }
+.home-region-empty > strong { color: var(--ink-strong); font-size: 13px; }
+.home-region-empty > p { margin: 0; color: var(--muted); font-size: 11px; line-height: 1.6; }

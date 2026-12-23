@@ -1,0 +1,229 @@
+.farm-process {
+  .btn,
+  button {
+    white-space: normal;
+    height: auto;
+  }
+  .btn {
+    min-height: 44px;
+  }
+  .crop-card {
+    height: auto;
+  }
+  .crop-card svg {
+    width: auto;
+    height: auto;
+  }
+  .crop-photo {
+    aspect-ratio: 1;
+    object-fit: contain;
+    height: auto;
+    border-radius: 6px;
+  }
+  .crop-card {
+    padding: 12px;
+    min-height: 216px;
+    gap: 12px;
+  }
+  .crop-card-art .crop-art {
+    width: 136px;
+    height: 136px;
+  }
+  .crop-card-art {
+    flex-shrink: 0;
+    height: 136px;
+  }
+  .crop-card-body {
+    display: grid;
+    gap: 4px;
+    width: 100%;
+  }
+  .crop-card-body strong {
+    overflow-wrap: anywhere;
+  }
+  .crop-card.is-selected {
+    background: var(--secondary);
+    border: 2px solid var(--primary);
+    padding: 11px;
+  }
+  .crop-card:focus-visible {
+    outline: 3px solid var(--ring);
+    outline-offset: 3px;
+  }
+  .crop-check {
+    background: var(--primary);
+    color: var(--primary-foreground);
+  }
+  @media (max-width: 640px) {
+    .crop-card {
+      min-height: 192px;
+      padding: 10px;
+    }
+    .crop-card.is-selected {
+      padding: 9px;
+    }
+    .crop-card-art {
+      height: 112px;
+    }
+    .crop-card-art .crop-art {
+      width: 112px;
+      height: 112px;
+    }
+  }
+  .brand-tagline {
+    display: none;
+  }
+  .display {
+    font-family: var(--font-display);
+  }
+  .page-title,
+  .results-title {
+    font-size: 40px;
+  }
+  .setup-section {
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .setup-progress {
+    background: transparent;
+    border: 0;
+    border-bottom: 1px solid var(--border);
+    border-radius: 0;
+  }
+  .climate-card {
+    border: 0;
+    border-bottom: 1px solid var(--border);
+    background: transparent;
+    box-shadow: none;
+    border-radius: 0;
+    padding-inline: 0;
+  }
+  .detail-main > section,
+  .scenario-editor,
+  .evidence-card {
+    border: 0;
+    border-bottom: 1px solid var(--border);
+    border-radius: 0;
+    box-shadow: none;
+    background: transparent;
+  }
+  .scenario-editor {
+    padding-inline: 0;
+  }
+  .story-scene {
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+  .story-layout {
+    gap: 0;
+  }
+  .story-controls {
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+  .draw-map-column {
+    padding: 0;
+  }
+  .field-map {
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+  .draw-layout {
+    min-height: 620px;
+  }
+  .draw-keyboard-hint,
+  .scene-hint {
+    display: none;
+  }
+  .plan-crop-card {
+    background: transparent;
+    border-radius: 0;
+  }
+  .card-note {
+    border-radius: 0;
+  }
+  .metric-topline,
+  .metric-sub,
+  .window-dates,
+  .source-chip,
+  .rotation-label,
+  .mini-heading,
+  .scenario-season,
+  .scenario-warning,
+  .market-facts dd,
+  .source-facts dd,
+  .control-label {
+    font-size: 12px;
+  }
+  .card-note,
+  .note-item,
+  .scenario-select,
+  .comparison-table,
+  .comparison-table thead th,
+  .comparison-table tbody th,
+  .compare-sequence li,
+  .compare-muted,
+  .compare-checks li,
+  .source-card > p {
+    font-size: 13px;
+  }
+  .rotation-card-head {
+    flex-wrap: wrap;
+  }
+  .rotation-card-head .timing-badge {
+    font-size: 11px;
+  }
+  .topbar {
+    background: var(--background);
+  }
+  .icon-link {
+    flex-shrink: 0;
+  }
+  .lang-toggle {
+    flex-shrink: 0;
+  }
+  .topbar-inner {
+    gap: 8px;
+  }
+  .topbar-left {
+    gap: 8px;
+  }
+  .brand-region {
+    color: var(--accent);
+  }
+  @media (max-width: 640px) {
+    .page-title,
+    .results-title {
+      font-size: 30px;
+    }
+    .topbar-inner {
+      padding-inline: 8px;
+    }
+    .brand-word {
+      font-size: 16px;
+    }
+    .brand-mark {
+      width: 30px;
+      height: 30px;
+    }
+    .lang-btn {
+      padding-inline: 8px;
+    }
+    .story-scene--2d {
+      height: auto;
+    }
+    .scene-overlay-bottom {
+      bottom: 8px;
+    }
+    .setup-actions {
+      margin-inline: 0;
+    }
+  }
+}
+

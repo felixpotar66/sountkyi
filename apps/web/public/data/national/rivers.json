@@ -1,0 +1,412 @@
+{
+  "day": "2026-12-20",
+  "url": "https://www.moezala.gov.mm/sites/default/files/Daily%20Waterlevel%20Forecast(20-12-2026)-E_1.pdf",
+  "source": "https://www.moezala.gov.mm/en/forecast/136004",
+  "stations": [
+    {
+      "region": "kachin",
+      "river": "Ayeyarwady",
+      "station": "Myitkyina",
+      "observed": 241,
+      "change": -6,
+      "forecast": 237,
+      "minimum": null
+    },
+    {
+      "region": "kachin",
+      "river": "Ayeyarwady",
+      "station": "Bhamo",
+      "observed": null,
+      "change": null,
+      "forecast": 386,
+      "minimum": null
+    },
+    {
+      "region": "kachin",
+      "river": "Ayeyarwady",
+      "station": "Shwegu",
+      "observed": 213,
+      "change": -4,
+      "forecast": 208,
+      "minimum": null
+    },
+    {
+      "region": "sagaing",
+      "river": "Ayeyarwady",
+      "station": "Katha",
+      "observed": 333,
+      "change": 0,
+      "forecast": 331,
+      "minimum": null
+    },
+    {
+      "region": "mandalay",
+      "river": "Ayeyarwady",
+      "station": "Thabeikkyin",
+      "observed": 334,
+      "change": 9,
+      "forecast": 339,
+      "minimum": null
+    },
+    {
+      "region": "mandalay",
+      "river": "Ayeyarwady",
+      "station": "Mandalay",
+      "observed": 295,
+      "change": -1,
+      "forecast": 300,
+      "minimum": 360
+    },
+    {
+      "region": "sagaing",
+      "river": "Ayeyarwady",
+      "station": "Sagaing",
+      "observed": 237,
+      "change": 0,
+      "forecast": 242,
+      "minimum": 170
+    },
+    {
+      "region": "sagaing",
+      "river": "Ayeyarwady",
+      "station": "Myinmu",
+      "observed": 285,
+      "change": -2,
+      "forecast": 288,
+      "minimum": null
+    },
+    {
+      "region": "magway",
+      "river": "Ayeyarwady",
+      "station": "Pakokku",
+      "observed": 1276,
+      "change": -1,
+      "forecast": 1274,
+      "minimum": null
+    },
+    {
+      "region": "mandalay",
+      "river": "Ayeyarwady",
+      "station": "Nyaung Oo",
+      "observed": 1202,
+      "change": -4,
+      "forecast": 1200,
+      "minimum": 1020
+    },
+    {
+      "region": "magway",
+      "river": "Ayeyarwady",
+      "station": "Chauk",
+      "observed": 510,
+      "change": -2,
+      "forecast": 507,
+      "minimum": 275
+    },
+    {
+      "region": "magway",
+      "river": "Ayeyarwady",
+      "station": "Minbu",
+      "observed": 572,
+      "change": -2,
+      "forecast": 568,
+      "minimum": 410
+    },
+    {
+      "region": "magway",
+      "river": "Ayeyarwady",
+      "station": "Magway",
+      "observed": 578,
+      "change": -4,
+      "forecast": 574,
+      "minimum": 410
+    },
+    {
+      "region": "magway",
+      "river": "Ayeyarwady",
+      "station": "Aunglan",
+      "observed": 1356,
+      "change": 0,
+      "forecast": 1354,
+      "minimum": null
+    },
+    {
+      "region": "bago",
+      "river": "Ayeyarwady",
+      "station": "Pyay",
+      "observed": 1833,
+      "change": 0,
+      "forecast": 1831,
+      "minimum": null
+    },
+    {
+      "region": "bago",
+      "river": "Ayeyarwady",
+      "station": "Seiktha",
+      "observed": 286,
+      "change": -3,
+      "forecast": 283,
+      "minimum": null
+    },
+    {
+      "region": "ayeyarwady",
+      "river": "Ayeyarwady",
+      "station": "Hinthada",
+      "observed": 517,
+      "change": -2,
+      "forecast": 515,
+      "minimum": null
+    },
+    {
+      "region": "ayeyarwady",
+      "river": "Ayeyarwady",
+      "station": "Zalun",
+      "observed": 364,
+      "change": -2,
+      "forecast": 362,
+      "minimum": null
+    },
+    {
+      "region": "shan",
+      "river": "Dokehtawady",
+      "station": "Hsipaw",
+      "observed": 109,
+      "change": -2,
+      "forecast": 107,
+      "minimum": null
+    },
+    {
+      "region": "mandalay",
+      "river": "Dokehtawady",
+      "station": "Shwesaryan",
+      "observed": 120,
+      "change": -29,
+      "forecast": 115,
+      "minimum": null
+    },
+    {
+      "region": "mandalay",
+      "river": "Dokehtawady",
+      "station": "Myitnge",
+      "observed": 224,
+      "change": 0,
+      "forecast": 214,
+      "minimum": null
+    },
+    {
+      "region": "sagaing",
+      "river": "Chindwin",
+      "station": "Hkamti",
+      "observed": 233,
+      "change": -1,
+      "forecast": 232,
+      "minimum": null
+    },
+    {
+      "region": "sagaing",
+      "river": "Chindwin",
+      "station": "Homalin",
+      "observed": 2129,
+      "change": -3,
+      "forecast": 2127,
+      "minimum": null
+    },
+    {
+      "region": "sagaing",
+      "river": "Chindwin",
+      "station": "Phaung Pyin",
+      "observed": 482,
+      "change": -2,
+      "forecast": 481,
+      "minimum": null
+    },
+    {
+      "region": "sagaing",
+      "river": "Chindwin",
+      "station": "Mawlaik",
+      "observed": 314,
+      "change": -2,
+      "forecast": 313,
+      "minimum": null
+    },
+    {
+      "region": "sagaing",
+      "river": "Chindwin",
+      "station": "Kalewa",
+      "observed": 341,
+      "change": -2,
+      "forecast": 340,
+      "minimum": null
+    },
+    {
+      "region": "sagaing",
+      "river": "Chindwin",
+      "station": "Minkin",
+      "observed": 344,
+      "change": -4,
+      "forecast": 342,
+      "minimum": null
+    },
+    {
+      "region": "sagaing",
+      "river": "Chindwin",
+      "station": "Kani",
+      "observed": null,
+      "change": null,
+      "forecast": 240,
+      "minimum": null
+    },
+    {
+      "region": "sagaing",
+      "river": "Chindwin",
+      "station": "Monywa",
+      "observed": 164,
+      "change": -1,
+      "forecast": 163,
+      "minimum": 100
+    },
+    {
+      "region": "sagaing",
+      "river": "Myittha",
+      "station": "Kalay",
+      "observed": 324,
+      "change": -1,
+      "forecast": 323,
+      "minimum": null
+    },
+    {
+      "region": "kayin",
+      "river": "Thanlwin",
+      "station": "Hpa-an",
+      "observed": 303,
+      "change": -4,
+      "forecast": 298,
+      "minimum": null
+    },
+    {
+      "region": "bago",
+      "river": "Sittoung",
+      "station": "Toungoo",
+      "observed": 196,
+      "change": 1,
+      "forecast": 198,
+      "minimum": null
+    },
+    {
+      "region": "bago",
+      "river": "Sittoung",
+      "station": "Madauk",
+      "observed": 655,
+      "change": -2,
+      "forecast": 654,
+      "minimum": null
+    },
+    {
+      "region": "bago",
+      "river": "Shwegyin",
+      "station": "Shwegyin",
+      "observed": 386,
+      "change": 0,
+      "forecast": 385,
+      "minimum": null
+    },
+    {
+      "region": "bago",
+      "river": "Bago",
+      "station": "Zaungtu",
+      "observed": 153,
+      "change": 0,
+      "forecast": 151,
+      "minimum": null
+    },
+    {
+      "region": "bago",
+      "river": "Bago",
+      "station": "Bago",
+      "observed": 180,
+      "change": 15,
+      "forecast": 190,
+      "minimum": null
+    },
+    {
+      "region": "ayeyarwady",
+      "river": "Ngawun",
+      "station": "Ngathaingchaung",
+      "observed": 409,
+      "change": -5,
+      "forecast": 404,
+      "minimum": null
+    },
+    {
+      "region": "ayeyarwady",
+      "river": "Ngawun",
+      "station": "Thabaung",
+      "observed": 211,
+      "change": -8,
+      "forecast": 204,
+      "minimum": null
+    },
+    {
+      "region": "ayeyarwady",
+      "river": "Ngawun",
+      "station": "Pathein",
+      "observed": 143,
+      "change": 30,
+      "forecast": 173,
+      "minimum": null
+    },
+    {
+      "region": "ayeyarwady",
+      "river": "Toe",
+      "station": "Maubin",
+      "observed": 374,
+      "change": -29,
+      "forecast": 354,
+      "minimum": null
+    },
+    {
+      "region": "mon",
+      "river": "Bilin",
+      "station": "Bilin",
+      "observed": 470,
+      "change": -1,
+      "forecast": 468,
+      "minimum": null
+    },
+    {
+      "region": "kayin",
+      "river": "Thaungyin",
+      "station": "Myawady",
+      "observed": 421,
+      "change": -2,
+      "forecast": 418,
+      "minimum": null
+    },
+    {
+      "region": "kachin",
+      "river": "Nanyin",
+      "station": "Moenyin",
+      "observed": 125,
+      "change": 0,
+      "forecast": 125,
+      "minimum": null
+    },
+    {
+      "region": "kachin",
+      "river": "Nanyin",
+      "station": "Moekaung",
+      "observed": 338,
+      "change": 0,
+      "forecast": 338,
+      "minimum": null
+    },
+    {
+      "region": "kachin",
+      "river": "Nankaung",
+      "station": "Moekaung",
+      "observed": 319,
+      "change": 0,
+      "forecast": 319,
+      "minimum": null
+    }
+  ]
+}

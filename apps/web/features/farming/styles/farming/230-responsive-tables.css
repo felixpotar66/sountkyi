@@ -1,0 +1,18 @@
+/* Dense tables / charts: keep intentional horizontal scrolling inside the
+   component instead of the page; leave min-width on the tables themselves. */
+.farm-process .table-scroll {
+  max-width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+}
+.farm-process .comparison-wrap,
+.farm-process .chart-data,
+.farm-process .climate-chart-panel,
+.farm-process .rain-chart,
+.farm-process .crop-market .market-chart,
+.farm-process .crop-market .market-chart > article {
+  max-width: 100%;
+  min-width: 0;
+}
+

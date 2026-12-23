@@ -1,0 +1,21 @@
+{
+  "name": "sountkyi",
+  "private": true,
+  "version": "0.1.0",
+  "description": "SountKyi \u2014 Earth Intelligence for Myanmar. National crop, pest, yield and hazard prediction platform for agriculture and disaster management.",
+  "packageManager": "pnpm@10.34.10",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:web": "pnpm --filter @sountkyi/web dev",
+    "build": "pnpm --filter @sountkyi/web build",
+    "start": "pnpm --filter @sountkyi/web start",
+    "lint": "pnpm --filter @sountkyi/web lint",
+    "typecheck": "pnpm --filter @sountkyi/web typecheck",
+    "test": "node scripts/test.mjs",
+    "demo": "node scripts/demo.mjs",
+    "api": "node scripts/api.mjs"
+  }
+}

@@ -1,0 +1,175 @@
+/* Results readability for farmers */
+.farm-process .climate-grid {
+  align-items: start;
+}
+.farm-process .climate-metrics {
+  align-content: start;
+}
+.farm-process .climate-metric {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  height: auto;
+  min-height: 0;
+  padding: 18px;
+}
+.farm-process .climate-metric .metric-value {
+  font-size: 44px;
+  line-height: 1.05;
+}
+.farm-process .metric-topline {
+  font-size: 15px !important;
+  font-weight: 700;
+}
+.farm-process .metric-sub,
+.farm-process .climate-metric p,
+.farm-process .climate-metric span {
+  font-size: 14px !important;
+  line-height: 1.5;
+}
+.farm-process .fine-print,
+.farm-process .climate-source-row,
+.farm-process .imerg-details,
+.farm-process .results-cycle-note {
+  font-size: 13.5px;
+  line-height: 1.55;
+}
+.farm-process .results-meta .pill,
+.farm-process .priority-tag {
+  font-size: 14px;
+  padding: 6px 12px;
+}
+.farm-process .rotation-card [class*="tag--timing"].tag {
+  display: none;
+}
+.farm-process .rotation-card .crop-art,
+.farm-process .rotation-card img {
+  width: 84px;
+  height: 84px;
+  border-radius: 14px;
+  object-fit: cover;
+}
+.farm-process .rotation-card .window-dates,
+.farm-process .rotation-card .window-row {
+  font-size: 15px !important;
+}
+.farm-process .rotation-card .card-note,
+.farm-process .rotation-card .note-item {
+  font-size: 15px !important;
+  line-height: 1.55;
+  border-radius: 14px;
+  padding: 12px;
+}
+.farm-process .rotation-card .rotation-label,
+.farm-process .rotation-card .mini-heading {
+  font-size: 13px !important;
+  letter-spacing: 0.04em;
+}
+.farm-process .rotation-card-head h3 {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.soil-card {
+  margin: 1.5rem 0;
+  padding: 1.25rem;
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  background: var(--card);
+  color: var(--card-foreground);
+}
+.soil-card__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+}
+.soil-card__head h2 {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+.soil-card__refresh {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.4rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font-size: 0.85rem;
+}
+.soil-card__refresh:disabled {
+  opacity: 0.5;
+}
+.soil-card__note {
+  margin: 0.5rem 0 1rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.6rem;
+  background: var(--panel-3);
+  font-size: 0.9rem;
+}
+.soil-card__muted {
+  color: var(--muted-foreground);
+  font-size: 0.9rem;
+  margin: 0.5rem 0;
+}
+.soil-card__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+.soil-stat {
+  padding: 0.85rem;
+  border-radius: 0.75rem;
+  background: var(--secondary);
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+.soil-stat span {
+  font-size: 0.85rem;
+  color: var(--muted-foreground);
+}
+.soil-stat strong {
+  font-size: 1.5rem;
+}
+.soil-stat--high {
+  background: color-mix(in oklab, var(--destructive) 15%, var(--card));
+}
+.soil-stat--moderate {
+  background: color-mix(in oklab, var(--accent) 60%, var(--card));
+}
+.soil-card__advice {
+  margin-top: 1rem;
+}
+.soil-card__advice h3 {
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+}
+.soil-card__advice ul {
+  list-style: disc;
+  padding-left: 1.25rem;
+  display: grid;
+  gap: 0.35rem;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+.soil-card__source {
+  margin-top: 1rem;
+  font-size: 0.8rem;
+  color: var(--muted-foreground);
+}
+.soil-card__source a {
+  text-decoration: underline;
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+}
+@media (max-width: 720px) {
+  .soil-card__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+

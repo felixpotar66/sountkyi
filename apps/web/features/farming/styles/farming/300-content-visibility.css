@@ -1,0 +1,10 @@
+/* Long result/rotation pages: skip layout+paint for offscreen blocks. The
+ * `auto` intrinsic size remembers the real height once a block is rendered. */
+.farm-process .farm-card,
+.farm-process .detail-notes,
+.farm-process .calendar-card,
+.farm-process .timing-card {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 240px;
+}
+

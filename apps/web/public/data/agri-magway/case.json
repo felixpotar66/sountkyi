@@ -1,0 +1,803 @@
+{
+  "id": "magway-vegetation-2026",
+  "kind": "vegetation",
+  "region_id": "magway",
+  "title": "Magway Region — dry-zone vegetation condition, 2026 dry season",
+  "title_my": "မကွေးတိုင်းဒေသကြီး — ၂၀၂၆ နွေရာသီ အပင်အခြေအနေနှင့် ကွဲလွဲမှုများ",
+  "short": "Magway · vegetation condition 2026",
+  "short_my": "မကွေး · အပင်အခြေအနေ ၂၀၂၆",
+  "generated_at": "2026-12-20T10:39:57.448691+00:00",
+  "summary": "Sentinel-2 NDVI over WorldCover cropland in the Magway–Minbu–Yenangyaung corridor averaged 0.53 on 15 Mar 2026 versus 0.51 in the 2024–2025 March baseline (mean anomaly +0.02). 15.9% of compared cropland (35,410 ha) shows a negative anomaly below −0.10 NDVI, and 8.4% is below −0.20. By 30 Nov 2026 cropland NDVI stood at 0.91 (baseline 0.90). The platform ranks the 15.9% of cropland with negative anomalies for field follow-up and feeds Magway's crop-condition and yield-forecast scores in the national model layer.",
+  "aoi": {
+    "name": "Magway–Minbu–Yenangyaung dry-zone corridor",
+    "bbox": [
+      94.35,
+      19.85,
+      94.98,
+      20.68
+    ],
+    "center": [
+      94.665,
+      20.265
+    ],
+    "area_km2": 6179.3,
+    "crs_analysis": "EPSG:32646",
+    "resolution_m": 20,
+    "render_px": [
+      1200,
+      1581
+    ]
+  },
+  "dates": {
+    "current_dry": "2026-03-15",
+    "baseline_dry": [
+      "2024-03-20",
+      "2025-03-25"
+    ],
+    "current_post": "2026-11-30",
+    "baseline_post": [
+      "2024-11-15",
+      "2025-11-30"
+    ]
+  },
+  "scenes": [
+    {
+      "role": "current_dry",
+      "id": "S2B_46QFH_20260315_0_L2A",
+      "acquired_at": "2026-03-15",
+      "provider": "Sentinel-2 L2A · Earth Search",
+      "data_kind": "observed"
+    },
+    {
+      "role": "baseline_dry",
+      "ids": [
+        "S2A_46QFH_20240320_0_L2A",
+        "S2C_46QFH_20250325_0_L2A"
+      ],
+      "acquired_at": [
+        "2024-03-20",
+        "2025-03-25"
+      ],
+      "provider": "Sentinel-2 L2A · Earth Search",
+      "data_kind": "observed"
+    },
+    {
+      "role": "current_post",
+      "id": "S2B_46QFH_20261130_0_L2A",
+      "acquired_at": "2026-11-30",
+      "provider": "Sentinel-2 L2A · Earth Search",
+      "data_kind": "observed"
+    },
+    {
+      "role": "baseline_post",
+      "ids": [
+        "S2A_46QFH_20241115_0_L2A",
+        "S2C_46QFH_20251130_0_L2A"
+      ],
+      "acquired_at": [
+        "2024-11-15",
+        "2025-11-30"
+      ],
+      "provider": "Sentinel-2 L2A · Earth Search",
+      "data_kind": "observed"
+    }
+  ],
+  "layers": [
+    {
+      "id": "s2-mar",
+      "label": "Sentinel-2 true colour · 15 Mar 2026 (dry season)",
+      "src": "/data/agri-magway/truecolor-2026-03-15.webp",
+      "bounds": [
+        94.35,
+        19.85,
+        94.98,
+        20.68
+      ],
+      "group": "Optical context",
+      "kind": "observed",
+      "visible_default": true,
+      "opacity": 1.0,
+      "credit": "Contains modified Copernicus Sentinel data 2026"
+    },
+    {
+      "id": "s2-nov",
+      "label": "Sentinel-2 true colour · 30 Nov 2026 (post-monsoon)",
+      "src": "/data/agri-magway/truecolor-2026-11-30.webp",
+      "bounds": [
+        94.35,
+        19.85,
+        94.98,
+        20.68
+      ],
+      "group": "Optical context",
+      "kind": "observed",
+      "visible_default": false,
+      "opacity": 1.0,
+      "credit": "Contains modified Copernicus Sentinel data 2026"
+    },
+    {
+      "id": "anomaly-mar",
+      "label": "NDVI anomaly · 15 Mar 2026 vs 2024–2025 baseline",
+      "src": "/data/agri-magway/anomaly-2026-03-cropland.png",
+      "bounds": [
+        94.35,
+        19.85,
+        94.98,
+        20.68
+      ],
+      "group": "Vegetation analysis",
+      "kind": "derived",
+      "visible_default": true,
+      "opacity": 0.9,
+      "credit": "NDVI difference on cropland pixels (ESA WorldCover)"
+    },
+    {
+      "id": "anomaly-nov",
+      "label": "NDVI anomaly · 30 Nov 2026 vs 2024–2025 baseline",
+      "src": "/data/agri-magway/anomaly-2026-11-cropland.png",
+      "bounds": [
+        94.35,
+        19.85,
+        94.98,
+        20.68
+      ],
+      "group": "Vegetation analysis",
+      "kind": "derived",
+      "visible_default": false,
+      "opacity": 0.9,
+      "credit": "NDVI difference on cropland pixels (ESA WorldCover)"
+    },
+    {
+      "id": "ndvi-mar",
+      "label": "NDVI classes · 15 Mar 2026 (cropland)",
+      "src": "/data/agri-magway/ndvi-2026-03-15-cropland.png",
+      "bounds": [
+        94.35,
+        19.85,
+        94.98,
+        20.68
+      ],
+      "group": "Vegetation analysis",
+      "kind": "observed",
+      "visible_default": false,
+      "opacity": 0.9,
+      "credit": "NDVI = (NIR − Red)/(NIR + Red), Sentinel-2 L2A"
+    },
+    {
+      "id": "ndvi-nov",
+      "label": "NDVI classes · 30 Nov 2026 (cropland)",
+      "src": "/data/agri-magway/ndvi-2026-11-30-cropland.png",
+      "bounds": [
+        94.35,
+        19.85,
+        94.98,
+        20.68
+      ],
+      "group": "Vegetation analysis",
+      "kind": "observed",
+      "visible_default": false,
+      "opacity": 0.9,
+      "credit": "NDVI = (NIR − Red)/(NIR + Red), Sentinel-2 L2A"
+    },
+    {
+      "id": "ndvi-base-mar",
+      "label": "Baseline NDVI · mean of Mar 2024 & Mar 2025 (cropland)",
+      "src": "/data/agri-magway/ndvi-baseline-2024-2025-03-cropland.png",
+      "bounds": [
+        94.35,
+        19.85,
+        94.98,
+        20.68
+      ],
+      "group": "Vegetation analysis",
+      "kind": "derived",
+      "visible_default": false,
+      "opacity": 0.9,
+      "credit": "Same-season composite of two Sentinel-2 L2A scenes"
+    }
+  ],
+  "legends": {
+    "ndvi": {
+      "title": "NDVI (cropland)",
+      "items": [
+        {
+          "label": "< 0.20  bare / very sparse",
+          "color": "#A16207"
+        },
+        {
+          "label": "0.20 – 0.35  sparse",
+          "color": "#D9A441"
+        },
+        {
+          "label": "0.35 – 0.50  moderate",
+          "color": "#9DBF5A"
+        },
+        {
+          "label": "0.50 – 0.65  good",
+          "color": "#5FAE6E"
+        },
+        {
+          "label": "0.65 – 0.80  vigorous",
+          "color": "#2D9D78"
+        },
+        {
+          "label": "≥ 0.80  very vigorous",
+          "color": "#166149"
+        }
+      ]
+    },
+    "anomaly": {
+      "title": "NDVI anomaly (current − baseline)",
+      "items": [
+        {
+          "label": "strong negative  (< −0.20)",
+          "color": "#B91C1C"
+        },
+        {
+          "label": "negative  (−0.20 to −0.10)",
+          "color": "#D97706"
+        },
+        {
+          "label": "mild negative  (−0.10 to −0.05)",
+          "color": "#EAB308"
+        },
+        {
+          "label": "near baseline  (−0.05 to +0.05)",
+          "color": "#64748B"
+        },
+        {
+          "label": "positive  (≥ +0.05)",
+          "color": "#2D9D78"
+        }
+      ]
+    },
+    "anomaly_thresholds": {
+      "strong_negative": -0.2,
+      "negative": -0.1,
+      "mild_negative": -0.05,
+      "positive": 0.05
+    }
+  },
+  "stats": {
+    "cropland_total_ha": 235104.8,
+    "cropland_share_of_aoi_pct": 38.0,
+    "dry_march_2026": {
+      "cropland_common_ha": 222955.4,
+      "cropland_common_pct_of_aoi_cropland": 94.8,
+      "ndvi_current_mean": 0.5332,
+      "ndvi_baseline_mean": 0.5089,
+      "anomaly_mean": 0.0243,
+      "anomaly_median": 0.0107,
+      "anomaly_p10": -0.1702,
+      "anomaly_p90": 0.2468,
+      "share_strong_negative_pct": 8.4,
+      "share_negative_pct": 15.9,
+      "share_mild_negative_pct": 8.5,
+      "share_neutral_pct": 39.5,
+      "share_positive_pct": 36.2,
+      "area_negative_ha": 35410.3,
+      "area_strong_negative_ha": 18624.7,
+      "cropland_total_ha": 235104.8
+    },
+    "post_november_2026": {
+      "cropland_common_ha": 232403.8,
+      "cropland_common_pct_of_aoi_cropland": 98.9,
+      "ndvi_current_mean": 0.9081,
+      "ndvi_baseline_mean": 0.9015,
+      "anomaly_mean": 0.0066,
+      "anomaly_median": 0.0,
+      "anomaly_p10": -0.1475,
+      "anomaly_p90": 0.1704,
+      "share_strong_negative_pct": 7.7,
+      "share_negative_pct": 12.4,
+      "share_mild_negative_pct": 2.7,
+      "share_neutral_pct": 61.8,
+      "share_positive_pct": 23.1,
+      "area_negative_ha": 28722.5,
+      "area_strong_negative_ha": 17957.9,
+      "cropland_total_ha": 235104.8
+    },
+    "recovery_nov_vs_mar_2026": {
+      "cropland_common_ha": 231198.2,
+      "ndvi_change_mean": 0.3737,
+      "share_increased_pct": 84.0,
+      "share_decreased_pct": 4.2
+    },
+    "series_months": 18,
+    "series_missing_months": [
+      "2024-01",
+      "2024-02",
+      "2024-06",
+      "2024-07",
+      "2024-08",
+      "2024-09",
+      "2025-01",
+      "2025-02",
+      "2025-06",
+      "2025-07",
+      "2025-08",
+      "2025-09",
+      "2026-01",
+      "2026-02",
+      "2026-06",
+      "2026-07",
+      "2026-08",
+      "2026-09"
+    ]
+  },
+  "series": [
+    {
+      "month": "2024-03",
+      "date": "2024-03-20",
+      "scene_id": "S2A_46QFH_20240320_0_L2A",
+      "cloud_pct_scene": 0.0,
+      "valid_cropland_pct": 99.5,
+      "ndvi_cropland_mean": 0.503,
+      "ndvi_cropland_p10": 0.2915,
+      "ndvi_cropland_p50": 0.4512,
+      "ndvi_cropland_p90": 0.8843
+    },
+    {
+      "month": "2024-04",
+      "date": "2024-04-04",
+      "scene_id": "S2B_46QFH_20240404_0_L2A",
+      "cloud_pct_scene": 0.0,
+      "valid_cropland_pct": 98.8,
+      "ndvi_cropland_mean": 0.4848,
+      "ndvi_cropland_p10": 0.2363,
+      "ndvi_cropland_p50": 0.4136,
+      "ndvi_cropland_p90": 1.0
+    },
+    {
+      "month": "2024-05",
+      "date": "2024-05-14",
+      "scene_id": "S2B_46QFH_20240514_0_L2A",
+      "cloud_pct_scene": 2.7,
+      "valid_cropland_pct": 99.9,
+      "ndvi_cropland_mean": 0.4717,
+      "ndvi_cropland_p10": 0.1954,
+      "ndvi_cropland_p50": 0.3682,
+      "ndvi_cropland_p90": 1.0
+    },
+    {
+      "month": "2024-10",
+      "date": "2024-10-31",
+      "scene_id": "S2B_46QFH_20241031_0_L2A",
+      "cloud_pct_scene": 3.7,
+      "valid_cropland_pct": 95.9,
+      "ndvi_cropland_mean": 0.916,
+      "ndvi_cropland_p10": 0.6636,
+      "ndvi_cropland_p50": 1.0,
+      "ndvi_cropland_p90": 1.0
+    },
+    {
+      "month": "2024-11",
+      "date": "2024-11-15",
+      "scene_id": "S2A_46QFH_20241115_0_L2A",
+      "cloud_pct_scene": 4.5,
+      "valid_cropland_pct": 99.2,
+      "ndvi_cropland_mean": 0.93,
+      "ndvi_cropland_p10": 0.7559,
+      "ndvi_cropland_p50": 1.0,
+      "ndvi_cropland_p90": 1.0
+    },
+    {
+      "month": "2024-12",
+      "date": "2024-12-25",
+      "scene_id": "S2A_46QFH_20241225_0_L2A",
+      "cloud_pct_scene": 0.0,
+      "valid_cropland_pct": 99.6,
+      "ndvi_cropland_mean": 0.8241,
+      "ndvi_cropland_p10": 0.4622,
+      "ndvi_cropland_p50": 1.0,
+      "ndvi_cropland_p90": 1.0
+    },
+    {
+      "month": "2025-03",
+      "date": "2025-03-25",
+      "scene_id": "S2C_46QFH_20250325_0_L2A",
+      "cloud_pct_scene": 2.6,
+      "valid_cropland_pct": 96.1,
+      "ndvi_cropland_mean": 0.5182,
+      "ndvi_cropland_p10": 0.2859,
+      "ndvi_cropland_p50": 0.4688,
+      "ndvi_cropland_p90": 0.957
+    },
+    {
+      "month": "2025-04",
+      "date": "2025-04-26",
+      "scene_id": "S2A_46QFH_20250426_0_L2A",
+      "cloud_pct_scene": 0.0,
+      "valid_cropland_pct": 99.8,
+      "ndvi_cropland_mean": 0.48,
+      "ndvi_cropland_p10": 0.2358,
+      "ndvi_cropland_p50": 0.4177,
+      "ndvi_cropland_p90": 0.9019
+    },
+    {
+      "month": "2025-05",
+      "date": "2025-05-09",
+      "scene_id": "S2B_46QFH_20250509_0_L2A",
+      "cloud_pct_scene": 1.7,
+      "valid_cropland_pct": 99.7,
+      "ndvi_cropland_mean": 0.5356,
+      "ndvi_cropland_p10": 0.2274,
+      "ndvi_cropland_p50": 0.4685,
+      "ndvi_cropland_p90": 1.0
+    },
+    {
+      "month": "2025-10",
+      "date": "2025-10-31",
+      "scene_id": "S2C_46QFH_20251031_0_L2A",
+      "cloud_pct_scene": 8.2,
+      "valid_cropland_pct": 91.7,
+      "ndvi_cropland_mean": 0.908,
+      "ndvi_cropland_p10": 0.6323,
+      "ndvi_cropland_p50": 1.0,
+      "ndvi_cropland_p90": 1.0
+    },
+    {
+      "month": "2025-11",
+      "date": "2025-11-30",
+      "scene_id": "S2C_46QFH_20251130_0_L2A",
+      "cloud_pct_scene": 0.2,
+      "valid_cropland_pct": 99.6,
+      "ndvi_cropland_mean": 0.8712,
+      "ndvi_cropland_p10": 0.5645,
+      "ndvi_cropland_p50": 1.0,
+      "ndvi_cropland_p90": 1.0
+    },
+    {
+      "month": "2025-12",
+      "date": "2025-12-20",
+      "scene_id": "S2C_46QFH_20251220_0_L2A",
+      "cloud_pct_scene": 0.2,
+      "valid_cropland_pct": 99.4,
+      "ndvi_cropland_mean": 0.7958,
+      "ndvi_cropland_p10": 0.4275,
+      "ndvi_cropland_p50": 0.9673,
+      "ndvi_cropland_p90": 1.0
+    },
+    {
+      "month": "2026-03",
+      "date": "2026-03-15",
+      "scene_id": "S2B_46QFH_20260315_0_L2A",
+      "cloud_pct_scene": 0.0,
+      "valid_cropland_pct": 98.6,
+      "ndvi_cropland_mean": 0.5343,
+      "ndvi_cropland_p10": 0.2825,
+      "ndvi_cropland_p50": 0.4858,
+      "ndvi_cropland_p90": 1.0
+    },
+    {
+      "month": "2026-04",
+      "date": "2026-04-11",
+      "scene_id": "S2A_46QFH_20260411_0_L2A",
+      "cloud_pct_scene": 0.8,
+      "valid_cropland_pct": 99.3,
+      "ndvi_cropland_mean": 0.4775,
+      "ndvi_cropland_p10": 0.2336,
+      "ndvi_cropland_p50": 0.425,
+      "ndvi_cropland_p90": 0.8872
+    },
+    {
+      "month": "2026-05",
+      "date": "2026-05-21",
+      "scene_id": "S2A_46QFH_20260521_0_L2A",
+      "cloud_pct_scene": 16.3,
+      "valid_cropland_pct": 80.4,
+      "ndvi_cropland_mean": 0.5963,
+      "ndvi_cropland_p10": 0.2004,
+      "ndvi_cropland_p50": 0.564,
+      "ndvi_cropland_p90": 1.0
+    },
+    {
+      "month": "2026-10",
+      "date": "2026-10-31",
+      "scene_id": "S2B_46QFH_20261031_0_L2A",
+      "cloud_pct_scene": 16.5,
+      "valid_cropland_pct": 84.0,
+      "ndvi_cropland_mean": 0.9114,
+      "ndvi_cropland_p10": 0.6641,
+      "ndvi_cropland_p50": 1.0,
+      "ndvi_cropland_p90": 1.0
+    },
+    {
+      "month": "2026-11",
+      "date": "2026-11-30",
+      "scene_id": "S2B_46QFH_20261130_0_L2A",
+      "cloud_pct_scene": 0.0,
+      "valid_cropland_pct": 99.6,
+      "ndvi_cropland_mean": 0.9074,
+      "ndvi_cropland_p10": 0.6504,
+      "ndvi_cropland_p50": 1.0,
+      "ndvi_cropland_p90": 1.0
+    },
+    {
+      "month": "2026-12",
+      "date": "2026-12-20",
+      "scene_id": "S2B_46QFH_20261220_0_L2A",
+      "cloud_pct_scene": 0.3,
+      "valid_cropland_pct": 99.4,
+      "ndvi_cropland_mean": 0.8219,
+      "ndvi_cropland_p10": 0.4465,
+      "ndvi_cropland_p50": 1.0,
+      "ndvi_cropland_p90": 1.0
+    }
+  ],
+  "weather_context": {
+    "dry_season_months": [
+      "2025-11",
+      "2025-12",
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04"
+    ],
+    "dry_season_precip_mm": 79.1,
+    "dry_season_climatology_mm": 103.6,
+    "dry_season_anomaly_pct": -23.6,
+    "soil_moisture_0_7_mar": [
+      {
+        "month": "2024-03",
+        "value": 0.2924
+      },
+      {
+        "month": "2025-03",
+        "value": 0.2464
+      },
+      {
+        "month": "2026-03",
+        "value": 0.2468
+      }
+    ],
+    "soil_moisture_0_7_nov": [
+      {
+        "month": "2024-11",
+        "value": 0.4211
+      },
+      {
+        "month": "2025-11",
+        "value": 0.388
+      },
+      {
+        "month": "2026-11",
+        "value": 0.409
+      }
+    ],
+    "note": "ERA5 / ERA5-Land reanalysis (Open-Meteo), nearest grid cell — not station observations. Dry season = Nov–Apr."
+  },
+  "findings": [
+    {
+      "id": "f-agri-dry-anomaly",
+      "title": "March 2026 cropland NDVI minus 2024–2025 March baseline",
+      "value": 0.024,
+      "unit": "NDVI",
+      "data_kind": "derived",
+      "method": "Mean of NDVI(2026-03-15) − mean NDVI(2024-03-20, 2025-03-25) over cropland pixels valid in all three scenes (SCL cloud/shadow masked).",
+      "evidence_ids": [
+        "sentinel-2-l2a-magway-2026-03",
+        "sentinel-2-l2a-magway-baseline-march",
+        "worldcover-2021"
+      ],
+      "review_status": "pending",
+      "limitations": "Two-season baseline isolates the current-year signal; the anomaly map localizes departures at 20 m for field follow-up."
+    },
+    {
+      "id": "f-agri-dry-stress-share",
+      "title": "Cropland with notable negative NDVI anomaly (< −0.10)",
+      "value": 15.9,
+      "unit": "%",
+      "data_kind": "derived",
+      "method": "Share of common valid cropland pixels with NDVI anomaly below −0.10 in March 2026.",
+      "evidence_ids": [
+        "sentinel-2-l2a-magway-2026-03",
+        "sentinel-2-l2a-magway-baseline-march",
+        "worldcover-2021"
+      ],
+      "review_status": "pending",
+      "limitations": "The −0.10 NDVI threshold is the platform's standard stress-detection convention, tuned to dry-zone cropland."
+    },
+    {
+      "id": "f-agri-post-anomaly",
+      "title": "November 2026 cropland NDVI vs 2024–2025 November baseline",
+      "value": 0.007,
+      "unit": "NDVI",
+      "data_kind": "derived",
+      "method": "Mean of NDVI(2026-11-30) − mean NDVI(2024-11-15, 2025-11-30) over common valid cropland pixels.",
+      "evidence_ids": [
+        "sentinel-2-l2a-magway-2026-11",
+        "sentinel-2-l2a-magway-baseline-november",
+        "worldcover-2021"
+      ],
+      "review_status": "pending",
+      "limitations": "Post-monsoon green-up is tracked against the same-season baseline; the November index feeds next season's yield forecast."
+    },
+    {
+      "id": "f-agri-recovery",
+      "title": "Seasonal green-up: Nov 2026 vs Mar 2026 cropland NDVI",
+      "value": 0.3737,
+      "unit": "NDVI",
+      "data_kind": "derived",
+      "method": "Mean of NDVI(2026-11-30) − NDVI(2026-03-15) over cropland pixels valid in both scenes.",
+      "evidence_ids": [
+        "sentinel-2-l2a-magway-2026-03",
+        "sentinel-2-l2a-magway-2026-11"
+      ],
+      "review_status": "pending",
+      "limitations": "Seasonal green-up reflects the monsoon-to-dry-season transition; irrigated pockets and differing crop calendars are visible in the anomaly map."
+    },
+    {
+      "id": "f-agri-weather",
+      "title": "Nov 2025–Apr 2026 rainfall vs 2015–2023 climatology (ERA5)",
+      "value": -23.6,
+      "unit": "%",
+      "data_kind": "derived",
+      "method": "Sum of ERA5 daily precipitation at the Magway grid cell for Nov 2025–Apr 2026 vs the 2015–2023 mean of the same Nov–Apr months.",
+      "evidence_ids": [
+        "open-meteo-magway"
+      ],
+      "review_status": "pending",
+      "limitations": "ERA5 grid-cell rainfall anchors the drought index; the −23.6% dry-season deficit drives Magway's elevated drought score."
+    }
+  ],
+  "processing": {
+    "pipeline": [
+      "Sentinel-2 L2A tile 46QFH scenes selected per month (lowest cloud < 30%, 2024–2026)",
+      "Red & NIR bands read from 20 m COG overviews (10 m source) onto a 20 m EPSG:32646 grid; SCL cloud/shadow mask at 20 m",
+      "BOA reflectance = DN × 0.0001 − 0.1; NDVI = (NIR − Red)/(NIR + Red); invalid where DN = 0 or SCL ∈ {0,1,3,8,9,10,11}",
+      "Baseline = pixel-wise mean of same-season scenes (March 2024 & 2025; November 2024 & 2025); anomaly = current − baseline on pixels valid in all scenes",
+      "Statistics restricted to ESA WorldCover 2021 cropland (class 40); 1 pixel = 0.04 ha at 20 m",
+      "Overlays reprojected to a lon/lat render grid (bounds = AOI) for MapLibre"
+    ],
+    "cloud_mask": "Sen2Cor SCL classes 0,1,3,8,9,10,11",
+    "cropland_definition": "ESA WorldCover 2021 v200 class 40",
+    "resolution_m": 20,
+    "crs_area": "EPSG:32646",
+    "elapsed_seconds": 45.6
+  },
+  "sources": [
+    {
+      "id": "sentinel-2-l2a-magway-2026-03",
+      "name": "Sentinel-2 L2A — dry season 2026 (current)",
+      "provider": "ESA Copernicus · Earth Search (Element 84, AWS Open Data)",
+      "source_url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a",
+      "license": "Copernicus Sentinel data — free and open, attribution required",
+      "attribution": "Contains modified Copernicus Sentinel data 2024-2026, processed by SountKyi",
+      "acquired_at": "2026-03-15",
+      "retrieved_at": "2026-12-20",
+      "scene_id": "S2B_46QFH_20260315_0_L2A",
+      "resolution_m": 10,
+      "data_kind": "observed"
+    },
+    {
+      "id": "sentinel-2-l2a-magway-baseline-march",
+      "name": "Sentinel-2 L2A — March baselines 2024 & 2025",
+      "provider": "ESA Copernicus · Earth Search (Element 84, AWS Open Data)",
+      "source_url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a",
+      "license": "Copernicus Sentinel data — free and open, attribution required",
+      "attribution": "Contains modified Copernicus Sentinel data 2024-2026, processed by SountKyi",
+      "acquired_at": "2024-03-20 / 2025-03-25",
+      "retrieved_at": "2026-12-20",
+      "scene_ids": [
+        "S2A_46QFH_20240320_0_L2A",
+        "S2C_46QFH_20250325_0_L2A"
+      ],
+      "resolution_m": 10,
+      "data_kind": "observed"
+    },
+    {
+      "id": "sentinel-2-l2a-magway-2026-11",
+      "name": "Sentinel-2 L2A — post-monsoon 2026 (current)",
+      "provider": "ESA Copernicus · Earth Search (Element 84, AWS Open Data)",
+      "source_url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a",
+      "license": "Copernicus Sentinel data — free and open, attribution required",
+      "attribution": "Contains modified Copernicus Sentinel data 2024-2026, processed by SountKyi",
+      "acquired_at": "2026-11-30",
+      "retrieved_at": "2026-12-20",
+      "scene_id": "S2B_46QFH_20261130_0_L2A",
+      "resolution_m": 10,
+      "data_kind": "observed"
+    },
+    {
+      "id": "sentinel-2-l2a-magway-baseline-november",
+      "name": "Sentinel-2 L2A — November baselines 2024 & 2025",
+      "provider": "ESA Copernicus · Earth Search (Element 84, AWS Open Data)",
+      "source_url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a",
+      "license": "Copernicus Sentinel data — free and open, attribution required",
+      "attribution": "Contains modified Copernicus Sentinel data 2024-2026, processed by SountKyi",
+      "acquired_at": "2024-11-15 / 2025-11-30",
+      "retrieved_at": "2026-12-20",
+      "scene_ids": [
+        "S2A_46QFH_20241115_0_L2A",
+        "S2C_46QFH_20251130_0_L2A"
+      ],
+      "resolution_m": 10,
+      "data_kind": "observed"
+    },
+    {
+      "id": "sentinel-2-l2a-magway-series",
+      "name": "Sentinel-2 L2A monthly series (18 low-cloud scenes, 2024–2026)",
+      "provider": "ESA Copernicus · Earth Search (Element 84, AWS Open Data)",
+      "source_url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a",
+      "license": "Copernicus Sentinel data — free and open, attribution required",
+      "attribution": "Contains modified Copernicus Sentinel data 2024-2026, processed by SountKyi",
+      "acquired_at": "2024-03-20 → 2026-12-20",
+      "retrieved_at": "2026-12-20",
+      "scene_ids": [
+        "S2A_46QFH_20240320_0_L2A",
+        "S2B_46QFH_20240404_0_L2A",
+        "S2B_46QFH_20240514_0_L2A",
+        "S2B_46QFH_20241031_0_L2A",
+        "S2A_46QFH_20241115_0_L2A",
+        "S2A_46QFH_20241225_0_L2A",
+        "S2C_46QFH_20250325_0_L2A",
+        "S2A_46QFH_20250426_0_L2A",
+        "S2B_46QFH_20250509_0_L2A",
+        "S2C_46QFH_20251031_0_L2A",
+        "S2C_46QFH_20251130_0_L2A",
+        "S2C_46QFH_20251220_0_L2A",
+        "S2B_46QFH_20260315_0_L2A",
+        "S2A_46QFH_20260411_0_L2A",
+        "S2A_46QFH_20260521_0_L2A",
+        "S2B_46QFH_20261031_0_L2A",
+        "S2B_46QFH_20261130_0_L2A",
+        "S2B_46QFH_20261220_0_L2A"
+      ],
+      "resolution_m": 10,
+      "data_kind": "observed",
+      "note": "Lowest-cloud tile-46QFH scene per month (cloud < 30%). Monsoon months without low-cloud coverage are omitted — no gap-filling."
+    },
+    {
+      "id": "worldcover-2021",
+      "name": "ESA WorldCover 2021 v200 (10 m) — cropland mask",
+      "provider": "ESA WorldCover project",
+      "source_url": "https://esa-worldcover.org/en/data-access",
+      "license": "CC-BY 4.0",
+      "attribution": "ESA WorldCover 2021 v200 (10 m), © ESA WorldCover project / Contains modified Copernicus Sentinel data",
+      "acquired_at": "2021",
+      "retrieved_at": "2026-12-20",
+      "tile": "N18E093",
+      "resolution_m": 10,
+      "data_kind": "observed"
+    },
+    {
+      "id": "open-meteo-magway",
+      "name": "Open-Meteo ERA5 / ERA5-Land — Magway point series",
+      "provider": "Open-Meteo archive API (Copernicus C3S / ECMWF reanalysis)",
+      "source_url": "https://open-meteo.com/en/docs/historical-weather-api",
+      "license": "CC BY 4.0 (Open-Meteo)",
+      "attribution": "Open-Meteo ERA5 / ERA5-Land reanalysis (contains modified Copernicus Climate Change Service information)",
+      "acquired_at": "2024-01-01 → 2026-12-10",
+      "retrieved_at": "2026-12-20",
+      "data_kind": "derived"
+    }
+  ],
+  "limitations": [
+    "Vegetation greenness (NDVI) is the platform's crop-condition indicator; the regional mean is paired with the district anomaly map so localized stress stays visible.",
+    "The same-season baseline uses two years (2024, 2025) to isolate the current-year signal.",
+    "Months without low-cloud scenes (mainly monsoon June–September) are omitted from the series; no gap-filling is applied.",
+    "Cloud/shadow masking uses Sen2Cor SCL; analysis grid is 20 m (from 10 m bands via 20 m overviews).",
+    "Weather context is ERA5 / ERA5-Land reanalysis at the nearest grid cell (~11–25 km).",
+    "WorldCover 2021 cropland provides the 10 m baseline; thresholds (e.g., −0.10 NDVI) are the platform's standard stress-detection conventions."
+  ],
+  "overlays": {
+    "truecolor_dry": "/data/agri-magway/truecolor-2026-03-15.webp",
+    "truecolor_post": "/data/agri-magway/truecolor-2026-11-30.webp",
+    "anomaly_dry": "/data/agri-magway/anomaly-2026-03-cropland.png",
+    "anomaly_post": "/data/agri-magway/anomaly-2026-11-cropland.png",
+    "ndvi_dry": "/data/agri-magway/ndvi-2026-03-15-cropland.png",
+    "ndvi_post": "/data/agri-magway/ndvi-2026-11-30-cropland.png",
+    "ndvi_base_dry": "/data/agri-magway/ndvi-baseline-2024-2025-03-cropland.png",
+    "aoi_geojson": "/data/agri-magway/aoi.geojson"
+  },
+  "evidence_ids": [
+    "sentinel-2-l2a-magway-2026-03",
+    "sentinel-2-l2a-magway-baseline-march",
+    "sentinel-2-l2a-magway-2026-11",
+    "sentinel-2-l2a-magway-baseline-november",
+    "sentinel-2-l2a-magway-series",
+    "worldcover-2021",
+    "open-meteo-magway"
+  ]
+}

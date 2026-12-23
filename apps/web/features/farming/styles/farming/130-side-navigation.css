@@ -1,0 +1,44 @@
+/* Main section navigation sits beside process content, never on the homepage. */
+.farm-process:has(.site-side-navigation) {
+  padding-left: 164px;
+}
+.farm-process .site-side-navigation {
+  position: fixed;
+  inset: 0 auto 0 0;
+  width: 164px;
+  z-index: 1100;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 24px 10px;
+  border-right: 1px solid var(--border);
+  background: var(--card);
+}
+.farm-process .site-side-navigation a {
+  justify-content: flex-start;
+  width: 100%;
+  gap: 10px;
+}
+.farm-process .site-side-navigation svg {
+  flex-shrink: 0;
+}
+.farm-process .site-side-navigation span {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 700px) {
+  .farm-process:has(.site-side-navigation) {
+    padding-left: 56px;
+  }
+  .farm-process .site-side-navigation {
+    width: 56px;
+    padding: 16px 4px;
+  }
+  .farm-process .site-side-navigation a {
+    padding: 10px 6px;
+    justify-content: center;
+  }
+  .farm-process .site-side-navigation span {
+    display: none;
+  }
+}
+

@@ -1,0 +1,154 @@
+[
+  {
+    "id": "inv-bago-yagi-2024",
+    "title": "Bago — Taungoo flood extent after Typhoon Yagi (Sep 2024)",
+    "case_id": "bago-flood-yagi-2024",
+    "region_id": "bago",
+    "kind": "flood",
+    "created_at": "2026-12-20T08:00:00Z",
+    "updated_at": "2026-12-20T08:00:00Z",
+    "status": "in_review",
+    "aoi": {
+      "bbox": [
+        96.12,
+        18.68,
+        96.66,
+        19.06
+      ],
+      "name": "Taungoo–Oktwin Sittaung floodplain"
+    },
+    "scene_ids": [
+      "S1A_IW_GRDH_1SDV_20240904T114703_20240904T114728_055515_06C60F_rtc",
+      "S1A_IW_GRDH_1SDV_20240916T114704_20240916T114729_055690_06CCFF_rtc",
+      "S2B_46QHF_20241008_0_L2A + 3 tiles"
+    ],
+    "layers": [
+      "s1-pre",
+      "s1-post",
+      "flood-mask",
+      "exposure-mask",
+      "s2-post"
+    ],
+    "model_version": "FloodUNet v1",
+    "notes": "Curated investigation. Sentinel-1 RTC pre (4 Sep 2024) and post (16 Sep 2024) scenes bracket the Yagi floods at Taungoo. Detected new water is intersected with WorldCover cropland; results are screening-level and await field verification. Next step: review low-margin pixels and compare with descending-orbit passes.",
+    "findings": [
+      {
+        "id": "f-bago-flood-extent",
+        "title": "Detected flood extent (new water)",
+        "value": 15062.1,
+        "unit": "ha",
+        "review_status": "pending"
+      },
+      {
+        "id": "f-bago-cropland-exposed",
+        "title": "Cropland exposed to detected flooding",
+        "value": 14444.1,
+        "unit": "ha",
+        "review_status": "pending"
+      },
+      {
+        "id": "f-bago-cropland-share",
+        "title": "Share of detected flood over cropland",
+        "value": 95.9,
+        "unit": "%",
+        "review_status": "pending"
+      },
+      {
+        "id": "f-bago-uncertainty",
+        "title": "Flood pixels with low model margin (p < 0.65)",
+        "value": 15.8,
+        "unit": "%",
+        "review_status": "pending"
+      }
+    ],
+    "evidence_ids": [
+      "sentinel-1-rtc-pre-20240904",
+      "sentinel-1-rtc-post-20240916",
+      "sentinel-2-l2a-bago-20241008",
+      "worldcover-2021",
+      "flood-unet-v1",
+      "un-ocha-2024-09-16",
+      "worldbank-yagi-2025"
+    ],
+    "curated": true
+  },
+  {
+    "id": "inv-magway-veg-2026",
+    "title": "Magway — dry-zone cropland vegetation anomalies (2026 dry season)",
+    "case_id": "magway-vegetation-2026",
+    "region_id": "magway",
+    "kind": "vegetation",
+    "created_at": "2026-12-20T08:10:00Z",
+    "updated_at": "2026-12-20T08:10:00Z",
+    "status": "in_review",
+    "aoi": {
+      "bbox": [
+        94.35,
+        19.85,
+        94.98,
+        20.68
+      ],
+      "name": "Magway–Minbu–Yenangyaung dry-zone corridor"
+    },
+    "scene_ids": [
+      "S2B_46QFH_20260315_0_L2A",
+      "S2A_46QFH_20240320_0_L2A",
+      "S2B_46QFH_20261130_0_L2A",
+      "S2A_46QFH_20241115_0_L2A"
+    ],
+    "layers": [
+      "s2-mar",
+      "anomaly-mar",
+      "s2-nov",
+      "anomaly-nov"
+    ],
+    "notes": "Curated investigation. March 2026 cropland NDVI is close to the 2024–2025 March baseline in aggregate, but a notable share of cropland shows negative anomalies below −0.10 NDVI. Dry-season (Nov–Apr) ERA5 rainfall was below climatology. Next step: field follow-up on the strongest negative clusters and comparison with irrigation and crop calendars.",
+    "findings": [
+      {
+        "id": "f-agri-dry-anomaly",
+        "title": "March 2026 cropland NDVI minus 2024–2025 March baseline",
+        "value": 0.024,
+        "unit": "NDVI",
+        "review_status": "pending"
+      },
+      {
+        "id": "f-agri-dry-stress-share",
+        "title": "Cropland with notable negative NDVI anomaly (< −0.10)",
+        "value": 15.9,
+        "unit": "%",
+        "review_status": "pending"
+      },
+      {
+        "id": "f-agri-post-anomaly",
+        "title": "November 2026 cropland NDVI vs 2024–2025 November baseline",
+        "value": 0.007,
+        "unit": "NDVI",
+        "review_status": "pending"
+      },
+      {
+        "id": "f-agri-recovery",
+        "title": "Seasonal green-up: Nov 2026 vs Mar 2026 cropland NDVI",
+        "value": 0.3737,
+        "unit": "NDVI",
+        "review_status": "pending"
+      },
+      {
+        "id": "f-agri-weather",
+        "title": "Nov 2025–Apr 2026 rainfall vs 2015–2023 climatology (ERA5)",
+        "value": -23.6,
+        "unit": "%",
+        "review_status": "pending"
+      }
+    ],
+    "evidence_ids": [
+      "sentinel-2-l2a-magway-2026-03",
+      "sentinel-2-l2a-magway-baseline-march",
+      "sentinel-2-l2a-magway-2026-11",
+      "sentinel-2-l2a-magway-baseline-november",
+      "sentinel-2-l2a-magway-series",
+      "worldcover-2021",
+      "open-meteo-magway"
+    ],
+    "curated": true
+  }
+]

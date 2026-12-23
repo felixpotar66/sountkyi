@@ -1,0 +1,944 @@
+.farm-process .setup-page {
+  background: var(--background);
+}
+.farm-process .setup-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 26px;
+}
+.farm-process .setup-top .lead {
+  font-size: 15.5px;
+  max-width: 74ch;
+}
+.farm-process .setup-top .btn {
+  flex: none;
+}
+.farm-process .setup-progress {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0;
+  padding: 14px 16px 19px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--card);
+  overflow: hidden;
+}
+.farm-process .setup-progress-step {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 2px 16px;
+  color: var(--muted-foreground);
+}
+.farm-process .setup-progress-step:first-child {
+  padding-left: 2px;
+}
+.farm-process .setup-progress-step.is-current {
+  color: var(--primary);
+}
+.farm-process .progress-index {
+  width: 34px;
+  height: 34px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  border: 1px solid var(--input);
+  background: var(--background);
+  color: var(--muted-foreground);
+  font-size: 13px;
+  font-weight: 700;
+}
+.farm-process .setup-progress-step.is-current .progress-index {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: var(--accent-ink);
+}
+.farm-process .setup-progress-step.is-done .progress-index {
+  background: var(--secondary);
+  border-color: var(--border);
+  color: var(--primary);
+}
+.farm-process .setup-progress-step strong {
+  display: block;
+  font-size: 13.5px;
+  line-height: 1.35;
+}
+.farm-process .setup-progress-step > div > span {
+  display: block;
+  font-size: 10.5px;
+  color: var(--muted-foreground);
+}
+.farm-process .progress-track {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  bottom: 0;
+  height: 3px;
+  background: var(--panel-3);
+}
+.farm-process .progress-track span {
+  display: block;
+  height: 100%;
+  background: var(--primary);
+  transition: width 260ms ease;
+}
+.farm-process .setup-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 340px;
+  gap: 26px;
+  align-items: start;
+  margin-top: 22px;
+}
+.farm-process .setup-form {
+  min-width: 0;
+}
+.farm-process .setup-section {
+  padding: 28px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--card);
+  box-shadow: var(--farm-shadow);
+}
+.farm-process .setup-section-heading {
+  display: grid;
+  grid-template-columns: 34px 1fr;
+  gap: 12px;
+  align-items: start;
+}
+.farm-process .setup-section-number {
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  background: var(--secondary);
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 800;
+  margin-top: 2px;
+}
+.farm-process .setup-section-heading h2 {
+  font-size: 22px;
+  line-height: 1.35;
+}
+.farm-process .setup-section-heading p {
+  color: var(--muted-foreground);
+  font-size: 13.5px;
+  line-height: 1.6;
+  margin-top: 3px;
+}
+.farm-process .setup-section-heading--compact h2 {
+  font-size: 18px;
+}
+.farm-process .crop-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 11px;
+  margin-top: 20px;
+}
+.farm-process .crop-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  min-height: 166px;
+  padding: 12px 10px 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--card);
+  color: var(--foreground);
+  text-align: center;
+  transition:
+    border-color 150ms ease,
+    background 150ms ease,
+    transform 150ms ease,
+    box-shadow 150ms ease;
+}
+.farm-process .crop-card:hover {
+  border-color: var(--border);
+  background: var(--card);
+  transform: translateY(-2px);
+}
+.farm-process .crop-card.is-selected {
+  border-color: var(--primary);
+  background: var(--card);
+  box-shadow: var(--farm-shadow);
+}
+.farm-process .crop-card-art {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 98px;
+  overflow: hidden;
+}
+.farm-process .crop-card-art .crop-art {
+  width: 120px;
+  max-width: 100%;
+}
+.farm-process .crop-card-body {
+  display: grid;
+  gap: 1px;
+}
+.farm-process .crop-card-body strong {
+  font-size: 15px;
+  line-height: 1.4;
+}
+.farm-process .crop-card-body > span {
+  color: var(--muted-foreground);
+  font-size: 12px;
+  font-weight: 600;
+}
+.farm-process .crop-check {
+  position: absolute;
+  top: 9px;
+  right: 9px;
+  width: 24px;
+  height: 24px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--primary);
+  color: var(--accent-ink);
+}
+.farm-process .crop-check:empty {
+  display: none;
+}
+.farm-process .setup-subsection {
+  margin-top: 30px;
+  padding-top: 26px;
+  border-top: 1px solid var(--border);
+}
+.farm-process .season-options {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 9px;
+  margin-top: 16px;
+}
+.farm-process .season-option {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-height: 112px;
+  padding: 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--card);
+  color: var(--foreground);
+  text-align: left;
+  transition:
+    border-color 150ms ease,
+    background 150ms ease;
+}
+.farm-process .season-option:hover {
+  border-color: var(--border);
+  background: var(--card);
+}
+.farm-process .season-option.is-selected {
+  border-color: var(--primary);
+  background: var(--secondary);
+}
+.farm-process .season-option-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--border);
+  margin-bottom: 8px;
+}
+.farm-process .season-option:nth-child(2) .season-option-dot {
+  background: var(--muted-foreground);
+}
+.farm-process .season-option:nth-child(3) .season-option-dot {
+  background: var(--accent);
+}
+.farm-process .season-option strong {
+  font-size: 14px;
+  line-height: 1.4;
+}
+.farm-process .season-option > span:not(.season-option-dot) {
+  color: var(--muted-foreground);
+  font-size: 10.5px;
+  line-height: 1.4;
+  margin-top: 2px;
+}
+.farm-process .season-option em {
+  margin-top: auto;
+  padding-top: 7px;
+  color: var(--accent);
+  font-size: 9.5px;
+  font-style: normal;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.farm-process .usual-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 14px;
+}
+.farm-process .radio-card,
+.farm-process .water-card {
+  position: relative;
+  cursor: pointer;
+}
+.farm-process .radio-card input,
+.farm-process .water-card input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+.farm-process .radio-card {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 52px;
+  padding: 11px 13px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--card);
+  color: var(--muted-foreground);
+  font-size: 13.5px;
+  font-weight: 600;
+  transition:
+    border-color 150ms ease,
+    background 150ms ease;
+}
+.farm-process .radio-card:hover {
+  border-color: var(--border);
+  background: var(--card);
+}
+.farm-process .radio-card.is-selected {
+  border-color: var(--primary);
+  background: var(--secondary);
+  color: var(--primary);
+}
+.farm-process .radio-card:focus-within,
+.farm-process .water-card:focus-within {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+.farm-process .radio-mark {
+  width: 18px;
+  height: 18px;
+  flex: none;
+  border: 1.5px solid var(--input);
+  border-radius: 50%;
+  background: var(--card);
+  position: relative;
+}
+.farm-process .radio-card.is-selected .radio-mark,
+.farm-process .water-card.is-selected .radio-mark {
+  border-color: var(--primary);
+  background: var(--primary);
+  box-shadow: var(--farm-shadow);
+}
+.farm-process .usual-crop-field {
+  margin-top: 13px;
+  max-width: 360px;
+}
+.farm-process .baseline-preview {
+  margin-top: 17px;
+  padding: 15px 17px;
+  border-radius: 8px;
+  border: 1px solid var(--panel-3);
+  background: var(--secondary);
+}
+.farm-process .baseline-label {
+  display: block;
+  color: var(--primary);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+.farm-process:lang(my) .baseline-label {
+  letter-spacing: 0;
+  text-transform: none;
+}
+.farm-process .baseline-flow {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 4px;
+  color: var(--primary);
+}
+.farm-process .baseline-flow strong {
+  font-size: 16px;
+  line-height: 1.4;
+}
+.farm-process .baseline-flow svg {
+  color: var(--primary);
+}
+.farm-process .baseline-preview p {
+  color: var(--muted-foreground);
+  font-size: 11.5px;
+  margin-top: 3px;
+}
+.farm-process .setup-details {
+  margin-top: 18px;
+}
+.farm-process .setup-details > summary {
+  font-size: 13px;
+}
+.farm-process .setup-details > summary::after {
+  font-size: 17px;
+}
+.farm-process .setup-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+}
+.farm-process .setup-actions--between {
+  justify-content: space-between;
+}
+.farm-process .water-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px;
+  margin-top: 18px;
+}
+.farm-process .water-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  min-height: 92px;
+  padding: 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--card);
+  transition:
+    border-color 150ms ease,
+    background 150ms ease;
+}
+.farm-process .water-card:hover {
+  border-color: var(--border);
+  background: var(--card);
+}
+.farm-process .water-card.is-selected {
+  border-color: var(--primary);
+  background: var(--secondary);
+}
+.farm-process .water-icon {
+  width: 38px;
+  height: 38px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  background: var(--card);
+  color: var(--primary);
+  border: 1px solid var(--panel-3);
+}
+.farm-process .water-text {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+.farm-process .water-text strong {
+  font-size: 13.5px;
+  line-height: 1.4;
+}
+.farm-process .water-text span {
+  color: var(--muted-foreground);
+  font-size: 10.5px;
+  line-height: 1.5;
+}
+.farm-process .water-card .radio-mark {
+  margin-left: auto;
+  margin-top: 2px;
+}
+.farm-process .priority-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 16px;
+}
+.farm-process .priority-card {
+  display: grid;
+  grid-template-columns: 34px 1fr 20px;
+  gap: 8px;
+  align-items: center;
+  min-height: 60px;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--card);
+  color: var(--muted-foreground);
+  text-align: left;
+  font-size: 12.5px;
+  font-weight: 600;
+  transition:
+    border-color 150ms ease,
+    background 150ms ease;
+}
+.farm-process .priority-card:hover {
+  border-color: var(--border);
+  background: var(--card);
+}
+.farm-process .priority-card.is-selected {
+  border-color: var(--primary);
+  background: var(--secondary);
+  color: var(--primary);
+}
+.farm-process .priority-icon {
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  background: var(--card);
+  color: var(--primary);
+  border: 1px solid var(--panel-3);
+}
+.farm-process .priority-check {
+  width: 19px;
+  height: 19px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  border: 1px solid var(--input);
+  color: var(--accent-ink);
+}
+.farm-process .priority-card.is-selected .priority-check {
+  background: var(--primary);
+  border-color: var(--primary);
+}
+.farm-process .priority-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+.farm-process .priority-count {
+  color: var(--primary);
+  font-size: 11.5px;
+  font-weight: 700;
+}
+.optional-.farm-process {
+  display: grid;
+  gap: 20px;
+  padding-top: 4px;
+}
+.farm-process .optional-block {
+  display: grid;
+  gap: 9px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border);
+}
+.farm-process .optional-block:first-of-type {
+  border-top: 0;
+  padding-top: 0;
+}
+.farm-process .segmented {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 8px;
+  background: var(--panel-3);
+  border: 1px solid var(--panel-3);
+}
+.farm-process .segmented button {
+  flex: 1 1 auto;
+  min-height: 44px;
+  padding: 7px 11px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--muted-foreground);
+  font-size: 12px;
+  font-weight: 600;
+}
+.farm-process .segmented button.is-selected {
+  background: var(--card);
+  color: var(--primary);
+  box-shadow: var(--farm-shadow);
+}
+.farm-process .process-navigation {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 10px 24px;
+  border-bottom: 1px solid var(--border);
+  background: var(--card);
+}
+.farm-process .process-navigation a {
+  height: auto;
+  min-height: 40px;
+  white-space: normal;
+  font-size: 12px;
+}
+@media (max-width: 480px) {
+  .farm-process .process-navigation {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 8px 12px;
+  }
+  .farm-process .process-navigation a {
+    justify-content: flex-start;
+    font-size: 11px;
+  }
+}
+.farm-process .soil-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 7px;
+}
+.farm-process .soil-choice {
+  display: grid;
+  justify-items: center;
+  gap: 5px;
+  min-height: 124px;
+  height: auto;
+  white-space: normal;
+  padding: 8px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--card);
+  color: var(--muted-foreground);
+  font-size: 11px;
+  font-weight: 600;
+}
+.farm-process .soil-photo {
+  width: 100%;
+  height: 76px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+.farm-process .soil-photo--unknown {
+  display: grid;
+  place-items: center;
+  background: var(--panel-3);
+  color: var(--muted-foreground);
+}
+.farm-process .soil-choice:hover {
+  border-color: var(--border);
+  background: var(--card);
+}
+.farm-process .soil-choice.is-selected {
+  border-color: var(--primary);
+  background: var(--secondary);
+  color: var(--primary);
+}
+.farm-process .soil-swatch {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 3px;
+  width: 54px;
+  height: 38px;
+  padding: 6px;
+  border-radius: 8px;
+  background: var(--border);
+  overflow: hidden;
+}
+.farm-process .soil-swatch span {
+  display: block;
+  border-radius: 50%;
+}
+.farm-process .soil-swatch span:nth-child(1) {
+  width: 10px;
+  height: 10px;
+  background: var(--muted-foreground);
+}
+.farm-process .soil-swatch span:nth-child(2) {
+  width: 14px;
+  height: 14px;
+  background: var(--muted-foreground);
+}
+.farm-process .soil-swatch span:nth-child(3) {
+  width: 8px;
+  height: 8px;
+  background: var(--muted-foreground);
+}
+.farm-process .soil-choice--sandy .soil-swatch {
+  background: var(--panel-3);
+}
+.farm-process .soil-choice--loam .soil-swatch {
+  background: var(--border);
+}
+.farm-process .soil-choice--clay .soil-swatch {
+  background: var(--muted-foreground);
+}
+.farm-process .soil-choice--unsure .soil-swatch {
+  background: var(--panel-3);
+}
+.farm-process .checkbox-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.farm-process .check-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px 13px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--card);
+  color: var(--muted-foreground);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.farm-process .check-chip:has(input:checked) {
+  border-color: var(--primary);
+  background: var(--secondary);
+  color: var(--primary);
+}
+.farm-process .check-chip input {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--primary);
+}
+.farm-process .local-price-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 4px;
+}
+.farm-process .local-price-buyer {
+  grid-column: 1 / -1;
+}
+.farm-process .setup-aside {
+  position: sticky;
+  top: 92px;
+  display: grid;
+  gap: 14px;
+  align-self: start;
+}
+.farm-process .setup-summary {
+  padding: 20px;
+}
+.farm-process .setup-summary-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+.farm-process .setup-summary-head .crop-art {
+  width: 68px;
+  flex: none;
+  margin-top: -4px;
+}
+.farm-process .setup-summary-head .eyebrow {
+  margin-bottom: 2px;
+  font-size: 9.5px;
+  color: var(--accent);
+}
+.farm-process .setup-summary-head h2 {
+  font-size: 19px;
+  line-height: 1.35;
+}
+.farm-process .setup-summary-head p {
+  color: var(--muted-foreground);
+  font-size: 11px;
+  line-height: 1.5;
+  margin-top: 2px;
+}
+.farm-process .summary-flow {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 8px;
+  align-items: center;
+  margin-top: 17px;
+  padding: 13px;
+  border-radius: 8px;
+  background: var(--card);
+}
+.farm-process .summary-flow > div {
+  min-width: 0;
+}
+.farm-process .summary-flow span {
+  display: block;
+  color: var(--muted-foreground);
+  font-size: 9px;
+  line-height: 1.3;
+  margin-bottom: 2px;
+}
+.farm-process .summary-flow strong {
+  display: block;
+  font-size: 12px;
+  line-height: 1.4;
+}
+.farm-process .summary-flow svg {
+  color: var(--border);
+}
+.farm-process .summary-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 13px;
+}
+.farm-process .summary-meta .pill {
+  font-size: 10px;
+  min-height: 26px;
+  padding: 3px 8px;
+}
+.farm-process .summary-note {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  margin-top: 14px;
+  padding-top: 13px;
+  border-top: 1px solid var(--border);
+}
+.farm-process .summary-note--soft {
+  border-top: 0;
+  padding-top: 0;
+}
+.farm-process .summary-note-icon {
+  width: 28px;
+  height: 28px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  background: var(--secondary);
+  color: var(--primary);
+}
+.farm-process .summary-note p {
+  color: var(--muted-foreground);
+  font-size: 10.5px;
+  line-height: 1.55;
+}
+@media (max-width: 1100px) {
+  .farm-process .setup-layout {
+    grid-template-columns: minmax(0, 1fr) 300px;
+    gap: 18px;
+  }
+  .farm-process .setup-section {
+    padding: 22px;
+  }
+  .farm-process .crop-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 900px) {
+  .farm-process .setup-layout {
+    grid-template-columns: 1fr;
+  }
+  .farm-process .setup-aside {
+    position: static;
+  }
+  .farm-process .setup-summary {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+  .farm-process .setup-top {
+    flex-direction: column;
+  }
+  .farm-process .crop-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 640px) {
+  .farm-process .setup-progress-step {
+    padding: 2px 8px;
+  }
+  .farm-process .setup-progress-step:first-child {
+    padding-left: 0;
+  }
+  .farm-process .progress-index {
+    width: 30px;
+    height: 30px;
+  }
+  .farm-process .setup-section {
+    padding: 18px 15px;
+  }
+  .farm-process .setup-section-heading {
+    grid-template-columns: 28px 1fr;
+    gap: 9px;
+  }
+  .farm-process .setup-section-number {
+    width: 26px;
+    height: 26px;
+    font-size: 11px;
+  }
+  .farm-process .setup-section-heading h2 {
+    font-size: 19px;
+  }
+  .farm-process .crop-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .farm-process .crop-card {
+    min-height: 150px;
+    padding: 9px 8px 12px;
+  }
+  .farm-process .crop-card-art {
+    height: 86px;
+  }
+  .farm-process .crop-card-art .crop-art {
+    width: 108px;
+  }
+  .farm-process .crop-card-body strong {
+    font-size: 14px;
+  }
+  .farm-process .season-options {
+    grid-template-columns: 1fr;
+  }
+  .farm-process .season-option {
+    min-height: 0;
+    padding: 12px 13px;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 7px;
+  }
+  .farm-process .season-option-dot {
+    margin-bottom: 0;
+  }
+  .farm-process .season-option > span:not(.season-option-dot) {
+    flex-basis: 100%;
+    padding-left: 17px;
+  }
+  .farm-process .season-option em {
+    margin-left: auto;
+    padding-top: 0;
+  }
+  .farm-process .usual-grid,
+  .farm-process .water-grid,
+  .farm-process .priority-grid,
+  .farm-process .local-price-grid {
+    grid-template-columns: 1fr;
+  }
+  .farm-process .local-price-buyer {
+    grid-column: auto;
+  }
+  .farm-process .soil-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .farm-process .setup-actions {
+    position: sticky;
+    bottom: 0;
+    z-index: 10;
+    margin: 24px -15px -18px;
+    padding: 13px 15px calc(13px + env(safe-area-inset-bottom));
+    background: color-mix(in oklab, var(--card) 92%, transparent);
+    box-shadow: var(--farm-shadow);
+  }
+  .farm-process .setup-actions .btn-primary {
+    flex: 1;
+  }
+  .farm-process .setup-actions--between .btn-primary {
+    flex: 1;
+  }
+  .farm-process .setup-summary-head .crop-art {
+    width: 58px;
+  }
+  .farm-process .setup-summary-head h2 {
+    font-size: 17px;
+  }
+}

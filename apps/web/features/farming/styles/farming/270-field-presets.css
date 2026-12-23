@@ -1,0 +1,67 @@
+/* Sample field picker on /draw */
+.farm-process .field-presets {
+  margin: 0 0 22px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--border);
+}
+.farm-process .field-presets-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+}
+.farm-process .field-presets-head h2 {
+  margin: 0 0 4px;
+  font-size: 15px;
+  color: var(--primary);
+}
+.farm-process .field-preset-link {
+  font-size: 11px;
+  color: var(--primary);
+  white-space: nowrap;
+}
+.farm-process .field-presets .field-hint {
+  margin: 0 0 12px;
+}
+.farm-process .field-preset-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+.farm-process .field-preset-card {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 10px 12px;
+  text-align: left;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--card);
+  cursor: pointer;
+}
+.farm-process .field-preset-card:hover {
+  border-color: var(--primary);
+}
+.farm-process .field-preset-card.is-active {
+  border-color: var(--primary);
+  background: color-mix(in oklab, var(--primary) 12%, transparent);
+}
+.farm-process .field-preset-badge {
+  font-size: 9px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 700;
+}
+.farm-process .field-preset-name {
+  font-size: 13px;
+  color: var(--foreground);
+}
+.farm-process .field-preset-meta {
+  font-size: 11px;
+  color: var(--muted-foreground);
+}
+.farm-process .field-presets .fine-print {
+  margin: 10px 0 0;
+}
+

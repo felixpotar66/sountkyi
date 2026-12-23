@@ -1,0 +1,31 @@
+/* Scoped PC/mobile responsive fixes (no global resets, desktop layout preserved). */
+
+/* Advisor: 100dvh-aware sizing keeps the composer reachable above a mobile
+   software keyboard; tall screens keep 440px, short screens shrink the chat. */
+.advisor-page {
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+.advisor-main {
+  min-height: 0;
+}
+.advisor-conversation {
+  min-height: 0;
+}
+@media (max-width: 700px) {
+  .advisor-main {
+    padding-bottom: calc(20px + env(safe-area-inset-bottom));
+  }
+  .advisor-conversation {
+    height: 420px;
+    height: min(420px, 70dvh);
+  }
+}
+@media (max-height: 600px) {
+  .advisor-conversation {
+    height: 320px;
+    height: min(320px, 52dvh);
+    min-height: 160px;
+  }
+}
+

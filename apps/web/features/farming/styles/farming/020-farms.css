@@ -1,0 +1,284 @@
+.farm-process .farms-empty {
+  margin-top: 8px;
+}
+.farm-process .farm-list {
+  display: grid;
+  gap: 14px;
+}
+.farm-process .farm-card {
+  display: grid;
+  grid-template-columns: 104px minmax(0, 1fr) auto;
+  gap: 20px;
+  align-items: center;
+  padding: 18px 20px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--card);
+  box-shadow: var(--farm-shadow);
+}
+.farm-process .farm-card.is-active {
+  border-color: var(--border);
+  box-shadow: var(--farm-shadow);
+}
+.farm-process .farm-card-art {
+  width: 104px;
+  height: 92px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  background: var(--panel-3);
+  overflow: hidden;
+}
+.farm-process .farm-card-art .crop-art {
+  width: 100px;
+}
+.farm-process .farm-card-title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.farm-process .farm-card-title-row h2 {
+  font-size: 20px;
+  line-height: 1.35;
+  margin-right: 2px;
+}
+.farm-process .farm-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted-foreground);
+  font-size: 13px;
+  margin-top: 5px;
+}
+.farm-process .meta-sep {
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: var(--input);
+}
+.farm-process .farm-updated {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--muted-foreground);
+  font-size: 11.5px;
+  margin-top: 7px;
+}
+.farm-process .farm-demo-note {
+  color: var(--muted-foreground);
+  font-size: 11.5px;
+  margin-top: 4px;
+}
+.farm-process .farm-card-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 4px;
+  min-width: 148px;
+}
+.farm-process .farm-delete {
+  color: var(--accent);
+}
+.farm-process .farm-delete:hover {
+  background: var(--soft-sand);
+  color: var(--destructive);
+}
+.farm-process .farm-delete-confirm {
+  max-width: 240px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: var(--card);
+  border: 1px solid var(--panel-3);
+}
+.farm-process .farm-delete-confirm p {
+  font-size: 12px;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+.farm-process .farm-delete-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.farm-process .farms-footer-actions {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 24px;
+  padding-top: 22px;
+  border-top: 1px solid var(--border);
+}
+.farm-process .clear-data-block {
+  margin-left: auto;
+}
+.farm-process .clear-confirm {
+  max-width: 480px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--card);
+}
+.farm-process .clear-confirm .strong {
+  font-weight: 650;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+.farm-process .clear-confirm .fine-print {
+  margin-bottom: 10px;
+}
+.farm-process .privacy-panels {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 38px;
+}
+.farm-process .farms-privacy-note {
+  margin-top: 14px;
+  max-width: 80ch;
+}
+@media (max-width: 1050px) {
+  .farm-process .welcome-hero-grid {
+    gap: 36px;
+  }
+  .farm-process .brand-tagline {
+    display: none;
+  }
+}
+@media (max-width: 900px) {
+  .farm-process .welcome-hero {
+    padding-top: 36px;
+  }
+  .farm-process .welcome-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 34px;
+  }
+  .farm-process .welcome-copy {
+    max-width: 720px;
+  }
+  .farm-process .welcome-title {
+    max-width: 20ch;
+  }
+  .farm-process .welcome-visual {
+    max-width: 620px;
+    width: 100%;
+    margin: 0 auto;
+  }
+  .farm-process .welcome-steps {
+    grid-template-columns: 1fr;
+  }
+  .farm-process .welcome-step {
+    border-right: 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .farm-process .welcome-step:last-child {
+    border-bottom: 0;
+  }
+  .farm-process .welcome-steps-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .farm-process .welcome-steps-heading .lead {
+    text-align: left;
+  }
+  .farm-process .privacy-panels {
+    grid-template-columns: 1fr;
+  }
+  .farm-process .farm-card {
+    grid-template-columns: 84px minmax(0, 1fr);
+  }
+  .farm-process .farm-card-art {
+    width: 84px;
+    height: 80px;
+  }
+  .farm-process .farm-card-art .crop-art {
+    width: 82px;
+  }
+  .farm-process .farm-card-actions {
+    grid-column: 1 / -1;
+    flex-direction: row;
+    min-width: 0;
+    padding-top: 10px;
+    border-top: 1px solid var(--border);
+  }
+  .farm-process .farm-delete-confirm {
+    max-width: none;
+    flex: 1;
+  }
+}
+@media (max-width: 640px) {
+  .farm-process .welcome-actions .btn {
+    width: 100%;
+  }
+  .farm-process .welcome-disclaimer {
+    padding: 14px;
+  }
+  .farm-process .floating-card--season {
+    display: none;
+  }
+  .farm-process .welcome-art-badges {
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+  }
+  .farm-process .floating-card--crop {
+    gap: 5px;
+    padding: 8px 10px;
+  }
+  .farm-process .floating-card--crop .crop-art {
+    width: 32px;
+  }
+  .farm-process .floating-next {
+    display: none;
+  }
+  .farm-process .art-area-pill {
+    top: 14px;
+    right: 14px;
+  }
+  .farm-process .welcome-steps-section {
+    padding-top: 36px;
+  }
+  .farm-process .welcome-demo-strip {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 20px;
+  }
+  .farm-process .welcome-demo-strip .btn {
+    width: 100%;
+  }
+  .farm-process .welcome-step {
+    padding: 22px 20px 24px;
+  }
+  .farm-process .farm-card {
+    grid-template-columns: 64px minmax(0, 1fr);
+    gap: 14px;
+    padding: 14px;
+  }
+  .farm-process .farm-card-art {
+    width: 64px;
+    height: 64px;
+    border-radius: 8px;
+  }
+  .farm-process .farm-card-art .crop-art {
+    width: 64px;
+  }
+  .farm-process .farm-card-title-row h2 {
+    font-size: 17px;
+  }
+  .farm-process .farms-footer-actions {
+    flex-direction: column;
+  }
+  .farm-process .farms-footer-actions .btn {
+    width: 100%;
+  }
+  .farm-process .clear-data-block {
+    width: 100%;
+    margin-left: 0;
+  }
+  .farm-process .clear-confirm {
+    max-width: none;
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "generated_at": "2026-12-23T04:03:20.452744+00:00",
+  "earthquakes_recent": [
+    {
+      "id": "us6000s65b",
+      "mag": 5.8,
+      "place": "96 km W of Yenangyaung, Burma (Myanmar)",
+      "time_ms": 1770132841535,
+      "lon": 93.9466,
+      "lat": 20.4368,
+      "depth_km": 58.953,
+      "tsunami": false
+    },
+    {
+      "id": "us7000qw56",
+      "mag": 5.5,
+      "place": "11 km ESE of Udalguri, India",
+      "time_ms": 1757848311373,
+      "lon": 92.2103,
+      "lat": 26.7097,
+      "depth_km": 29,
+      "tsunami": false
+    },
+    {
+      "id": "us7000pn9z",
+      "mag": 6.7,
+      "place": "Burma (Myanmar)",
+      "time_ms": 1743143524777,
+      "lon": 95.969,
+      "lat": 21.6975,
+      "depth_km": 10,
+      "tsunami": false
+    },
+    {
+      "id": "us7000pn9s",
+      "mag": 7.7,
+      "place": "2025 Mandalay, Burma (Myanmar) Earthquake",
+      "time_ms": 1743142852715,
+      "lon": 95.9363,
+      "lat": 22.011,
+      "depth_km": 10,
+      "tsunami": false
+    },
+    {
+      "id": "us7000ma59",
+      "mag": 5.7,
+      "place": "33 km NNE of Sarupathar, India",
+      "time_ms": 1712321138655,
+      "lon": 96.9139,
+      "lat": 26.4924,
+      "depth_km": 69.136,
+      "tsunami": false
+    },
+    {
+      "id": "us6000lp06",
+      "mag": 5.7,
+      "place": "76 km SW of Kēng Tung, Myanmar",
+      "time_ms": 1700185031547,
+      "lon": 99.3304,
+      "lat": 21.217,
+      "depth_km": 15.733,
+      "tsunami": false
+    },
+    {
+      "id": "us6000kwam",
+      "mag": 5.9,
+      "place": "152 km SE of Port Blair, India",
+      "time_ms": 1690572226487,
+      "lon": 93.5418,
+      "lat": 10.5368,
+      "depth_km": 88.891,
+      "tsunami": false
+    },
+    {
+      "id": "us7000k9he",
+      "mag": 5.6,
+      "place": "131 km SSE of Pyapon, Myanmar",
+      "time_ms": 1687138824074,
+      "lon": 96.2895,
+      "lat": 15.2546,
+      "depth_km": 13.518,
+      "tsunami": false
+    },
+    {
+      "id": "us7000k58h",
+      "mag": 5.9,
+      "place": "121 km WSW of Myitkyina, Myanmar",
+      "time_ms": 1685532014013,
+      "lon": 96.2315,
+      "lat": 25.1051,
+      "depth_km": 10,
+      "tsunami": false
+    },
+    {
+      "id": "us7000inqd",
+      "mag": 5.5,
+      "place": "16 km SSE of Shi Yomi, India",
+      "time_ms": 1668056465611,
+      "lon": 94.4118,
+      "lat": 28.3835,
+      "depth_km": 15,
+      "tsunami": false
+    },
+    {
+      "id": "us6000ipft",
+      "mag": 5.6,
+      "place": "78 km SE of Mawlaik, Myanmar",
+      "time_ms": 1664490156730,
+      "lon": 94.8968,
+      "lat": 23.1002,
+      "depth_km": 150,
+      "tsunami": false
+    },
+    {
+      "id": "us7000hsg4",
+      "mag": 5.9,
+      "place": "53 km S of K?ng Tung, Myanmar",
+      "time_ms": 1658423245226,
+      "lon": 99.8777,
+      "lat": 21.1504,
+      "depth_km": 5,
+      "tsunami": false
+    }
+  ],
+  "earthquake_count_since_2000": 2613,
+  "cyclone_history": [
+    {
+      "name": "Nargis",
+      "date": "2008-05-02",
+      "region": "ayeyarwady",
+      "category": 4,
+      "impact": "Ayeyarwady delta landfall — the country's most destructive cyclone on record."
+    },
+    {
+      "name": "Giri",
+      "date": "2010-10-22",
+      "region": "rakhine",
+      "category": 4,
+      "impact": "Rakhine coast landfall near Gwa/Thandwe."
+    },
+    {
+      "name": "Mahasen",
+      "date": "2013-05-16",
+      "region": "rakhine",
+      "category": 1,
+      "impact": "Rakhine coast brush; heavy rainfall."
+    },
+    {
+      "name": "Komen",
+      "date": "2015-07-30",
+      "region": "rakhine",
+      "category": 1,
+      "impact": "Depression over Rakhine; historic floods in Rakhine, Chin, Sagaing, Magway."
+    },
+    {
+      "name": "Mora",
+      "date": "2017-05-31",
+      "region": "rakhine",
+      "category": 1,
+      "impact": "Rakhine coast landfall near Sittwe."
+    },
+    {
+      "name": "Amphan",
+      "date": "2020-05-20",
+      "region": "rakhine",
+      "category": 1,
+      "impact": "Bay of Bengal major cyclone; western Myanmar rainfall."
+    },
+    {
+      "name": "Mocha",
+      "date": "2023-05-14",
+      "region": "rakhine",
+      "category": 5,
+      "impact": "Strongest cyclone to make landfall in Myanmar in a decade, near Sittwe."
+    },
+    {
+      "name": "Remal",
+      "date": "2024-05-26",
+      "region": "rakhine",
+      "category": 1,
+      "impact": "Bay of Bengal cyclone; delta and Rakhine rainfall."
+    }
+  ],
+  "fires": {
+    "count_7d": 0,
+    "provider": "none — fire risk from weather + land-cover model"
+  }
+}

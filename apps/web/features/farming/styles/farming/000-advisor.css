@@ -1,0 +1,169 @@
+.advisor-page {
+  background: var(--advisor-surface);
+  min-height: 100vh;
+}
+.advisor-auth {
+  background: var(--advisor-surface);
+}
+.advisor-main {
+  max-width: 1080px;
+  margin: auto;
+  padding: 28px 36px;
+}
+.advisor-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: start;
+}
+.advisor-context {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--border);
+}
+.advisor-modes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 22px 0 16px;
+}
+.advisor-mode {
+  height: auto;
+  min-height: 90px;
+  border-radius: 8px;
+  justify-content: start;
+  padding: 16px;
+  white-space: normal;
+  text-align: left;
+  background: var(--advisor-surface);
+}
+.advisor-mode[aria-pressed="true"] {
+  background: var(--secondary);
+  border-color: var(--primary);
+}
+.advisor-mode svg {
+  width: 24px;
+  height: 24px;
+}
+.advisor-mode strong,
+.advisor-mode small {
+  display: block;
+}
+.advisor-mode strong {
+  font-size: 15px;
+}
+.advisor-mode small {
+  margin-top: 5px;
+  font-weight: 400;
+  color: var(--muted-foreground);
+}
+.advisor-trust {
+  display: flex;
+  gap: 10px;
+  font-size: 13px;
+  color: var(--muted-foreground);
+  align-items: start;
+}
+.advisor-trust svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+.advisor-conversation {
+  min-height: 260px;
+  height: 440px;
+  margin-top: 12px;
+  border-bottom: 1px solid var(--border);
+}
+.advisor-empty {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+  min-height: 180px;
+  color: var(--muted-foreground);
+}
+.advisor-empty h2 {
+  font-size: 18px;
+}
+.advisor-message {
+  margin-bottom: 20px;
+}
+.advisor-message [data-streamdown] {
+  overflow-wrap: anywhere;
+}
+.advisor-message.is-user > div {
+  background: var(--primary);
+  color: var(--primary-foreground);
+}
+.advisor-message.is-assistant > div {
+  font-size: 16px;
+  line-height: 1.8;
+}
+.advisor-message a {
+  text-decoration: underline;
+}
+.advisor-suggestions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 14px 0;
+}
+.advisor-suggestions button {
+  white-space: normal;
+  height: auto;
+  min-height: 44px;
+  text-align: left;
+  font-size: 13px;
+}
+.advisor-preview {
+  position: relative;
+  width: fit-content;
+  margin-bottom: 12px;
+}
+.advisor-preview img {
+  max-height: 150px;
+  border-radius: 6px;
+}
+.advisor-preview button {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+}
+.google-signin {
+  background: var(--advisor-surface);
+  color: var(--google-foreground);
+  border-color: var(--google-border);
+}
+@media (max-width: 700px) {
+  .advisor-main {
+    padding: 20px 14px;
+  }
+  .advisor-heading h1 {
+    font-size: 24px;
+  }
+  .advisor-modes {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .advisor-mode {
+    min-height: 64px;
+    padding: 12px;
+  }
+  .advisor-context {
+    gap: 8px;
+  }
+  .advisor-conversation {
+    height: 420px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .advisor-page * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+

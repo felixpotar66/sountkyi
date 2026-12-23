@@ -1,0 +1,89 @@
+/*
+ * Farmer-workspace token bridge.
+ *
+ * SountKyi's globals.css is the single source of truth for colour, type and
+ * elevation. The ported Nasa2 components keep their familiar variable names,
+ * but every one of them now points at a SountKyi semantic token, so Farmer and
+ * Professional respond to the same [data-theme] switch.
+ *
+ * Deliberately NOT redefined here: --accent and --muted. They are inherited
+ * from SountKyi so shared components (for example DistrictOutlook and the
+ * national widgets) resolve the same accent and muted-text colours inside and
+ * outside farmer mode. Nasa2 "muted" surfaces use --panel-2/--panel-3 via the
+ * farmer CSS instead.
+ */
+.nasa-scope {
+  --advisor-surface: var(--panel);
+  --google-border: var(--line);
+  --google-foreground: var(--ink);
+  --radius: 8px;
+
+  /* Nasa2 semantic aliases -> SountKyi tokens */
+  --background: var(--canvas);
+  --foreground: var(--ink);
+  --card: var(--panel);
+  --card-foreground: var(--ink);
+  --popover: var(--panel);
+  --popover-foreground: var(--ink-strong);
+  --primary: var(--accent);
+  --primary-foreground: var(--accent-ink);
+  --secondary: var(--panel-2);
+  --secondary-foreground: var(--ink);
+  --muted-foreground: var(--muted);
+  --accent-foreground: var(--accent-ink);
+  --destructive: var(--critical);
+  --destructive-foreground: #ffffff;
+  --border: var(--line);
+  --input: var(--line-strong);
+  --ring: var(--focus);
+
+  /* Semantic data colours — weather is water, heat/hazard is amber, crops are agri */
+  --chart-1: var(--water);
+  --chart-2: var(--hazard);
+  --chart-3: var(--agri);
+  --chart-4: var(--accent);
+  --chart-5: var(--critical-strong);
+  --soft-green: var(--agri-soft);
+  --soft-sand: var(--hazard-soft);
+  --soft-sky: var(--water-soft);
+
+  /* One type system: Inter + Noto Sans Myanmar, loaded once by the root layout. */
+  --font-anyar-myanmar: var(--font-noto-myanmar);
+  --font-sans: var(--font-inter), var(--font-noto-myanmar), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: var(--font-inter), var(--font-noto-myanmar), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --farm-shadow: var(--shadow-sm);
+
+  background: var(--canvas);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  min-height: 100dvh;
+}
+
+/* Shared radius scale: controls 8px, cards 16px, never fully pill except chips. */
+.nasa-scope .rounded-sm { border-radius: calc(var(--radius) - 2px); }
+.nasa-scope .rounded-md { border-radius: var(--radius); }
+.nasa-scope .rounded-lg { border-radius: calc(var(--radius) + 2px); }
+.nasa-scope .rounded-xl { border-radius: calc(var(--radius) + 4px); }
+.nasa-scope .rounded-2xl { border-radius: calc(var(--radius) + 8px); }
+.nasa-scope .rounded-3xl { border-radius: calc(var(--radius) + 10px); }
+.nasa-scope .rounded-4xl { border-radius: calc(var(--radius) + 12px); }
+
+/* Font utilities resolve to the shared stacks inside the farmer scope. */
+.nasa-scope .font-sans { font-family: var(--font-sans); }
+.nasa-scope .font-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+}
+
+/* Default border colour inside the scope. */
+@layer base {
+  .nasa-scope *,
+  .nasa-scope *::before,
+  .nasa-scope *::after {
+    border-color: var(--color-border);
+  }
+}
+
+.nasa-scope :lang(my) {
+  line-height: 1.8;
+}

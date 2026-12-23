@@ -1,0 +1,40 @@
+/* Long Myanmar strings: wrap anywhere inside scoped copy areas; font tokens
+   (family/size) are untouched. */
+.farm-process .lead,
+.farm-process .section-subtitle,
+.farm-process .card-title,
+.farm-process .card-subtitle,
+.farm-process .fine-print,
+.farm-process .page-title,
+.farm-process .results-title,
+.farm-process .rotation-title,
+.farm-process .setup-section-heading h2,
+.farm-process .inline-notice,
+.farm-process .empty-state h3,
+.farm-process .empty-state p,
+.farm-process .note-item,
+.farm-process .window-dates,
+.farm-process .card-note,
+.farm-process .rule-summary,
+.farm-process .timing-description,
+.farm-process .detail-section-intro,
+.farm-process .dashboard-caption,
+.farm-process .dashboard-disclaimer,
+.farm-process .market-facts dd,
+.farm-process .source-facts dd,
+.farm-process .crop-market h1,
+.farm-process .crop-market h2,
+.farm-process .crop-market .market-details-summary,
+.farm-process .advisor-trust,
+.farm-process .advisor-context {
+  overflow-wrap: anywhere;
+}
+.agro-features p,
+.agro-features li,
+.agro-features td,
+.agro-features th,
+.farm-process .crop-market table th,
+.farm-process .crop-market table td {
+  overflow-wrap: anywhere;
+}
+

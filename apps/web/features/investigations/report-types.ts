@@ -1,0 +1,22 @@
+export type ReportSection = { heading: string; analysis: string; evidenceIds: string[] };
+export type ReportAction = { title: string; action: string; horizon: string; rationale: string };
+export type ReportEvidence = { label: string; value: string; unit?: string; source: string };
+export type ReportSource = { id: string; label: string; reference: string };
+export type InvestigationReport = {
+  id: string;
+  createdAt: string;
+  anchorDate: string;
+  regionId?: string;
+  districtId?: string;
+  point?: { lat: number; lon: number };
+  notes: string;
+  source: "model" | "deepseek+model";
+  title: string;
+  place: string;
+  executiveSummary: string;
+  sections: ReportSection[];
+  actions: ReportAction[];
+  watch: string[];
+  evidence: ReportEvidence[];
+  sources: ReportSource[];
+};

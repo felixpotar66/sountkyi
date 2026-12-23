@@ -1,0 +1,14 @@
+/* A short fade keeps the skeleton -> content hand-off from snapping. */
+@keyframes app-page-enter {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .farm-process {
+    animation: app-page-enter 220ms ease-out both;
+  }
+}

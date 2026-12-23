@@ -1,0 +1,74 @@
+/* Results page polish */
+.farm-process .results-hero {
+  background: linear-gradient(
+    135deg,
+    var(--card),
+    color-mix(in oklab, var(--secondary) 55%, var(--card))
+  );
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  padding: clamp(20px, 3vw, 32px);
+  box-shadow: 0 18px 40px -28px color-mix(in oklab, var(--primary) 45%, transparent);
+}
+.farm-process .results-meta .pill {
+  border-radius: 999px;
+}
+.farm-process .climate-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  padding: clamp(18px, 3vw, 28px);
+  margin-top: 24px;
+  box-shadow: 0 18px 40px -30px color-mix(in oklab, var(--primary) 40%, transparent);
+}
+.farm-process .climate-metric {
+  border-radius: 18px;
+  border: 1px solid var(--border);
+  background: color-mix(in oklab, var(--secondary) 45%, var(--card));
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+.farm-process .climate-metric:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px -18px color-mix(in oklab, var(--primary) 50%, transparent);
+}
+.farm-process .climate-metric--temp {
+  background: color-mix(in oklab, var(--accent) 10%, var(--card));
+}
+.farm-process .climate-chart-panel {
+  border-radius: 18px;
+  border: 1px solid var(--border);
+  padding: 16px;
+  background: var(--background);
+}
+.farm-process .rotation-grid {
+  gap: 20px;
+}
+.farm-process .rotation-card {
+  border-radius: 22px;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+.farm-process .rotation-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 20px 36px -26px color-mix(in oklab, var(--primary) 55%, transparent);
+}
+.farm-process .rotation-card .tag-row {
+  gap: 6px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .farm-process .climate-metric,
+  .farm-process .rotation-card {
+    transition: none;
+    transform: none !important;
+  }
+}
+@media (max-width: 640px) {
+  .farm-process .results-hero,
+  .farm-process .climate-card {
+    border-radius: 18px;
+    padding: 16px;
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "ayeyarwady": {
+    "monsoon_paddy": [
+      6,
+      11
+    ],
+    "summer_paddy": [
+      12,
+      4
+    ]
+  },
+  "bago": {
+    "monsoon_paddy": [
+      6,
+      11
+    ],
+    "summer_paddy": [
+      1,
+      4
+    ]
+  },
+  "chin": {
+    "upland_maize": [
+      4,
+      9
+    ]
+  },
+  "kachin": {
+    "monsoon_paddy": [
+      6,
+      11
+    ]
+  },
+  "kayah": {
+    "upland_maize": [
+      5,
+      10
+    ]
+  },
+  "kayin": {
+    "monsoon_paddy": [
+      6,
+      11
+    ]
+  },
+  "magway": {
+    "monsoon_paddy": [
+      6,
+      11
+    ],
+    "pulses_sesame": [
+      11,
+      3
+    ]
+  },
+  "mandalay": {
+    "monsoon_paddy": [
+      6,
+      11
+    ],
+    "pulses_sesame": [
+      11,
+      3
+    ]
+  },
+  "mon": {
+    "monsoon_paddy": [
+      6,
+      11
+    ]
+  },
+  "rakhine": {
+    "monsoon_paddy": [
+      6,
+      11
+    ]
+  },
+  "sagaing": {
+    "monsoon_paddy": [
+      6,
+      11
+    ],
+    "pulses_sesame": [
+      11,
+      3
+    ]
+  },
+  "shan": {
+    "maize": [
+      4,
+      9
+    ],
+    "upland_paddy": [
+      6,
+      11
+    ]
+  },
+  "tanintharyi": {
+    "monsoon_paddy": [
+      6,
+      11
+    ]
+  },
+  "yangon": {
+    "monsoon_paddy": [
+      6,
+      11
+    ],
+    "summer_paddy": [
+      12,
+      4
+    ]
+  }
+}

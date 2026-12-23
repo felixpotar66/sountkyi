@@ -1,0 +1,40 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "magway-vegetation-2026",
+        "name": "Magway–Minbu–Yenangyaung dry-zone corridor",
+        "area_km2": 6179.3
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              94.35,
+              19.85
+            ],
+            [
+              94.98,
+              19.85
+            ],
+            [
+              94.98,
+              20.68
+            ],
+            [
+              94.35,
+              20.68
+            ],
+            [
+              94.35,
+              19.85
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

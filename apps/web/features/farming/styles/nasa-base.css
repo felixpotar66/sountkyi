@@ -1,0 +1,292 @@
+/* ---------------------------------------------------------------------------
+ * Shared loading state.
+ *
+ * One branded, page-shaped skeleton replaces the old bare "Loadingâ€¦" text
+ * fallbacks. The same classes also upgrade the small in-widget loaders
+ * (.route-fallback, .chart-loading, .atlas-loading) so nothing spins silently.
+ * ------------------------------------------------------------------------- */
+@keyframes app-loading-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.app-loading {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 26px;
+  min-height: 70vh;
+  padding: 40px 20px 56px;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+.app-loading__status {
+  order: -1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: calc(100% - 8px);
+  padding: 10px 18px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--card);
+  box-shadow: var(--farm-shadow);
+  color: var(--primary);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.45;
+  text-align: center;
+}
+.app-loading__brand {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  flex: none;
+}
+.app-loading__spinner {
+  width: 18px;
+  height: 18px;
+  flex: none;
+}
+.app-loading__label {
+  min-width: 0;
+}
+.app-loading__sep {
+  color: var(--muted-foreground);
+}
+.app-loading__shell {
+  width: min(100%, 1080px);
+  opacity: 0.9;
+}
+.app-loading__guard {
+  display: grid;
+  gap: 10px;
+  justify-items: center;
+  padding: 16px 20px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--card);
+  color: var(--muted-foreground);
+  font-size: 13px;
+  text-align: center;
+}
+.app-loading__guard p {
+  margin: 0;
+}
+.app-loading__guard-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+}
+.app-loading__guard-actions button {
+  min-height: 40px;
+  padding: 8px 14px;
+  border: 1px solid var(--input);
+  border-radius: 8px;
+  background: var(--secondary);
+  color: var(--primary);
+  font: inherit;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.app-loading__guard-actions button:hover {
+  border-color: var(--primary);
+}
+
+.app-loading__page {
+  display: grid;
+  gap: 26px;
+}
+.app-loading__intro {
+  display: grid;
+  gap: 12px;
+  justify-items: start;
+}
+.app-loading__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.app-loading__card {
+  display: grid;
+  gap: 10px;
+  padding: 18px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--card);
+}
+.app-loading__split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px;
+  gap: 20px;
+  align-items: start;
+}
+.app-loading__split-side {
+  display: grid;
+  gap: 12px;
+  padding: 18px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--card);
+}
+.app-loading__chat {
+  display: grid;
+  gap: 20px;
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+}
+.app-loading__chat-bubbles {
+  display: grid;
+  gap: 14px;
+}
+.app-loading__chart {
+  display: grid;
+  gap: 16px;
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+}
+.app-loading__chart-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+@media (max-width: 900px) {
+  .app-loading__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .app-loading__split {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 620px) {
+  .app-loading {
+    padding: 28px 14px 40px;
+    gap: 20px;
+  }
+  .app-loading__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .app-loading__status {
+    font-size: 12px;
+    padding: 9px 14px;
+  }
+}
+
+/* Legacy fallbacks kept styled in case any third-party boundary still uses
+ * these class names, plus the small in-widget loaders. */
+.route-fallback,
+.chart-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 28px 20px;
+  color: var(--muted-foreground);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+}
+.route-fallback {
+  min-height: 180px;
+}
+.chart-loading {
+  min-height: 280px;
+  border: 1px dashed var(--border);
+  border-radius: 12px;
+  background: var(--panel-3);
+  font-size: 13px;
+}
+.route-fallback::before,
+.chart-loading::before,
+.farm-process .atlas-loading::before {
+  content: "";
+  width: 22px;
+  height: 22px;
+  flex: none;
+  border: 2.5px solid var(--border);
+  border-top-color: var(--primary);
+  border-radius: 50%;
+  animation: app-loading-spin 0.8s linear infinite;
+}
+
+/* Global reduced-motion coverage for loading UI rendered outside
+ * .farm-process / .advisor-page (root loading.tsx, route fallbacks). */
+@media (prefers-reduced-motion: reduce) {
+  .app-loading *,
+  .app-loading *::before,
+  .app-loading *::after,
+  .route-fallback::before,
+  .chart-loading::before,
+  .farm-process .atlas-loading::before,
+  .farm-process .map-loading-pulse,
+  .farm-process .story-loading-dot {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* Storage-failure banner: rendered by AppProvider outside any feature scope
+ * whenever persisting farm state fails (quota, blocked, private mode). */
+.storage-error-banner {
+  position: fixed;
+  inset-inline: 0;
+  bottom: 0;
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0 auto;
+  max-width: 720px;
+  padding: 12px 16px;
+  border: 1px solid color-mix(in srgb, var(--destructive, #b3261e) 35%, var(--border));
+  border-radius: 12px;
+  background: var(--card, #fff);
+  color: var(--foreground);
+  box-shadow: 0 8px 24px rgb(0 0 0 / 0.18);
+  font-size: 14px;
+  line-height: 1.45;
+}
+.storage-error-banner button {
+  flex: none;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muted-foreground);
+  width: 30px;
+  height: 30px;
+  line-height: 1;
+  cursor: pointer;
+}
+.storage-error-banner button:hover {
+  background: var(--panel-3);
+  color: var(--foreground);
+}
+
+/* Skip link (generic base for pages outside .farm-process; the scoped
+ * .farm-process .skip-link rules live in app-features.css and win on
+ * specificity there). Slides into view only on keyboard focus. */
+.skip-link {
+  position: fixed;
+  left: 16px;
+  top: -80px;
+  z-index: 2000;
+  padding: 12px 18px;
+  border-radius: 0 0 12px 12px;
+  background: var(--primary);
+  color: var(--background);
+  font-weight: 600;
+}
+.skip-link:focus {
+  top: 0;
+}

@@ -1,0 +1,177 @@
+/* Field evidence cards */
+.farm-process .field-evidence {
+  margin: 26px 0 0;
+}
+.farm-process .field-evidence-head {
+  margin-bottom: 14px;
+}
+.farm-process .field-evidence-head h2 {
+  margin: 0 0 4px;
+  font-size: 20px;
+  color: var(--primary);
+}
+.farm-process .field-evidence-head p {
+  margin: 0;
+  font-size: 12px;
+  color: var(--muted-foreground);
+}
+.farm-process .field-evidence-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 14px;
+}
+.farm-process .context-card {
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--card);
+}
+.farm-process .context-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+.farm-process .context-card-title {
+  margin: 0;
+  font-size: 15px;
+  color: var(--primary);
+}
+.farm-process .context-card-note {
+  margin: 0 0 12px;
+  font-size: 11px;
+  color: var(--muted-foreground);
+}
+.farm-process .context-card-value {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 26px;
+  color: var(--foreground);
+  margin: 0 0 10px;
+}
+.farm-process .context-card-kpis {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.farm-process .context-kpi {
+  padding: 8px;
+  border-radius: 10px;
+  background: var(--panel-3);
+}
+.farm-process .context-kpi-label {
+  display: block;
+  font-size: 10px;
+  color: var(--muted-foreground);
+}
+.farm-process .context-kpi-value {
+  display: block;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--foreground);
+}
+.farm-process .context-chart {
+  width: 100%;
+}
+.farm-process .context-chart svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.farm-process .context-chart-bar {
+  fill: color-mix(in oklab, var(--primary) 65%, transparent);
+}
+.farm-process .context-chart-axis {
+  stroke: var(--border);
+  stroke-width: 1;
+}
+.farm-process .context-chart-line {
+  fill: none;
+  stroke: var(--primary);
+  stroke-width: 2;
+}
+.farm-process .context-chart-area {
+  fill: color-mix(in oklab, var(--primary) 18%, transparent);
+}
+.farm-process .context-chart-legend {
+  display: flex;
+  gap: 12px;
+  font-size: 10px;
+  color: var(--muted-foreground);
+  margin-top: 6px;
+}
+.farm-process .context-status {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 700;
+  border: 1px solid var(--border);
+}
+.farm-process .context-status--live {
+  color: var(--primary);
+  border-color: var(--primary);
+}
+.farm-process .context-status--cached {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+.farm-process .context-status--unavailable {
+  color: var(--muted-foreground);
+}
+.farm-process .context-status--loading {
+  color: var(--muted-foreground);
+}
+.farm-process .context-empty {
+  margin: 10px 0 0;
+  padding: 10px;
+  border-radius: 10px;
+  background: var(--panel-3);
+  font-size: 11px;
+  color: var(--muted-foreground);
+}
+.farm-process .satellite-map {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+.farm-process .satellite-map .leaflet-container {
+  background: var(--panel-3);
+  font-family: var(--font-sans);
+}
+.farm-process .satellite-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+.farm-process .satellite-slider {
+  flex: 1 1 auto;
+  accent-color: var(--primary);
+}
+.farm-process .satellite-date {
+  font-size: 11px;
+  color: var(--muted-foreground);
+  white-space: nowrap;
+}
+.farm-process .field-shape-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.farm-process .field-shape-grid {
+  stroke: var(--border);
+  stroke-width: 0.5;
+  fill: none;
+}
+.farm-process .field-shape-polygon {
+  fill: color-mix(in oklab, var(--primary) 24%, transparent);
+  stroke: var(--primary);
+  stroke-width: 1.5;
+}
+.farm-process .field-shape-vertex {
+  fill: var(--accent);
+}
+

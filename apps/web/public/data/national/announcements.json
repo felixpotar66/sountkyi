@@ -1,0 +1,191 @@
+[
+  {
+    "title": "Myanmar Daily Weather Report",
+    "url": "https://www.moezala.gov.mm/en/forecast/136021",
+    "date": "2026-12-22",
+    "source": "DMH",
+    "category": "daily-weather-forecast",
+    "language": "en",
+    "summary": "FORECAST VALID UNTIL MORNING OF THE 22nd December 2026: Rain or thundershowers will be isolated in Taninthayi Region and Kayah, Kayin, Mon, Shan States. Degree of certainty is 80%. Weather will be generally fair in Mandalay, Bago, Lower Sagaing Regions and partly cloudy in the remaining Regions and States."
+  },
+  {
+    "title": "Agro -Met Bulletin for Second Dekad of December 2026",
+    "url": "https://www.moezala.gov.mm/en/bulletin/136005",
+    "date": "2026-12-21",
+    "source": "DMH",
+    "category": "agro-met-bulletin",
+    "language": "en",
+    "summary": ""
+  },
+  {
+    "title": "Daily Water Level Forecast",
+    "url": "https://www.moezala.gov.mm/en/forecast/136004",
+    "date": "2026-12-21",
+    "source": "DMH",
+    "category": "daily-water-level-forecast",
+    "language": "en",
+    "summary": ""
+  },
+  {
+    "title": "Flood Bulletin",
+    "url": "https://www.moezala.gov.mm/en/bulletin/135997",
+    "date": "2026-12-21",
+    "source": "DMH",
+    "category": "flood-bulletin",
+    "language": "en",
+    "summary": "There is no Flood Bulletin issued."
+  },
+  {
+    "title": "Heavy Rainfall Warning No.(84)",
+    "url": "https://www.moezala.gov.mm/en/warning/133774",
+    "date": "2026-09-27",
+    "source": "DMH",
+    "category": "heavy-rainfall-warning",
+    "language": "en",
+    "summary": ""
+  },
+  {
+    "title": "Well-Marked Low Pressure Area Warning, No.10, 2026",
+    "url": "https://www.moezala.gov.mm/index.php/en/warning/133887",
+    "date": "2026-09-30",
+    "source": "DMH",
+    "category": "cyclone-warning",
+    "language": "en",
+    "summary": ""
+  },
+  {
+    "title": "Third Dekad Weather forecast of December, 2026",
+    "url": "https://www.moezala.gov.mm/en/forecast/135990",
+    "date": "2026-12-21",
+    "source": "DMH",
+    "category": "10days-weather-forecast",
+    "language": "en",
+    "summary": ""
+  },
+  {
+    "title": "Shan State Targets More Than 1M Acres for Maize Cultivation in 2026-2027",
+    "url": "https://www.moi.gov.mm/moi:eng/news/23061",
+    "date": "2026-12-21",
+    "source": "MOI",
+    "category": "news",
+    "language": "en",
+    "summary": "SHAN State has set a target to cultivate 1,040,410 acres of maize in the 2026-2027 financial year to achieve its targeted production yield, according to the Shan State Department of Agriculture."
+  },
+  {
+    "title": "Myanmar-China Investment & Trade Expo 2026 draws large crowds on 2nd day",
+    "url": "https://www.moi.gov.mm/moi:eng/news/23033",
+    "date": "2026-12-18",
+    "source": "MOI",
+    "category": "news",
+    "language": "en",
+    "summary": "THE second day of the Myanmar-China Investment and Trade Expo 2026 continued at People’s Square in Nay Pyi Taw yesterday, attracting large numbers of businesspeople, MSME entrepreneurs, staff and their families, farmers and people from across the country."
+  },
+  {
+    "title": "နေ့စဉ်မိုးလေဝသသတင်း",
+    "url": "https://www.moezala.gov.mm/my/forecast/136021",
+    "date": "2026-12-22",
+    "source": "DMH",
+    "category": "daily-weather-forecast",
+    "language": "my",
+    "summary": ""
+  },
+  {
+    "title": "၂၀၂၆ ခုနှစ် ၊ဒီဇင်ဘာလ(ဒုတိယ)ဆယ်ရက်ပတ်စိုက်ပျိုးရေးမိုးလေဝသစာစောင်",
+    "url": "https://www.moezala.gov.mm/my/bulletin/136005",
+    "date": "2026-12-21",
+    "source": "DMH",
+    "category": "agro-met-bulletin",
+    "language": "my",
+    "summary": ""
+  },
+  {
+    "title": "နေ့စဉ်မြစ်ရေခန့်မှန်းချက်",
+    "url": "https://www.moezala.gov.mm/index.php/my/forecast/136003",
+    "date": "2026-12-21",
+    "source": "DMH",
+    "category": "daily-water-level-forecast",
+    "language": "my",
+    "summary": ""
+  },
+  {
+    "title": "ရေကြီးမှုအခြေနေသတင်း",
+    "url": "https://www.moezala.gov.mm/my/bulletin/136028",
+    "date": "2026-12-22",
+    "source": "DMH",
+    "category": "flood-bulletin",
+    "language": "my",
+    "summary": "ရေကြီးမှုအခြေနေသတင်း ထုတ်ပြန်ထားမှုမရှိပါ။"
+  },
+  {
+    "title": "မိုးကြီးမည့်သတိပေးချက် အမှတ်စဉ်(၈၄/၂၀၂၆)",
+    "url": "https://www.moezala.gov.mm/my/warning/133774",
+    "date": "2026-09-27",
+    "source": "DMH",
+    "category": "heavy-rainfall-warning",
+    "language": "my",
+    "summary": ""
+  },
+  {
+    "title": "အားကောင်းသောလေဖိအားနည်းရပ်ဝန်းသတိပေးချက် အမှတ်စဉ်(၁၀/၂၀၂၆)",
+    "url": "https://www.moezala.gov.mm/my/warning/133887",
+    "date": "2026-09-30",
+    "source": "DMH",
+    "category": "cyclone-warning",
+    "language": "my",
+    "summary": ""
+  },
+  {
+    "title": "၂၀၂၆ ခုနှစ်၊ ဒီဇင်ဘာလ တတိယ (၁၀)ရက်ပတ်အတွက် မိုးလေ၀သနှင့် ဇလဗေဒခန့်မှန်းချက်",
+    "url": "https://www.moezala.gov.mm/index.php/my/forecast/135990",
+    "date": "2026-12-21",
+    "source": "DMH",
+    "category": "10days-weather-forecast",
+    "language": "my",
+    "summary": ""
+  },
+  {
+    "title": "စိုက်ပျိုးရေးနှင့် မွေးမြူရေးသိပ္ပံ(မြောင်းမြ)၏ ဧကာဒသမအကြိမ် စိုက်ပျိုးရေးဒီပလိုမာနှင့် ပထမအကြိမ် မွေးမြူရေးဒီပလိုမာလက်မှတ်အပ်နှင်းပွဲ ကျင်းပ",
+    "url": "https://www.moi.gov.mm/news/92087",
+    "date": "2026-12-21",
+    "source": "MOI",
+    "category": "news",
+    "language": "my",
+    "summary": "စိုက်ပျိုးရေး၊ မွေးမြူရေးနှင့်ဆည်မြောင်းဝန်ကြီးဌာန စိုက်ပျိုးရေးဦးစီးဌာန၊ စိုက်ပျိုးရေးနှင့် မွေးမြူရေးသိပ္ပံ(မြောင်းမြ)၏ ဧကာဒသမအကြိမ် စိုက်ပျိုးရေးဒီပလိုမာနှင့် ပထမအကြိမ်မြောက် မွေးမြူရေးဒီပလိုမာ လက်မှတ်အပ်နှင်းပွဲကို ဒီဇင်ဘာ ၁၈ ရက် နံနက်ပိုင်းက မြောင်းမြမြို့ရှိ စိုက်ပျိုးရေးနှင့် မွေးမြူရေးသိပ္ပံ(မြောင်းမြ)၌ ကျင်းပသ"
+  },
+  {
+    "title": "၂၀၂၆-၂၀၂၇ ပညာသင်နှစ် ရေဆင်းစိုက်ပျိုးရေးတက္ကသိုလ်၏ (၄၉) ကြိမ်မြောက် တတိယနှစ်ဝင်ခွင့်ရရှိသူများအား ကြိုဆို",
+    "url": "https://www.moi.gov.mm/news/92085",
+    "date": "2026-12-21",
+    "source": "MOI",
+    "category": "news",
+    "language": "my",
+    "summary": "၂၀၂၆-၂၀၂၇ ပညာသင်နှစ်ရေဆင်းစိုက်ပျိုးရေးတက္ကသိုလ်၏ (၄၉)ကြိမ်မြောက် တတိယနှစ်ဝင်ခွင့် ရရှိသူများအား ကြိုဆိုပွဲကို ယနေ့မွန်းလွဲပိုင်းတွင် နေပြည်တော်ရှိ ရေဆင်းစိုက်ပျိုးရေးတက္ကသိုလ် ဘွဲ့နှင်းသဘင်ခန်းမ၌ ကျင်းပသည်။"
+  },
+  {
+    "title": "တပ်မတော်စစ်သမိုင်းပြတိုက်နှင့် အမျိုးသားပြတိုက် (နေပြည်တော်) သို့ နေပြည်တော်ကောင်စီနယ်မြေ ဇေယျာသီရိမြို့နယ်ရှိ စိုက်ပျိုးရေးတက္ကသိုလ်မှ ကျောင်းသား ကျောင်းသူများနှင့် ဆရာ ဆရာမများသွားရောက်လေ့",
+    "url": "https://www.moi.gov.mm/news/92068",
+    "date": "2026-12-20",
+    "source": "MOI",
+    "category": "news",
+    "language": "my",
+    "summary": "နိုင်ငံတော်အစိုးရ၏လမ်းညွှန်မှု၊ တပ်မတော်၏စီစဉ်ဆောင်ရွက်မှုဖြင့် တပ်မတော်စစ်သမိုင်းပြတိုက် (နေပြည်တော်) ၌ ကျောင်းသား ကျောင်းသူများ လေ့လာနိုင်ရေး စီစဉ်ဆောင်ရွက်ပေးလျက်ရှိရာ ယနေ့နံနက်ပိုင်းတွင် နေပြည်တော်ကောင်စီနယ်မြေ ဇေယျာသီရိမြို့နယ်ရှိ စိုက်ပျိုးရေးတက္ကသိုလ်မှ ကျောင်းသား ကျောင်းသူများသည် ဆရာ ဆရာမများနှင့်အတူ တပ်မတော်စစ"
+  },
+  {
+    "title": "စိုက်ပျိုးမြေများ အခြားနည်းအသုံးပြုခြင်းက နိုင်ငံ့စီးပွားဖွံ့ဖြိုးမှုကို ထိခိုက်နစ်နာစေနိုင်",
+    "url": "https://www.moi.gov.mm/news/92062",
+    "date": "2026-12-20",
+    "source": "MOI",
+    "category": "news",
+    "language": "my",
+    "summary": "မြန်မာနိုင်ငံ၏ စုစုပေါင်းအကျယ်အဝန်းသည် ၆၇၆၅၇၈ စတုရန်းကီလိုမီတာရှိပြီး စိုက်ပျိုးနိုင်သောမြေဧရိယာ (Cultivable Land) မှာ ခန့်မှန်းခြေ ၂၅ ရာခိုင်နှုန်းခန့်နှင့် လက်တွေ့စိုက်ပျိုးရေးမြေ (Agri-cultural Land) မှာ ၁၉ ရာခိုင်နှုန်းမှ ၂၀ ရာခိုင်နှုန်းဝန်းကျင်ရှိသည်။ ဧကအလိုက်မှတ်တမ်းအချို့တွင် စုစုပေါင်း ၁၆၇ ဒသမ ၁၈ သန်း ကျော်ရှိ"
+  },
+  {
+    "title": "မဟာမုနိဘုရားတွင် ငလျင်ဒဏ်ကြောင့် ပျက်စီးခဲ့သော နံရံဆေးရေးပန်းချီများကို ကင်းဗတ်ပေါ်တွင် အစားထိုးရေးဆွဲခြင်း လုပ်ငန်းဆောင်ရွက်နေမှုကို ကြည့်ရှုစစ်ဆေး",
+    "url": "https://www.moi.gov.mm/news/92035",
+    "date": "2026-12-19",
+    "source": "MOI",
+    "category": "news",
+    "language": "my",
+    "summary": "ယဉ်ကျေးမှု၊ ဟိုတယ်နှင့်ခရီးသွားလာရေးဝန်ကြီးဌာန၊ အမျိုးသားယဉ်ကျေးမှုနှင့် အနုပညာတက္ကသိုလ် များကောင်စီအစည်းအဝေးအမှတ်စဉ် (၁/၂၀၂၆) ကို ယနေ့နံနက် ၁၀ နာရီတွင် အမျိုးသားယဉ်ကျေးမှုနှင့် အနုပညာတက္ကသိုလ် (ရန်ကုန်)၊ စွယ်တော်ဆောင်အစည်းအဝေးခန်းမ၌ ကျင်းပသည်။"
+  }
+]

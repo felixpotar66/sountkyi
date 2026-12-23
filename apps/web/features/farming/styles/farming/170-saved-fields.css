@@ -1,0 +1,455 @@
+/* Account-free saved-field overview, scoped away from other process screens. */
+.farm-process .saved-fields-page {
+  padding-top: 24px;
+  background: var(--background);
+}
+.farm-process .saved-fields-page .page-intro {
+  margin-bottom: 20px;
+}
+.farm-process .saved-fields-page .page-title {
+  font-family: var(--font-sans);
+  font-size: 28px;
+}
+.farm-process .saved-field-picker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+.farm-process .saved-field-picker button {
+  height: auto;
+  min-height: 44px;
+  white-space: normal;
+  text-align: left;
+}
+.farm-process .saved-field-picker button[aria-pressed="true"],
+.farm-process .saved-dashboard-hero > button {
+  color: var(--primary-foreground);
+}
+.farm-process .saved-fields-page .farm-card-actions {
+  flex-wrap: wrap;
+  min-width: 0;
+}
+.farm-process .saved-fields-page .farm-card-actions button {
+  white-space: normal;
+  height: auto;
+  min-height: 44px;
+  max-width: 100%;
+}
+.farm-process .saved-dashboard {
+  min-width: 0;
+}
+.farm-process .saved-dashboard-hero {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  min-height: 220px;
+  padding: 28px;
+  overflow: hidden;
+  background: var(--secondary);
+}
+.farm-process .saved-dashboard-hero > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: right;
+  z-index: -2;
+}
+.farm-process .saved-dashboard-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    var(--card) 0%,
+    color-mix(in oklab, var(--card) 94%, transparent) 45%,
+    color-mix(in oklab, var(--card) 28%, transparent)
+  );
+  z-index: -1;
+}
+.farm-process .saved-dashboard-hero h2 {
+  font-size: 30px;
+  line-height: 1.5;
+  font-family: var(--font-sans);
+  overflow-wrap: anywhere;
+}
+.farm-process .saved-dashboard-hero p {
+  font-size: 14px;
+  line-height: 1.7;
+  margin-top: 10px;
+}
+.farm-process .saved-dashboard-hero > button {
+  flex-shrink: 0;
+}
+.farm-process .saved-dashboard-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 8px;
+}
+.farm-process .saved-dashboard-meta span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.farm-process .dashboard-section {
+  padding-block: 24px;
+  border-bottom: 1px solid var(--border);
+}
+.farm-process .dashboard-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+.farm-process .saved-dashboard h3 {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 20px;
+  line-height: 1.6;
+  font-family: var(--font-sans);
+  font-weight: 700;
+}
+.farm-process .saved-dashboard h3 svg {
+  flex-shrink: 0;
+  color: var(--primary);
+}
+.farm-process .dashboard-section-heading button {
+  white-space: normal;
+  height: auto;
+  min-height: 44px;
+}
+.farm-process .dashboard-caption {
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--muted-foreground);
+  margin-block: 8px 14px;
+}
+.farm-process .dashboard-crop-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.farm-process .dashboard-crop {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--border);
+  background: var(--card);
+  border-radius: 8px;
+  overflow: hidden;
+  min-width: 0;
+}
+.farm-process .dashboard-crop-picture {
+  aspect-ratio: 2.1;
+  background: var(--secondary);
+  overflow: hidden;
+}
+.farm-process .dashboard-crop-picture .crop-art {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0;
+}
+.farm-process .dashboard-crop-content {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 10px;
+  padding: 16px;
+  flex: 1;
+}
+.farm-process .dashboard-crop-content h4 {
+  font-size: 21px;
+  line-height: 1.5;
+  font-weight: 700;
+}
+.farm-process .dashboard-crop-content p {
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0;
+}
+.farm-process .dashboard-crop-content .dashboard-caption {
+  font-size: 12px;
+}
+.farm-process .dashboard-caution {
+  background: var(--soft-sand);
+  padding: 10px;
+  width: 100%;
+  border-radius: 4px;
+}
+.farm-process .dashboard-crop-content > button {
+  margin-top: auto;
+  width: 100%;
+  min-height: 44px;
+  white-space: normal;
+  height: auto;
+}
+.farm-process .dashboard-condition-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 16px;
+}
+.farm-process .dashboard-condition {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 8px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 16px;
+  background: var(--card);
+  min-width: 0;
+}
+.farm-process .dashboard-condition.is-rain {
+  background: var(--soft-sky);
+}
+.farm-process .dashboard-condition.is-temperature {
+  background: var(--soft-sand);
+}
+.farm-process .dashboard-condition.is-moisture {
+  background: var(--soft-green);
+}
+.farm-process .dashboard-condition h4 {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+.farm-process .dashboard-condition strong {
+  font-size: 28px;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+.farm-process .dashboard-condition p,
+.farm-process .dashboard-condition small {
+  font-size: 12px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+.farm-process .dashboard-condition small {
+  margin-top: auto;
+  color: var(--muted-foreground);
+}
+.farm-process .dashboard-details {
+  border-top: 1px solid var(--border);
+  margin-top: 10px;
+}
+.farm-process .dashboard-details > summary {
+  min-height: 48px;
+  padding-block: 14px;
+  font-size: 14px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.farm-process .saved-dashboard .climate-card,
+.farm-process .saved-dashboard .soil-card {
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  box-shadow: none;
+  background: transparent;
+}
+.farm-process .dashboard-advisor {
+  background: var(--secondary);
+  padding: 24px;
+  margin-top: 24px;
+}
+.farm-process .dashboard-advisor-actions {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 18px;
+}
+.farm-process .dashboard-advisor-actions button {
+  flex-direction: column;
+  white-space: normal;
+  height: auto;
+  min-height: 112px;
+  line-height: 1.6;
+  padding: 14px 10px;
+  gap: 8px;
+  background: var(--card);
+  font-size: 14px;
+}
+.farm-process .dashboard-advisor-actions button > svg:last-child {
+  display: none;
+}
+.farm-process .dashboard-bottom {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+}
+.farm-process .dashboard-bottom p {
+  font-size: 14px;
+  line-height: 1.7;
+  margin-block: 10px;
+}
+.farm-process .dashboard-bottom button {
+  height: auto;
+  min-height: 44px;
+  white-space: normal;
+  margin-top: 12px;
+}
+.farm-process .dashboard-comparison-pictures {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 16px;
+}
+.farm-process .dashboard-comparison-pictures > div {
+  width: 88px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 13px;
+}
+.farm-process .dashboard-comparison-pictures .crop-art {
+  width: 88px;
+  height: 68px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+.farm-process .dashboard-reliability > div {
+  border-bottom: 1px solid var(--border);
+  padding-block: 12px;
+}
+.farm-process .dashboard-reliability a {
+  font-size: 14px;
+  font-weight: 650;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.farm-process .dashboard-reliability small {
+  color: var(--muted-foreground);
+  font-size: 12px;
+}
+.farm-process .dashboard-unavailable {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding-block: 16px;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.farm-process .dashboard-disclaimer {
+  border-left: 3px solid var(--accent);
+  padding: 12px;
+  background: var(--soft-sand);
+  font-size: 14px;
+  line-height: 1.7;
+  margin-top: 14px;
+}
+.farm-process .saved-management-title {
+  font-size: 22px;
+  margin-block: 32px 16px;
+  font-family: var(--font-sans);
+}
+.farm-process .next-year-recommendations .dashboard-crop-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.farm-process .next-year-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.farm-process .next-year-dates {
+  display: grid;
+  gap: 10px;
+  border-top: 1px solid var(--border);
+  padding-top: 12px;
+  width: 100%;
+  font-size: 14px;
+  line-height: 1.7;
+}
+.farm-process .next-year-dates dt {
+  font-weight: 700;
+  color: var(--primary);
+}
+.farm-process .next-year-dates dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.farm-process .next-year-recommendations .dashboard-details {
+  width: 100%;
+}
+.farm-process .next-year-recommendations .dashboard-details p {
+  margin-block: 12px;
+}
+.farm-process .next-year-recommendations .dashboard-caution svg {
+  display: inline;
+  margin-right: 6px;
+}
+@media (max-width: 700px) {
+  .farm-process .next-year-recommendations .dashboard-crop-grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 1100px) {
+  .farm-process .dashboard-condition-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .farm-process .dashboard-crop-grid {
+    gap: 10px;
+  }
+  .farm-process .dashboard-crop-content {
+    padding: 12px;
+  }
+  .farm-process .saved-dashboard-hero {
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+}
+@media (max-width: 700px) {
+  .farm-process .saved-fields-page .container {
+    padding-inline: 16px;
+  }
+  .farm-process .dashboard-crop-grid,
+  .farm-process .dashboard-bottom {
+    grid-template-columns: 1fr;
+  }
+  .farm-process .dashboard-advisor-actions {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .farm-process .dashboard-section-heading {
+    align-items: start;
+    flex-wrap: wrap;
+  }
+  .farm-process .saved-dashboard-hero {
+    padding: 20px 16px;
+    min-height: 240px;
+  }
+  .farm-process .saved-dashboard-hero h2 {
+    font-size: 24px;
+  }
+  .farm-process .saved-dashboard-hero::before {
+    background: color-mix(in oklab, var(--card) 88%, transparent);
+  }
+  .farm-process .dashboard-condition {
+    padding: 12px;
+  }
+  .farm-process .dashboard-condition strong {
+    font-size: 24px;
+  }
+  .farm-process .dashboard-advisor {
+    padding: 18px 14px;
+  }
+  .farm-process .saved-dashboard h3 {
+    font-size: 18px;
+  }
+}
+

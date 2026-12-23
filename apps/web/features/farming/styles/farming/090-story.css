@@ -1,0 +1,640 @@
+.farm-process .story-page {
+  background: var(--background);
+}
+.farm-process .story-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 15px;
+}
+.farm-process .story-head .eyebrow {
+  color: var(--accent);
+  margin-bottom: 5px;
+}
+.farm-process .story-head .lead {
+  font-size: 14px;
+  max-width: 75ch;
+  margin-top: 5px;
+}
+.farm-process .story-head > .pill {
+  flex: none;
+  margin-top: 10px;
+}
+.farm-process .story-disclaimer {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 11px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--soft-sand);
+  color: var(--accent);
+  font-size: 11.5px;
+  line-height: 1.55;
+  margin-bottom: 15px;
+}
+.farm-process .story-disclaimer svg {
+  flex: none;
+  margin-top: 1px;
+}
+.farm-process .story-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 360px;
+  gap: 18px;
+  align-items: start;
+}
+.farm-process .story-scene {
+  position: relative;
+  min-height: 500px;
+  height: clamp(500px, 64vh, 690px);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: linear-gradient(180deg, var(--panel-3) 0%, var(--panel-3) 46%, var(--panel-3) 100%);
+  box-shadow: var(--farm-shadow);
+  overflow: hidden;
+  isolation: isolate;
+}
+.farm-process .story-scene--2d {
+  height: auto;
+  min-height: 0;
+  padding: 16px;
+  background: var(--panel-3);
+  overflow: visible;
+}
+.farm-process .story-canvas-wrap {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+}
+.farm-process .story-loading {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: var(--muted-foreground);
+  font-size: 11px;
+  background: var(--panel-3);
+}
+.farm-process .story-loading-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--primary);
+  animation: map-pulse 1.5s infinite;
+}
+.farm-process .story-canvas-wrap canvas {
+  touch-action: none;
+}
+.farm-process .scene-overlay-top {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  right: 14px;
+  z-index: 3;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  pointer-events: none;
+}
+.farm-process .scene-brand-chip,
+.farm-process .scene-illustrative {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: color-mix(in oklab, var(--card) 92%, transparent);
+  border: 1px solid color-mix(in oklab, var(--card) 92%, transparent);
+  box-shadow: var(--farm-shadow);
+  color: var(--muted-foreground);
+  font-size: 9.5px;
+  font-weight: 650;
+  backdrop-filter: blur(10px);
+}
+.farm-process .scene-brand-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--primary);
+}
+.farm-process .scene-illustrative {
+  color: var(--accent);
+  background: color-mix(in oklab, var(--foreground) 12%, transparent);
+}
+.farm-process .scene-overlay-bottom {
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: 14px;
+  z-index: 3;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  pointer-events: none;
+}
+.farm-process .scene-active-label {
+  display: grid;
+  gap: 1px;
+  min-width: 160px;
+  padding: 9px 13px;
+  border-radius: 8px;
+  background: color-mix(in oklab, var(--card) 92%, transparent);
+  box-shadow: var(--farm-shadow);
+  backdrop-filter: blur(10px);
+  pointer-events: auto;
+}
+.farm-process .scene-active-label span {
+  color: var(--muted-foreground);
+  font-size: 8px;
+  font-weight: 650;
+}
+.farm-process .scene-active-label strong {
+  color: var(--primary);
+  font-size: 12.5px;
+  line-height: 1.35;
+}
+.farm-process .scene-active-label em {
+  color: var(--muted-foreground);
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 600;
+}
+.farm-process .scene-legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  pointer-events: auto;
+}
+.farm-process .scene-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 4px 7px;
+  border-radius: 8px;
+  background: color-mix(in oklab, var(--card) 92%, transparent);
+  color: var(--muted-foreground);
+  font-size: 8px;
+  line-height: 1.3;
+  backdrop-filter: blur(7px);
+}
+.farm-process .scene-hint {
+  position: absolute;
+  right: 0;
+  bottom: 36px;
+  color: color-mix(in oklab, var(--foreground) 12%, transparent);
+  font-size: 8px;
+  pointer-events: none;
+}
+.farm-process .scene-reset {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 30px;
+  padding: 4px 8px;
+  border: 1px solid color-mix(in oklab, var(--foreground) 12%, transparent);
+  border-radius: 8px;
+  background: color-mix(in oklab, var(--card) 92%, transparent);
+  color: var(--muted-foreground);
+  font-size: 8px;
+  pointer-events: auto;
+  backdrop-filter: blur(7px);
+}
+.farm-process .story-controls {
+  display: grid;
+  gap: 15px;
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--card);
+  box-shadow: var(--farm-shadow);
+}
+.farm-process .control-label {
+  display: block;
+  color: var(--muted-foreground);
+  font-size: 8.5px;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: uppercase;
+  line-height: 1.4;
+  margin-bottom: 5px;
+}
+.farm-process:lang(my) .control-label {
+  letter-spacing: 0;
+  text-transform: none;
+  font-size: 9.5px;
+}
+.farm-process .strategy-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.farm-process .strategy-tabs button {
+  flex: 1 1 auto;
+  min-height: 42px;
+  padding: 7px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--card);
+  color: var(--muted-foreground);
+  font-size: 10px;
+  font-weight: 650;
+  line-height: 1.35;
+}
+.farm-process .strategy-tabs button:hover {
+  border-color: var(--border);
+  color: var(--primary);
+}
+.farm-process .strategy-tabs button.is-active {
+  border-color: var(--primary);
+  background: var(--primary);
+  color: var(--accent-ink);
+}
+.farm-process .story-active-card {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px;
+  border-radius: 8px;
+  background: var(--card);
+}
+.farm-process .story-active-art {
+  width: 55px;
+  height: 54px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  background: var(--card);
+  overflow: hidden;
+}
+.farm-process .story-active-art .crop-art {
+  width: 55px;
+}
+.farm-process .story-active-card > div:not(.story-active-art) {
+  display: grid;
+  min-width: 0;
+}
+.farm-process .story-active-card .control-label {
+  margin-bottom: 0;
+}
+.farm-process .story-active-card strong {
+  font-size: 14px;
+  line-height: 1.35;
+}
+.farm-process .story-active-card span:not(.control-label) {
+  color: var(--muted-foreground);
+  font-size: 9px;
+  line-height: 1.4;
+}
+.farm-process .story-active-rain {
+  margin-left: auto;
+  color: var(--muted-foreground);
+  flex: none;
+}
+.farm-process .story-control-block {
+  min-width: 0;
+}
+.farm-process .slider-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 3px;
+}
+.farm-process .slider-head label {
+  color: var(--muted-foreground);
+  font-size: 11px;
+  font-weight: 700;
+}
+.farm-process .slider-head span {
+  color: var(--muted-foreground);
+  font-size: 9px;
+}
+.farm-process .story-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 30px;
+  background: transparent;
+  cursor: pointer;
+}
+.farm-process .story-slider::-webkit-slider-runnable-track {
+  height: 5px;
+  border-radius: 8px;
+  background: linear-gradient(90deg, var(--primary), var(--border));
+}
+.farm-process .story-slider::-moz-range-track {
+  height: 5px;
+  border-radius: 8px;
+  background: linear-gradient(90deg, var(--primary), var(--border));
+}
+.farm-process .story-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 20px;
+  height: 20px;
+  margin-top: -7.5px;
+  border-radius: 50%;
+  background: var(--card);
+  border: 2px solid var(--primary);
+  box-shadow: var(--farm-shadow);
+}
+.farm-process .story-slider::-moz-range-thumb {
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  background: var(--card);
+  border: 2px solid var(--primary);
+}
+.farm-process .story-slider-labels {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--muted-foreground);
+  font-size: 8px;
+  margin-top: -3px;
+}
+.farm-process .playback-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 8px;
+}
+.farm-process .playback-controls .btn {
+  flex: 1;
+  font-size: 10px;
+  min-height: 40px;
+  padding: 6px 9px;
+}
+.farm-process .story-motion-note {
+  margin-top: 4px;
+  font-size: 9px;
+  line-height: 1.45;
+}
+.farm-process .story-notes {
+  display: grid;
+  gap: 6px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+.farm-process .story-notes p {
+  display: grid;
+  grid-template-columns: 16px 1fr;
+  gap: 4px;
+  align-items: start;
+  color: var(--muted-foreground);
+  font-size: 9px;
+  line-height: 1.5;
+}
+.farm-process .story-notes svg {
+  margin-top: 1px;
+}
+.farm-process .story-controls-foot {
+  display: grid;
+  gap: 8px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+.farm-process .story-draft-label {
+  color: var(--muted-foreground);
+  font-size: 8px;
+  line-height: 1.4;
+}
+.farm-process .story-crop-labels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.farm-process .story-fineprint {
+  color: var(--muted-foreground);
+  font-size: 9.5px;
+  line-height: 1.5;
+  margin-top: 12px;
+}
+.farm-process .timeline-2d {
+  width: 100%;
+}
+.farm-process .timeline-2d-title {
+  font-size: 17px;
+  line-height: 1.35;
+  margin-bottom: 3px;
+}
+.timeline-2d-.farm-process {
+  color: var(--muted-foreground);
+  font-size: 10.5px;
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+.farm-process .timeline-2d-list {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 7px;
+}
+.farm-process .timeline-2d-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-height: 170px;
+  padding: 9px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--card);
+  color: var(--foreground);
+  text-align: left;
+  transition:
+    border-color 150ms ease,
+    transform 150ms ease,
+    box-shadow 150ms ease;
+}
+.farm-process .timeline-2d-card:hover {
+  border-color: var(--border);
+  transform: translateY(-2px);
+}
+.farm-process .timeline-2d-card.is-active {
+  border-color: var(--primary);
+  box-shadow: var(--farm-shadow);
+}
+.farm-process .timeline-2d-card.is-current {
+  background: var(--card);
+}
+.farm-process .timeline-2d-art {
+  position: relative;
+  width: 100%;
+  height: 70px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  background: var(--card);
+  overflow: hidden;
+}
+.farm-process .timeline-2d-art .crop-art {
+  width: 74px;
+  height: 64px;
+}
+.farm-process .timeline-rain {
+  position: absolute;
+  right: 8px;
+  top: 6px;
+  display: flex;
+  gap: 2px;
+}
+.farm-process .timeline-rain i {
+  display: block;
+  width: 1.5px;
+  height: 9px;
+  border-radius: 8px;
+  background: var(--muted-foreground);
+  transform: rotate(15deg);
+}
+.farm-process .timeline-2d-step {
+  display: inline-flex;
+  margin-top: 6px;
+  padding: 1px 5px;
+  border-radius: 8px;
+  background: var(--panel-3);
+  color: var(--muted-foreground);
+  font-size: 7px;
+  font-weight: 700;
+}
+.farm-process .timeline-2d-step.now {
+  background: var(--primary);
+  color: var(--accent-ink);
+}
+.farm-process .timeline-2d-season {
+  color: var(--muted-foreground);
+  font-size: 8px;
+  line-height: 1.35;
+  margin-top: 3px;
+}
+.farm-process .timeline-2d-card strong {
+  font-size: 11.5px;
+  line-height: 1.35;
+  margin-top: 1px;
+}
+.farm-process .timeline-2d-soil {
+  display: flex;
+  width: 100%;
+  height: 9px;
+  margin-top: auto;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.farm-process .timeline-2d-soil i {
+  flex: 1;
+}
+.farm-process .timeline-2d-soil i:nth-child(1) {
+  background: var(--accent);
+}
+.farm-process .timeline-2d-soil i:nth-child(2) {
+  background: var(--accent);
+}
+.farm-process .timeline-2d-soil i:nth-child(3) {
+  background: var(--accent);
+}
+.farm-process .timeline-2d-foot {
+  color: var(--muted-foreground);
+  font-size: 8.5px;
+  line-height: 1.45;
+  margin-top: 8px;
+}
+@media (max-width: 1050px) {
+  .farm-process .story-layout {
+    grid-template-columns: minmax(0, 1fr) 330px;
+  }
+  .farm-process .timeline-2d-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 900px) {
+  .farm-process .story-head {
+    flex-direction: column;
+    gap: 0;
+  }
+  .farm-process .story-layout {
+    grid-template-columns: 1fr;
+  }
+  .farm-process .story-scene {
+    height: 56vh;
+    min-height: 380px;
+  }
+  .farm-process .story-controls {
+    padding: 16px;
+  }
+  .farm-process .strategy-tabs button {
+    min-height: 44px;
+    font-size: 11px;
+  }
+  .farm-process .timeline-2d-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 640px) {
+  .farm-process .story-scene {
+    height: 50vh;
+    min-height: 340px;
+    border-radius: 8px;
+  }
+  .farm-process .scene-overlay-top {
+    top: 9px;
+    left: 9px;
+    right: 9px;
+  }
+  .farm-process .scene-overlay-bottom {
+    left: 9px;
+    right: 9px;
+    bottom: 9px;
+  }
+  .farm-process .scene-brand-chip,
+  .farm-process .scene-illustrative {
+    padding: 5px 8px;
+    font-size: 8px;
+  }
+  .farm-process .scene-active-label {
+    min-width: 0;
+    padding: 7px 10px;
+  }
+  .farm-process .scene-active-label strong {
+    font-size: 11px;
+  }
+  .farm-process .scene-legend {
+    display: none;
+  }
+  .farm-process .scene-hint,
+  .farm-process .scene-reset {
+    display: none;
+  }
+  .farm-process .timeline-2d {
+    padding: 3px;
+  }
+  .farm-process .timeline-2d-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .farm-process .timeline-2d-card {
+    min-height: 160px;
+  }
+  .farm-process .story-head .page-title {
+    font-size: 28px;
+  }
+  .farm-process .story-disclaimer {
+    font-size: 10.5px;
+  }
+  .farm-process .story-active-art {
+    width: 48px;
+    height: 48px;
+  }
+  .farm-process .story-active-art .crop-art {
+    width: 48px;
+  }
+  .farm-process .story-head > .pill {
+    align-self: flex-start;
+    margin-top: 0;
+  }
+}
+

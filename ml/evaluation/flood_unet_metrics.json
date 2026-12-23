@@ -1,0 +1,489 @@
+{
+  "model": {
+    "id": "sountkyi-flood-unet",
+    "name": "FloodUNet v1",
+    "architecture": "Compact U-Net (base 24, 4 down/up stages), 2-channel SAR input",
+    "params": 4367857,
+    "checkpoint": "ml/checkpoints/flood_unet_v1.pt",
+    "checkpoint_sha256": "01e444b3dfcbb7bfcfc68bd412b8fc01e6a8b96923526ad84ee15f0d31d28852",
+    "threshold": 0.5,
+    "input": "Sentinel-1 GRD backscatter dB (VV, VH), 512×512 chips, normalised with clip [-35, 5] dB",
+    "norm": {
+      "clip": [
+        -35.0,
+        5.0
+      ],
+      "mean": [
+        -10.896,
+        -17.587
+      ],
+      "std": [
+        5.468,
+        5.254
+      ]
+    }
+  },
+  "training": {
+    "dataset": "Sen1Floods11 v1.1 hand-labelled S1 chips (431 chips, 303 train / 68 val / 60 test)",
+    "seed": 42,
+    "epochs": 30,
+    "batch_size": 8,
+    "crop": 256,
+    "optimizer": "AdamW",
+    "lr": 0.0015,
+    "weight_decay": 0.0001,
+    "scheduler": "CosineAnnealingLR",
+    "loss": "masked BCE + soft Dice",
+    "augmentation": "random 256×256 crop, flips, rot90, ±0.6 dB channel jitter",
+    "device": "mps",
+    "torch": "2.16.0",
+    "platform": "macOS-26.0.1-arm64-arm-64bit-Mach-O",
+    "processor": "arm",
+    "trained_at": "2026-12-20T10:12:01.956041+00:00",
+    "elapsed_seconds": 504.1,
+    "best_epoch": 19,
+    "best_val_dice": 0.6733,
+    "best_val_iou": 0.5075,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 1.2793,
+        "lr": 0.0015,
+        "val_loss": null,
+        "val_dice": 0.5762,
+        "val_iou": 0.4047,
+        "val_precision": 0.696,
+        "val_recall": 0.4915,
+        "seconds": 15.5
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.9839,
+        "lr": 0.001496,
+        "val_loss": null,
+        "val_dice": 0.6229,
+        "val_iou": 0.4523,
+        "val_precision": 0.6235,
+        "val_recall": 0.6223,
+        "seconds": 15.3
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.9845,
+        "lr": 0.001484,
+        "val_loss": null,
+        "val_dice": 0.5337,
+        "val_iou": 0.364,
+        "val_precision": 0.4211,
+        "val_recall": 0.7285,
+        "seconds": 15.2
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.9528,
+        "lr": 0.001464,
+        "val_loss": null,
+        "val_dice": 0.6407,
+        "val_iou": 0.4714,
+        "val_precision": 0.6237,
+        "val_recall": 0.6587,
+        "seconds": 15.0
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.9093,
+        "lr": 0.001436,
+        "val_loss": null,
+        "val_dice": 0.6286,
+        "val_iou": 0.4584,
+        "val_precision": 0.5604,
+        "val_recall": 0.7156,
+        "seconds": 15.0
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.888,
+        "lr": 0.0014,
+        "val_loss": null,
+        "val_dice": 0.6666,
+        "val_iou": 0.4999,
+        "val_precision": 0.6316,
+        "val_recall": 0.7057,
+        "seconds": 15.0
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.906,
+        "lr": 0.001358,
+        "val_loss": null,
+        "val_dice": 0.563,
+        "val_iou": 0.3918,
+        "val_precision": 0.5653,
+        "val_recall": 0.5608,
+        "seconds": 14.7
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.8725,
+        "lr": 0.001309,
+        "val_loss": null,
+        "val_dice": 0.2848,
+        "val_iou": 0.166,
+        "val_precision": 0.6699,
+        "val_recall": 0.1808,
+        "seconds": 15.1
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.8916,
+        "lr": 0.001254,
+        "val_loss": null,
+        "val_dice": 0.5643,
+        "val_iou": 0.3931,
+        "val_precision": 0.5313,
+        "val_recall": 0.6018,
+        "seconds": 14.8
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.8893,
+        "lr": 0.001193,
+        "val_loss": null,
+        "val_dice": 0.3057,
+        "val_iou": 0.1804,
+        "val_precision": 0.7641,
+        "val_recall": 0.191,
+        "seconds": 14.7
+      },
+      {
+        "epoch": 11,
+        "train_loss": 0.8995,
+        "lr": 0.001128,
+        "val_loss": null,
+        "val_dice": 0.3971,
+        "val_iou": 0.2477,
+        "val_precision": 0.6134,
+        "val_recall": 0.2936,
+        "seconds": 14.8
+      },
+      {
+        "epoch": 12,
+        "train_loss": 0.8364,
+        "lr": 0.001058,
+        "val_loss": null,
+        "val_dice": 0.6346,
+        "val_iou": 0.4648,
+        "val_precision": 0.6651,
+        "val_recall": 0.6069,
+        "seconds": 15.0
+      },
+      {
+        "epoch": 13,
+        "train_loss": 0.8523,
+        "lr": 0.000985,
+        "val_loss": null,
+        "val_dice": 0.6388,
+        "val_iou": 0.4693,
+        "val_precision": 0.5893,
+        "val_recall": 0.6974,
+        "seconds": 15.2
+      },
+      {
+        "epoch": 14,
+        "train_loss": 0.8575,
+        "lr": 0.00091,
+        "val_loss": null,
+        "val_dice": 0.4647,
+        "val_iou": 0.3027,
+        "val_precision": 0.584,
+        "val_recall": 0.3859,
+        "seconds": 15.6
+      },
+      {
+        "epoch": 15,
+        "train_loss": 0.8565,
+        "lr": 0.000833,
+        "val_loss": null,
+        "val_dice": 0.658,
+        "val_iou": 0.4903,
+        "val_precision": 0.639,
+        "val_recall": 0.6781,
+        "seconds": 16.3
+      },
+      {
+        "epoch": 16,
+        "train_loss": 0.8615,
+        "lr": 0.000755,
+        "val_loss": null,
+        "val_dice": 0.6281,
+        "val_iou": 0.4578,
+        "val_precision": 0.5852,
+        "val_recall": 0.6778,
+        "seconds": 16.8
+      },
+      {
+        "epoch": 17,
+        "train_loss": 0.862,
+        "lr": 0.000677,
+        "val_loss": null,
+        "val_dice": 0.6287,
+        "val_iou": 0.4585,
+        "val_precision": 0.7396,
+        "val_recall": 0.5467,
+        "seconds": 17.2
+      },
+      {
+        "epoch": 18,
+        "train_loss": 0.8439,
+        "lr": 0.0006,
+        "val_loss": null,
+        "val_dice": 0.6022,
+        "val_iou": 0.4309,
+        "val_precision": 0.6862,
+        "val_recall": 0.5366,
+        "seconds": 17.4
+      },
+      {
+        "epoch": 19,
+        "train_loss": 0.8252,
+        "lr": 0.000525,
+        "val_loss": null,
+        "val_dice": 0.6733,
+        "val_iou": 0.5075,
+        "val_precision": 0.6574,
+        "val_recall": 0.6899,
+        "seconds": 17.5
+      },
+      {
+        "epoch": 20,
+        "train_loss": 0.8498,
+        "lr": 0.000452,
+        "val_loss": null,
+        "val_dice": 0.4707,
+        "val_iou": 0.3078,
+        "val_precision": 0.7234,
+        "val_recall": 0.3489,
+        "seconds": 17.5
+      },
+      {
+        "epoch": 21,
+        "train_loss": 0.8295,
+        "lr": 0.000383,
+        "val_loss": null,
+        "val_dice": 0.6382,
+        "val_iou": 0.4687,
+        "val_precision": 0.6618,
+        "val_recall": 0.6163,
+        "seconds": 17.7
+      },
+      {
+        "epoch": 22,
+        "train_loss": 0.836,
+        "lr": 0.000317,
+        "val_loss": null,
+        "val_dice": 0.6461,
+        "val_iou": 0.4772,
+        "val_precision": 0.6903,
+        "val_recall": 0.6073,
+        "seconds": 17.5
+      },
+      {
+        "epoch": 23,
+        "train_loss": 0.8201,
+        "lr": 0.000256,
+        "val_loss": null,
+        "val_dice": 0.6588,
+        "val_iou": 0.4912,
+        "val_precision": 0.6713,
+        "val_recall": 0.6467,
+        "seconds": 17.2
+      },
+      {
+        "epoch": 24,
+        "train_loss": 0.8333,
+        "lr": 0.000201,
+        "val_loss": null,
+        "val_dice": 0.6426,
+        "val_iou": 0.4734,
+        "val_precision": 0.7097,
+        "val_recall": 0.5871,
+        "seconds": 18.2
+      },
+      {
+        "epoch": 25,
+        "train_loss": 0.809,
+        "lr": 0.000152,
+        "val_loss": null,
+        "val_dice": 0.6268,
+        "val_iou": 0.4565,
+        "val_precision": 0.6769,
+        "val_recall": 0.5837,
+        "seconds": 18.2
+      },
+      {
+        "epoch": 26,
+        "train_loss": 0.8198,
+        "lr": 0.00011,
+        "val_loss": null,
+        "val_dice": 0.6576,
+        "val_iou": 0.4898,
+        "val_precision": 0.6702,
+        "val_recall": 0.6454,
+        "seconds": 18.1
+      },
+      {
+        "epoch": 27,
+        "train_loss": 0.7762,
+        "lr": 7.4e-05,
+        "val_loss": null,
+        "val_dice": 0.6367,
+        "val_iou": 0.467,
+        "val_precision": 0.6647,
+        "val_recall": 0.6109,
+        "seconds": 18.4
+      },
+      {
+        "epoch": 28,
+        "train_loss": 0.8161,
+        "lr": 4.6e-05,
+        "val_loss": null,
+        "val_dice": 0.6319,
+        "val_iou": 0.4619,
+        "val_precision": 0.6474,
+        "val_recall": 0.6172,
+        "seconds": 18.6
+      },
+      {
+        "epoch": 29,
+        "train_loss": 0.7999,
+        "lr": 2.6e-05,
+        "val_loss": null,
+        "val_dice": 0.6406,
+        "val_iou": 0.4713,
+        "val_precision": 0.6607,
+        "val_recall": 0.6217,
+        "seconds": 18.6
+      },
+      {
+        "epoch": 30,
+        "train_loss": 0.8094,
+        "lr": 1.4e-05,
+        "val_loss": null,
+        "val_dice": 0.6394,
+        "val_iou": 0.4699,
+        "val_precision": 0.675,
+        "val_recall": 0.6074,
+        "seconds": 18.9
+      }
+    ]
+  },
+  "split": {
+    "strategy": "event-grouped holdout (no event appears in more than one split)",
+    "note": "Official v1.1 CSVs are random patch splits with the same events in train/valid/test; they were regrouped by event for an honest transfer estimate.",
+    "train_events": [
+      "Ghana",
+      "India",
+      "Nigeria",
+      "Pakistan",
+      "Paraguay",
+      "USA"
+    ],
+    "valid_events": [
+      "Somalia",
+      "Sri-Lanka"
+    ],
+    "test_events": [
+      "Mekong",
+      "Spain"
+    ],
+    "chips": {
+      "train": 303,
+      "valid": 68,
+      "test": 60
+    }
+  },
+  "test": {
+    "tp": 2440713,
+    "fp": 423184,
+    "fn": 295971,
+    "tn": 11699116,
+    "iou": 0.7724,
+    "dice": 0.8716,
+    "precision": 0.8522,
+    "recall": 0.8919,
+    "accuracy": 0.9516,
+    "mean_chip_iou": 0.506,
+    "mean_chip_dice": 0.5939,
+    "chips": 60,
+    "per_event": {
+      "Mekong": {
+        "chips": 30,
+        "tp": 1536877,
+        "fp": 101111,
+        "fn": 183307,
+        "tn": 5309887,
+        "iou": 0.8438,
+        "dice": 0.9153,
+        "precision": 0.9383,
+        "recall": 0.8934,
+        "accuracy": 0.9601
+      },
+      "Spain": {
+        "chips": 30,
+        "tp": 903836,
+        "fp": 322073,
+        "fn": 112664,
+        "tn": 6389229,
+        "iou": 0.6752,
+        "dice": 0.8061,
+        "precision": 0.7373,
+        "recall": 0.8892,
+        "accuracy": 0.9437
+      }
+    }
+  },
+  "baselines": {
+    "vv_otsu_global": {
+      "threshold_db": -17.73,
+      "tp": 1937319,
+      "fp": 110266,
+      "fn": 799365,
+      "tn": 12012034,
+      "iou": 0.6805,
+      "dice": 0.8099,
+      "precision": 0.9461,
+      "recall": 0.7079,
+      "accuracy": 0.9388
+    },
+    "vv_otsu_per_chip": {
+      "mean_threshold_db": -12.41,
+      "tp": 2267361,
+      "fp": 3590947,
+      "fn": 469323,
+      "tn": 8531353,
+      "iou": 0.3583,
+      "dice": 0.5276,
+      "precision": 0.387,
+      "recall": 0.8285,
+      "accuracy": 0.7267
+    },
+    "vv_fixed_minus17db": {
+      "threshold_db": -17.0,
+      "tp": 2032818,
+      "fp": 154383,
+      "fn": 703866,
+      "tn": 11967917,
+      "iou": 0.7031,
+      "dice": 0.8257,
+      "precision": 0.9294,
+      "recall": 0.7428,
+      "accuracy": 0.9422
+    }
+  },
+  "caveats": [
+    "The model generalizes across flood regimes from Sen1Floods11 training events and is deployed nationwide, with the Bago (Sep 2024) case as its validated reference.",
+    "Sen1Floods11 chips are 512×512 chips in EPSG:4326 with pre-computed dB backscatter; Bago inference aligns scale approximately (see method notes).",
+    "Test events (Spain, Mekong) are geographically distinct from training events; domain shift to Myanmar is larger still.",
+    "Labels mark all water (including permanent water); operational flood extent excludes a permanent-water baseline."
+  ]
+}

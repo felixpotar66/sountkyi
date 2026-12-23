@@ -1,0 +1,414 @@
+/* Print-friendly field plan. Scoped to .farm-process and mapped to the site's
+   semantic tokens so the public theme and all other pages stay unchanged. */
+.farm-process .plan-page {
+  padding: 26px 0 64px;
+  background:
+    radial-gradient(
+      circle at 12% 0%,
+      color-mix(in oklab, var(--accent) 10%, transparent),
+      transparent 36%
+    ),
+    var(--background);
+}
+.farm-process .plan-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+.farm-process .plan-sheet {
+  max-width: 1020px;
+  margin: 0 auto;
+  padding: 42px 46px 34px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg, 1rem);
+  background: var(--card);
+  box-shadow: var(--farm-shadow);
+}
+.farm-process .plan-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  padding-bottom: 22px;
+  border-bottom: 2px solid var(--border);
+}
+.farm-process .plan-title {
+  margin: 4px 0 8px;
+  font-size: clamp(30px, 4vw, 46px);
+  line-height: 1.16;
+}
+.farm-process .plan-subtitle {
+  max-width: 62ch;
+  color: var(--muted-foreground);
+  font-size: 14px;
+  line-height: 1.6;
+}
+.farm-process .plan-header-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+  flex-shrink: 0;
+}
+.farm-process .plan-demo-note {
+  margin-top: 14px;
+  padding: 10px 14px;
+  border-radius: var(--radius-sm, 8px);
+  background: var(--secondary);
+  color: var(--accent);
+  font-size: 12px;
+  line-height: 1.55;
+}
+.farm-process .plan-section {
+  padding-top: 24px;
+}
+.farm-process .plan-section h2 {
+  margin: 0 0 6px;
+  font-size: 19px;
+  line-height: 1.3;
+}
+.farm-process .plan-section-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 12px;
+}
+.farm-process .plan-section-head p,
+.farm-process .plan-section-intro {
+  margin: 0;
+  max-width: 72ch;
+  color: var(--muted-foreground);
+  font-size: 13px;
+  line-height: 1.6;
+}
+.farm-process .plan-summary-grid,
+.farm-process .plan-climate-grid,
+.farm-process .plan-local-grid {
+  display: grid;
+  gap: 10px;
+  margin: 12px 0 0;
+}
+.farm-process .plan-summary-grid,
+.farm-process .plan-climate-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.farm-process .plan-climate-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.farm-process .plan-summary-grid > div,
+.farm-process .plan-climate-grid > div,
+.farm-process .plan-local-grid > div {
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm, 8px);
+  background: var(--panel-3);
+}
+.farm-process .plan-summary-grid dt,
+.farm-process .plan-climate-grid dt,
+.farm-process .plan-local-grid dt {
+  margin: 0 0 3px;
+  color: var(--muted-foreground);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.farm-process .plan-summary-grid dd,
+.farm-process .plan-climate-grid dd,
+.farm-process .plan-local-grid dd {
+  margin: 0;
+  color: var(--foreground);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.45;
+}
+.farm-process .plan-climate-wide {
+  grid-column: 1 / -1;
+}
+.farm-process .plan-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.farm-process .plan-option {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md, 12px);
+  background: var(--card);
+}
+.farm-process .plan-option-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+.farm-process .plan-option-label {
+  margin: 0 0 2px;
+  color: var(--accent);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+.farm-process .plan-option h3 {
+  margin: 0;
+  font-size: 21px;
+  line-height: 1.2;
+}
+.farm-process .plan-option-family {
+  margin: 3px 0 0;
+  color: var(--muted-foreground);
+  font-size: 11px;
+}
+.farm-process .plan-option-badges {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+}
+.farm-process .plan-window-block h4,
+.farm-process .plan-option-notes h4,
+.farm-process .plan-market h4 {
+  margin: 0 0 5px;
+  color: var(--muted-foreground);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.farm-process .plan-window-row {
+  display: grid;
+  gap: 2px;
+  padding: 7px 0;
+  border-top: 1px dashed var(--border);
+  font-size: 11.5px;
+  line-height: 1.45;
+}
+.farm-process .plan-window-row span {
+  color: var(--accent);
+  font-weight: 700;
+}
+.farm-process .plan-window-row strong {
+  color: var(--foreground);
+  font-weight: 500;
+}
+.farm-process .plan-option-notes {
+  display: grid;
+  gap: 10px;
+}
+.farm-process .plan-option-notes .note-list {
+  margin: 0;
+}
+.farm-process .plan-market p {
+  margin: 0;
+  font-size: 11.5px;
+  line-height: 1.5;
+}
+.farm-process .plan-market p span {
+  color: var(--muted-foreground);
+}
+.farm-process .plan-muted {
+  color: var(--muted-foreground);
+  font-size: 12px;
+  line-height: 1.55;
+}
+.farm-process .plan-local-note {
+  display: grid;
+  gap: 10px;
+  justify-items: start;
+  padding: 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md, 12px);
+  background: var(--card);
+}
+.farm-process .plan-local-grid {
+  width: 100%;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 0;
+}
+.farm-process .plan-budget-empty {
+  display: grid;
+  gap: 8px;
+  justify-items: start;
+}
+.farm-process .plan-fine {
+  margin: 10px 0 0;
+  color: var(--muted-foreground);
+  font-size: 11px;
+  line-height: 1.55;
+}
+.farm-process .plan-sources {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-top: 10px;
+}
+.farm-process .plan-sources h4 {
+  margin: 0 0 6px;
+  color: var(--foreground);
+  font-size: 12px;
+}
+.farm-process .plan-sources ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 4px;
+  color: var(--muted-foreground);
+  font-size: 11px;
+  line-height: 1.45;
+}
+.farm-process .plan-source-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--primary);
+  text-decoration: none;
+}
+.farm-process .plan-source-links a:hover {
+  text-decoration: underline;
+}
+.farm-process .plan-footer {
+  margin-top: 26px;
+  padding-top: 16px;
+  border-top: 2px solid var(--border);
+}
+.farm-process .plan-footer p {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 0;
+  color: var(--foreground);
+  font-size: 11.5px;
+  line-height: 1.55;
+}
+.farm-process .plan-footer svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: var(--accent);
+}
+.farm-process .plan-alternatives-note {
+  margin-top: 12px;
+}
+@media (max-width: 760px) {
+  .farm-process .plan-page {
+    padding: 16px 0 40px;
+  }
+  .farm-process .plan-toolbar {
+    padding: 0 4px;
+  }
+  .farm-process .plan-sheet {
+    padding: 24px 18px;
+    border-radius: var(--radius-md, 12px);
+  }
+  .farm-process .plan-header {
+    flex-direction: column;
+  }
+  .farm-process .plan-header-meta {
+    align-items: flex-start;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  .farm-process .plan-summary-grid,
+  .farm-process .plan-climate-grid,
+  .farm-process .plan-local-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .farm-process .plan-options,
+  .farm-process .plan-sources {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 13mm;
+  }
+  .farm-process .no-print,
+  .farm-process .topbar,
+  .farm-process .site-side-navigation,
+  .farm-process .site-footer {
+    display: none !important;
+  }
+  .farm-process .plan-page {
+    padding: 0 !important;
+    background: #fff !important;
+  }
+  .farm-process .plan-page .container {
+    width: auto !important;
+    max-width: none !important;
+    padding: 0 !important;
+  }
+  .farm-process .plan-sheet {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    background: #fff;
+  }
+  .farm-process .plan-header {
+    padding-bottom: 12px;
+  }
+  .farm-process .plan-title {
+    font-size: 30px;
+  }
+  .farm-process .plan-section {
+    padding-top: 14px;
+  }
+  .farm-process .plan-section h2 {
+    font-size: 15px;
+  }
+  .farm-process .plan-options {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .farm-process .plan-option {
+    padding: 10px;
+    break-inside: avoid;
+    page-break-inside: avoid;
+    font-size: 10px;
+  }
+  .farm-process .plan-option h3 {
+    font-size: 16px;
+  }
+  .farm-process .plan-summary-grid,
+  .farm-process .plan-climate-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+  }
+  .farm-process .plan-summary-grid > div,
+  .farm-process .plan-climate-grid > div {
+    padding: 7px 8px;
+  }
+  .farm-process .plan-summary-grid dd,
+  .farm-process .plan-climate-grid dd {
+    font-size: 10.5px;
+  }
+  .farm-process .plan-sources {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .farm-process .plan-source-links a {
+    color: inherit;
+    text-decoration: none;
+  }
+  .farm-process .plan-footer {
+    margin-top: 14px;
+    padding-top: 10px;
+  }
+  .farm-process .plan-page,
+  .farm-process .plan-page * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}
+

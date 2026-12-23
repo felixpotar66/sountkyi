@@ -1,0 +1,207 @@
+{
+  "id": "dem-scenario-lab",
+  "title": "Taungoo floodplain — terrain scenario lab",
+  "data_kind": "simulated",
+  "model": {
+    "name": "Connected level-set inundation model",
+    "description": "Water surface (m above DEM datum) = level + runoff boost, where runoff boost = max(0, rainfall − (1 − saturation/100) × 45 mm) × 0.015 m/mm with a 45 mm infiltration capacity for Taungoo floodplain soils. A cell is flooded when its ground elevation is at or below the water surface and it is 8-connected to a main-stem river seed cell.",
+    "not_a_forecast": true
+  },
+  "grid": {
+    "width": 723,
+    "height": 541,
+    "resolution_m": 80,
+    "crs": "EPSG:32646",
+    "bounds_utm": [
+      828320,
+      2068240,
+      886160,
+      2111520
+    ],
+    "bbox": [
+      96.12,
+      18.68,
+      96.66,
+      19.06
+    ],
+    "cell_ha": 0.64,
+    "cell_km2": 0.0064
+  },
+  "files": {
+    "terrain": "/data/simulation/terrain.bin",
+    "masks": "/data/simulation/masks.bin",
+    "terrain_dtype": "<i2 scaled ×10 m",
+    "masks_bits": "bit0 = river seed, bit1 = cropland (≥25% cover)"
+  },
+  "stats": {
+    "elev_min_m": 26.5,
+    "elev_max_m": 1227.2,
+    "elev_p50_m": 74.6,
+    "seed_cells": 5061,
+    "cropland_cells": 144954,
+    "cropland_ha": 92770.6,
+    "area_km2_total": 2503.3
+  },
+  "runoff": {
+    "infiltration_capacity_mm": 45,
+    "level_per_mm_m": 0.015
+  },
+  "controls": {
+    "rainfall": {
+      "min": 0,
+      "max": 200,
+      "step": 5,
+      "unit": "mm/day"
+    },
+    "level": {
+      "min": 29.5,
+      "max": 42.0,
+      "step": 0.25,
+      "unit": "m"
+    },
+    "saturation": {
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "%"
+    }
+  },
+  "presets": {
+    "dry": {
+      "label": "Dry-season low flow",
+      "rainfall_mm": 5,
+      "level_m": 31.0,
+      "saturation_pct": 20
+    },
+    "normal": {
+      "label": "Normal monsoon flow",
+      "rainfall_mm": 45,
+      "level_m": 32.75,
+      "saturation_pct": 55
+    },
+    "yagi": {
+      "label": "Yagi-like extreme rain",
+      "rainfall_mm": 130,
+      "level_m": 34.5,
+      "saturation_pct": 90
+    }
+  },
+  "probe_areas": {
+    "29.5": {
+      "area_km2": 1.0,
+      "cropland_ha": 23.7
+    },
+    "30.5": {
+      "area_km2": 1.6,
+      "cropland_ha": 43.5
+    },
+    "31.0": {
+      "area_km2": 2.1,
+      "cropland_ha": 67.2
+    },
+    "31.5": {
+      "area_km2": 2.6,
+      "cropland_ha": 90.2
+    },
+    "32.0": {
+      "area_km2": 3.2,
+      "cropland_ha": 122.2
+    },
+    "32.5": {
+      "area_km2": 5.9,
+      "cropland_ha": 361.0
+    },
+    "32.75": {
+      "area_km2": 7.6,
+      "cropland_ha": 519.7
+    },
+    "33.0": {
+      "area_km2": 138.1,
+      "cropland_ha": 13352.3
+    },
+    "33.25": {
+      "area_km2": 146.6,
+      "cropland_ha": 14190.1
+    },
+    "33.5": {
+      "area_km2": 165.8,
+      "cropland_ha": 16057.0
+    },
+    "34.0": {
+      "area_km2": 189.3,
+      "cropland_ha": 18302.1
+    },
+    "34.5": {
+      "area_km2": 215.4,
+      "cropland_ha": 20814.1
+    },
+    "35.0": {
+      "area_km2": 238.3,
+      "cropland_ha": 22999.7
+    },
+    "36.0": {
+      "area_km2": 276.5,
+      "cropland_ha": 26564.5
+    },
+    "37.0": {
+      "area_km2": 317.1,
+      "cropland_ha": 30289.9
+    },
+    "38.0": {
+      "area_km2": 350.6,
+      "cropland_ha": 33195.5
+    },
+    "39.0": {
+      "area_km2": 386.7,
+      "cropland_ha": 36169.0
+    },
+    "40.0": {
+      "area_km2": 414.9,
+      "cropland_ha": 38368.6
+    },
+    "41.0": {
+      "area_km2": 444.2,
+      "cropland_ha": 40586.2
+    },
+    "42.0": {
+      "area_km2": 475.8,
+      "cropland_ha": 42988.2
+    }
+  },
+  "observed_context": {
+    "label": "Satellite-detected flood extent (16 Sep 2024, curated case)",
+    "area_km2": 150.62,
+    "cropland_ha": 14444.1,
+    "note": "FloodUNet v1 detected 150.62 km² of new water at 10 m over the full AOI — the reference for scenario comparison."
+  },
+  "provenance": {
+    "dem": {
+      "name": "Copernicus DEM GLO-30",
+      "provider": "ESA / Copernicus · Microsoft Planetary Computer",
+      "source_url": "https://planetarycomputer.microsoft.com/dataset/cop-dem-glo-30",
+      "license": "Copernicus DEM free and open licence (attribution required)",
+      "attribution": "© DLR e.V. 2010-2014 / © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+      "tiles": [
+        "Copernicus_DSM_COG_10_N18_00_E096_00_DEM",
+        "Copernicus_DSM_COG_10_N19_00_E096_00_DEM"
+      ],
+      "resolution_m": 30,
+      "retrieved_at": "2026-12-20",
+      "data_kind": "observed"
+    },
+    "masks": {
+      "name": "ESA WorldCover 2021 v200",
+      "license": "CC-BY 4.0",
+      "attribution": "ESA WorldCover 2021 v200 (10 m), © ESA WorldCover project / Contains modified Copernicus Sentinel data",
+      "data_kind": "observed"
+    }
+  },
+  "generated_at": "2026-12-20T11:53:00.970995+00:00",
+  "limitations": [
+    "Scenario model on real terrain (Copernicus DEM GLO-30, 30 m → 80 m scenario grid); compare scenarios against the satellite-detected September 2024 flood for reference.",
+    "Flood connectivity follows the level-set rule (elevation ≤ water surface, 8-connected to river seeds) — built for fast interactive exploration of rainfall, level and saturation combinations.",
+    "The runoff relationship uses a 45 mm infiltration capacity and a linear 0.015 m/mm runoff coefficient for Taungoo floodplain soils.",
+    "River seeds are the main-stem permanent-water components (≥ 160 ha) from WorldCover 2021 east of the reservoir.",
+    "Exposed cropland is cell-count based (cell = 0.64 ha; cropland if ≥25% cover)."
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "asset": "national-backdrop.webp",
+  "title": "Myanmar — VIIRS true colour national backdrop",
+  "layer": "VIIRS_SNPP_CorrectedReflectance_TrueColor",
+  "provider": "NASA EOSDIS GIBS (WMTS)",
+  "source_url": "https://gibs.earthdata.nasa.gov/",
+  "acquired_at": "2026-02-15",
+  "retrieved_at": "2026-12-20",
+  "bounds": [
+    92.0,
+    9.3,
+    103.0,
+    28.8
+  ],
+  "crs": "EPSG:4326",
+  "bounds_note": "Stored image is in Web Mercator (EPSG:3857) tiling; bound coordinates given in EPSG:4326; MapLibre image source re-projects.",
+  "resolution_m": 250,
+  "width": 1400,
+  "height": 2642,
+  "data_kind": "observed",
+  "license": "NASA imagery — free and open use with attribution",
+  "attribution": "NASA EOSDIS GIBS / Blue Marble / VIIRS imagery",
+  "processing": [
+    "GIBS WMTS GoogleMapsCompatible_Level9 tiles, zoom 7",
+    "stitched, cropped to bounds, resized to 1400 px wide, WebP q84"
+  ],
+  "caveats": "Single-day optical mosaic; cloud cover and dry-season haze remain in some areas."
+}

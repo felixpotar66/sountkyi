@@ -1,0 +1,55 @@
+.obs-work {
+  grid-template-columns: minmax(0, 1fr);
+}
+.obs-work .metric-card {
+  min-height: 0;
+  position: relative;
+  display: block;
+}
+.obs-select,
+.obs-button {
+  font: inherit;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  border: 1px solid var(--line);
+  background: var(--panel-2);
+  color: var(--ink);
+  border-radius: 0.6rem;
+  padding: 0.48rem 0.72rem;
+  min-height: 2.3rem;
+  max-width: 100%;
+}
+.obs-button {
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.38rem;
+}
+.obs-button:hover,
+.obs-button[aria-pressed="true"] {
+  border-color: var(--accent);
+  color: var(--accent-strong);
+  background: var(--accent-soft);
+}
+.obs-work button {
+  cursor: pointer;
+}
+.obs-work select {
+  max-width: min(18rem, 84vw);
+}
+.obs-work .panel {
+  min-width: 0;
+}
+@media print {
+  .obs-work button,
+  .obs-work select {
+    display: none !important;
+  }
+  .obs-work section {
+    break-inside: avoid;
+  }
+  .obs-work .overflow-auto {
+    max-height: none !important;
+  }
+}

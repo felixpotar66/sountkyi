@@ -1,0 +1,159 @@
+{
+  "generated_at": "2026-12-20T10:41:17.269240+00:00",
+  "latest_acquisition": {
+    "date": "2026-12-20",
+    "label": "Sentinel-2 L2A · Magway dry zone",
+    "region": "magway",
+    "scene_id": "S2B_46QFH_20261220_0_L2A"
+  },
+  "kpis": {
+    "crop": {
+      "ndvi": 0.5332,
+      "baseline": 0.5089,
+      "anomaly": 0.0243,
+      "series_date": "2026-03-15",
+      "negative_share_pct": 15.9,
+      "area_negative_ha": 35410.3,
+      "post_ndvi": 0.9081,
+      "post_date": "2026-11-30"
+    },
+    "flood": {
+      "extent_km2": 150.62,
+      "extent_ha": 15062.1,
+      "cropland_ha": 14444.1,
+      "cropland_share_pct": 95.9,
+      "pre_date": "2024-09-04",
+      "post_date": "2024-09-16"
+    },
+    "pending_findings": 9,
+    "total_findings": 9
+  },
+  "regions": [
+    {
+      "id": "ayeyarwady",
+      "name": "Ayeyarwady",
+      "name_my": "ဧရာဝတီ",
+      "coverage": "national",
+      "findings_pending": 0,
+      "case_id": null,
+      "headline": "Crop index 41 · cyclone risk elevated"
+    },
+    {
+      "id": "bago",
+      "name": "Bago",
+      "name_my": "ပဲခူး",
+      "coverage": "flood",
+      "findings_pending": 4,
+      "case_id": "bago-flood-yagi-2024",
+      "headline": "150.62 km² flood extent · 14,444 ha cropland"
+    },
+    {
+      "id": "chin",
+      "name": "Chin",
+      "name_my": "ချင်း",
+      "coverage": "national",
+      "findings_pending": 0,
+      "case_id": null,
+      "headline": "Crop index 27 · earthquake risk elevated"
+    },
+    {
+      "id": "kachin",
+      "name": "Kachin",
+      "name_my": "ကချင်",
+      "coverage": "national",
+      "findings_pending": 0,
+      "case_id": null,
+      "headline": "Crop index 30 · drought risk high"
+    },
+    {
+      "id": "kayah",
+      "name": "Kayah",
+      "name_my": "ကယား",
+      "coverage": "national",
+      "findings_pending": 0,
+      "case_id": null,
+      "headline": "Crop index 40 · wildfire risk elevated"
+    },
+    {
+      "id": "kayin",
+      "name": "Kayin",
+      "name_my": "ကရင်",
+      "coverage": "national",
+      "findings_pending": 0,
+      "case_id": null,
+      "headline": "Crop index 53 · drought risk elevated"
+    },
+    {
+      "id": "magway",
+      "name": "Magway",
+      "name_my": "မကွေး",
+      "coverage": "vegetation",
+      "findings_pending": 5,
+      "case_id": "magway-vegetation-2026",
+      "headline": "NDVI 0.53 vs 0.51 baseline · 15.9% cropland below −0.10"
+    },
+    {
+      "id": "mandalay",
+      "name": "Mandalay",
+      "name_my": "မန္တလေး",
+      "coverage": "national",
+      "findings_pending": 0,
+      "case_id": null,
+      "headline": "Crop index 40 · earthquake risk high"
+    },
+    {
+      "id": "mon",
+      "name": "Mon",
+      "name_my": "မွန်",
+      "coverage": "national",
+      "findings_pending": 0,
+      "case_id": null,
+      "headline": "Crop index 54 · cyclone risk elevated"
+    },
+    {
+      "id": "rakhine",
+      "name": "Rakhine",
+      "name_my": "ရခိုင်",
+      "coverage": "national",
+      "findings_pending": 0,
+      "case_id": null,
+      "headline": "Crop index 49 · earthquake risk high"
+    },
+    {
+      "id": "sagaing",
+      "name": "Sagaing",
+      "name_my": "စစ်ကိုင်း",
+      "coverage": "national",
+      "findings_pending": 0,
+      "case_id": null,
+      "headline": "Crop index 32 · drought risk elevated"
+    },
+    {
+      "id": "shan",
+      "name": "Shan",
+      "name_my": "ရှမ်း",
+      "coverage": "national",
+      "findings_pending": 0,
+      "case_id": null,
+      "headline": "Crop index 25 · wildfire risk elevated"
+    },
+    {
+      "id": "tanintharyi",
+      "name": "Tanintharyi",
+      "name_my": "တနင်္သာရီ",
+      "coverage": "national",
+      "findings_pending": 0,
+      "case_id": null,
+      "headline": "Crop index 69 · cyclone risk elevated"
+    },
+    {
+      "id": "yangon",
+      "name": "Yangon",
+      "name_my": "ရန်ကုန်",
+      "coverage": "national",
+      "findings_pending": 0,
+      "case_id": null,
+      "headline": "Crop index 40 · cyclone risk elevated"
+    }
+  ]
+}

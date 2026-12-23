@@ -1,0 +1,406 @@
+/* ------------------------------------------------------------------ *
+ * 3D Myanmar atlas, sample field picker and field evidence.
+ * All rules are scoped to .farm-process and use the existing semantic
+ * tokens so the public homepage and the rest of the process UI keep
+ * their original appearance. The --atlas-color-* values are hex
+ * mirrors of those tokens for WebGL materials (three.js cannot parse
+ * oklch()/color-mix()); they are additive custom properties only.
+ * ------------------------------------------------------------------ */
+/* Hex mirrors of the SountKyi palette (dark default + light override) for WebGL materials. */
+:root,
+[data-theme="dark"] {
+  --atlas-color-base: #3b7a68;
+  --atlas-color-selected: #c0ef78;
+  --atlas-color-hover: #62c8fa;
+  --atlas-color-edge: #a9b6b0;
+  --atlas-color-ground: #0c1110;
+  --atlas-color-grid: #25302d;
+}
+[data-theme="light"] {
+  --atlas-color-base: #6fa58d;
+  --atlas-color-selected: #3b681b;
+  --atlas-color-hover: #036e9d;
+  --atlas-color-edge: #213029;
+  --atlas-color-ground: #e8efe9;
+  --atlas-color-grid: #dce4dc;
+}
+
+.farm-process .atlas-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 28px 20px 72px;
+}
+.farm-process .atlas-intro {
+  margin-bottom: 24px;
+}
+.farm-process .atlas-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 10px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.farm-process .atlas-intro h1 {
+  margin: 0 0 12px;
+  font-size: clamp(30px, 4vw, 46px);
+  line-height: 1.1;
+  color: var(--primary);
+}
+.farm-process .atlas-description {
+  max-width: 640px;
+  margin: 0;
+  color: var(--muted-foreground);
+}
+.farm-process .atlas-loading {
+  display: grid;
+  place-items: center;
+  align-content: center;
+  gap: 12px;
+  min-height: 280px;
+  border: 1px dashed var(--border);
+  border-radius: 16px;
+  color: var(--muted-foreground);
+  font-size: 14px;
+}
+.farm-process .atlas-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px;
+  gap: 20px;
+  align-items: start;
+}
+.farm-process .atlas-viewport {
+  min-width: 0;
+}
+.farm-process .atlas-scene {
+  position: relative;
+  height: 460px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: var(--panel-3);
+}
+.farm-process .atlas-scene-canvas {
+  width: 100%;
+  height: 100%;
+}
+.farm-process .atlas-scene canvas {
+  display: block;
+}
+.farm-process .atlas-scene-hint {
+  position: absolute;
+  left: 14px;
+  bottom: 14px;
+  z-index: 2;
+  margin: 0;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: var(--panel);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-sm);
+  font-size: 11px;
+  pointer-events: none;
+}
+.farm-process .atlas-overlay-badge {
+  position: absolute;
+  right: 14px;
+  top: 14px;
+  z-index: 2;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 700;
+  pointer-events: none;
+}
+.farm-process .atlas-fallback {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+.farm-process .atlas-fallback svg {
+  width: 100%;
+  height: 100%;
+}
+.farm-process .atlas-fallback-region {
+  color: var(--atlas-color-base);
+  cursor: pointer;
+  opacity: 0.88;
+  transition: opacity 0.15s ease;
+}
+.farm-process .atlas-fallback-region:hover,
+.farm-process .atlas-fallback-region:focus-visible {
+  opacity: 1;
+}
+.farm-process .atlas-fallback-region.is-selected {
+  color: var(--atlas-color-selected);
+}
+.farm-process .atlas-fallback-region path {
+  stroke: var(--card);
+  stroke-width: 1.2;
+}
+.farm-process .atlas-fallback-note {
+  position: absolute;
+  left: 50%;
+  bottom: 16px;
+  transform: translateX(-50%);
+  z-index: 2;
+  width: min(440px, calc(100% - 32px));
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  text-align: center;
+  font-size: 12px;
+  color: var(--muted-foreground);
+}
+.farm-process .atlas-fallback-note strong {
+  display: block;
+  color: var(--foreground);
+}
+.farm-process .atlas-fallback-retry {
+  margin-top: 8px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--primary);
+  color: var(--primary-foreground);
+  font-size: 12px;
+  cursor: pointer;
+}
+.farm-process .atlas-inspector {
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: var(--card);
+  box-shadow: var(--farm-shadow);
+}
+.farm-process .atlas-inspector-head {
+  margin-bottom: 16px;
+}
+.farm-process .atlas-inspector-head .atlas-eyebrow {
+  margin-bottom: 6px;
+}
+.farm-process .atlas-region-title {
+  margin: 0;
+  font-size: 22px;
+  color: var(--primary);
+}
+.farm-process .atlas-region-meta {
+  margin: 4px 0 0;
+  font-size: 11px;
+  color: var(--muted-foreground);
+}
+.farm-process .atlas-layer-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 18px;
+}
+.farm-process .atlas-layer-btn {
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--muted-foreground);
+  font-size: 12px;
+  cursor: pointer;
+}
+.farm-process .atlas-layer-btn.is-active {
+  background: var(--primary);
+  color: var(--primary-foreground);
+  border-color: var(--primary);
+}
+.farm-process .atlas-measure {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.farm-process .atlas-measure-value {
+  font-family: var(--font-display);
+  font-size: 38px;
+  line-height: 1;
+  color: var(--foreground);
+}
+.farm-process .atlas-measure-unit {
+  font-size: 12px;
+  color: var(--muted-foreground);
+}
+.farm-process .climate-spark {
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+  height: 84px;
+  margin-bottom: 6px;
+}
+.farm-process .climate-spark-bar {
+  flex: 1 1 0;
+  min-width: 0;
+  min-height: 4px;
+  border-radius: 3px 3px 0 0;
+  background: color-mix(in oklab, var(--primary) 42%, transparent);
+}
+.farm-process .climate-spark-bar.is-active {
+  background: var(--accent);
+}
+.farm-process .spark-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 10px;
+  color: var(--muted-foreground);
+  margin-bottom: 18px;
+}
+.farm-process .atlas-month {
+  display: block;
+  font-size: 12px;
+  color: var(--muted-foreground);
+  margin-bottom: 16px;
+}
+.farm-process .atlas-month b {
+  color: var(--foreground);
+}
+.farm-process .atlas-month input[type="range"] {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+  accent-color: var(--primary);
+}
+.farm-process .atlas-source-note {
+  border-top: 1px solid var(--border);
+  padding-top: 12px;
+  font-size: 11px;
+  color: var(--muted-foreground);
+}
+.farm-process .atlas-source-note summary {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  color: var(--primary);
+  font-weight: 600;
+}
+.farm-process .atlas-source-note p {
+  margin: 8px 0 0;
+  line-height: 1.5;
+}
+.farm-process .atlas-status {
+  margin: 18px 0 0;
+  padding: 16px 18px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  font-size: 13px;
+}
+.farm-process .atlas-status h2 {
+  margin: 0 0 6px;
+  font-size: 16px;
+  color: var(--primary);
+}
+.farm-process .atlas-status p {
+  margin: 0 0 12px;
+  color: var(--muted-foreground);
+}
+.farm-process .atlas-status--error {
+  border-color: var(--destructive);
+}
+.farm-process .atlas-status--notice {
+  background: var(--panel-3);
+}
+.farm-process .atlas-status--pending {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  background: var(--panel-3);
+}
+.farm-process .atlas-status--pending p {
+  margin: 0;
+}
+.farm-process .atlas-bottom {
+  margin-top: 24px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  gap: 20px;
+  align-items: start;
+}
+.farm-process .atlas-region-list {
+  padding: 18px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--card);
+}
+.farm-process .atlas-region-list h2 {
+  margin: 0 0 4px;
+  font-size: 17px;
+  color: var(--primary);
+}
+.farm-process .atlas-region-list > p {
+  margin: 0 0 14px;
+  font-size: 12px;
+  color: var(--muted-foreground);
+}
+.farm-process .atlas-region-list ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.farm-process .atlas-region-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--foreground);
+  font-size: 12px;
+  text-align: left;
+  cursor: pointer;
+}
+.farm-process .atlas-region-btn:hover {
+  background: var(--panel-3);
+}
+.farm-process .atlas-region-btn.is-selected {
+  border-color: var(--primary);
+  background: color-mix(in oklab, var(--primary) 12%, transparent);
+}
+.farm-process .atlas-region-btn.is-unsupported .atlas-region-name {
+  color: var(--muted-foreground);
+}
+.farm-process .atlas-region-flag {
+  display: inline-flex;
+  color: var(--muted-foreground);
+}
+.farm-process .atlas-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.farm-process .atlas-secondary-link {
+  display: inline-block;
+  font-size: 12px;
+  color: var(--primary);
+  text-align: center;
+}
+.farm-process .atlas-legend {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-size: 11px;
+  color: var(--muted-foreground);
+}
+.farm-process .atlas-legend b {
+  color: var(--foreground);
+}
+

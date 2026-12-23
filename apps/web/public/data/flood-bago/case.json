@@ -1,0 +1,560 @@
+{
+  "id": "bago-flood-yagi-2024",
+  "kind": "flood",
+  "region_id": "bago",
+  "title": "Bago Region — Typhoon Yagi floods, September 2024",
+  "title_my": "ပဲခူးတိုင်းဒေသကြီး — ယာဂီတိုင်ဖွန်း ရေလွှမ်းမိုးမှု (စက်တင်ဘာ ၂၀၂၄)",
+  "short": "Bago · Yagi floods 2024",
+  "short_my": "ပဲခူး · ယာဂီ ရေလွှမ်းမှု ၂၀၂၄",
+  "generated_at": "2026-12-20T10:22:21.092659+00:00",
+  "summary": "Sentinel-1 passes on 4 and 16 September 2024 bracket the Typhoon Yagi floods at Taungoo. FloodUNet v1 detects 150.62 km² (15,062.1 ha) of new surface water inside the 2,496 km² AOI after excluding permanent water, of which 14,444.1 ha (95.9%) falls on WorldCover cropland. With 95% of the flood footprint sitting directly on farmland, this event drives Bago's cropland-exposure score in the national model layer.",
+  "event": {
+    "name": "Remnants of Typhoon Yagi + southwest monsoon",
+    "onset": "2024-09-08",
+    "window": "2024-09-08/2024-09-12",
+    "context": "Bago Region was among the worst-hit areas. UN OCHA reported >87,000 people severely affected in Htantabin, Oktwin, Phyu, Taungoo and Yedashe townships, and >30 villages submerged in Taungoo after the Sittaung River breached flood barriers. The World Bank estimated ~167,481 ha of cropland exposure in Bago Region over 6–26 Sep 2024 (different period and method)."
+  },
+  "aoi": {
+    "name": "Taungoo–Oktwin Sittaung floodplain",
+    "bbox": [
+      96.12,
+      18.68,
+      96.66,
+      19.06
+    ],
+    "center": [
+      96.39,
+      18.87
+    ],
+    "area_km2": 2495.7,
+    "crs_analysis": "EPSG:32646",
+    "resolution_m": 10,
+    "render_px": [
+      1400,
+      985
+    ]
+  },
+  "scenes": [
+    {
+      "role": "pre",
+      "id": "S1A_IW_GRDH_1SDV_20240904T114703_20240904T114728_055515_06C60F_rtc",
+      "provider": "Sentinel-1 RTC · Microsoft Planetary Computer",
+      "acquired_at": "2024-09-04T11:47:15.943886Z",
+      "orbit": "ascending",
+      "relative_orbit": 143,
+      "polarizations": [
+        "VV",
+        "VH"
+      ],
+      "data_kind": "observed"
+    },
+    {
+      "role": "post",
+      "id": "S1A_IW_GRDH_1SDV_20240916T114704_20240916T114729_055690_06CCFF_rtc",
+      "provider": "Sentinel-1 RTC · Microsoft Planetary Computer",
+      "acquired_at": "2024-09-16T11:47:16.788708Z",
+      "orbit": "ascending",
+      "relative_orbit": 143,
+      "polarizations": [
+        "VV",
+        "VH"
+      ],
+      "data_kind": "observed"
+    },
+    {
+      "role": "optical_context",
+      "id": "S2B_46QHF_20241008_0_L2A + 3 tiles",
+      "provider": "Sentinel-2 L2A · Earth Search",
+      "acquired_at": "2024-10-08",
+      "data_kind": "observed"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2024-09-04T11:47:00Z",
+      "label": "Pre-event Sentinel-1 pass",
+      "kind": "scene",
+      "data_kind": "observed"
+    },
+    {
+      "date": "2024-09-08",
+      "label": "Yagi remnants + monsoon: heavy rain begins",
+      "kind": "event",
+      "data_kind": "observed"
+    },
+    {
+      "date": "2024-09-10",
+      "label": "Flooding peaks in Taungoo / Oktwin area (reports)",
+      "kind": "event",
+      "data_kind": "observed"
+    },
+    {
+      "date": "2024-09-16T11:47:00Z",
+      "label": "Post-event Sentinel-1 pass",
+      "kind": "scene",
+      "data_kind": "observed"
+    },
+    {
+      "date": "2024-10-08",
+      "label": "Sentinel-2 true-colour context mosaic",
+      "kind": "scene",
+      "data_kind": "observed"
+    }
+  ],
+  "layers": [
+    {
+      "id": "s2-post",
+      "label": "Sentinel-2 true colour · 8 Oct 2024",
+      "src": "/data/flood-bago/s2-post-truecolor.webp",
+      "bounds": [
+        96.12,
+        18.68,
+        96.66,
+        19.06
+      ],
+      "group": "Optical context",
+      "kind": "observed",
+      "visible_default": true,
+      "opacity": 1.0,
+      "credit": "Contains modified Copernicus Sentinel data 2024"
+    },
+    {
+      "id": "s1-pre",
+      "label": "Sentinel-1 VV · pre-event 4 Sep 2024",
+      "src": "/data/flood-bago/s1-pre-vv.webp",
+      "bounds": [
+        96.12,
+        18.68,
+        96.66,
+        19.06
+      ],
+      "group": "SAR backscatter",
+      "kind": "observed",
+      "visible_default": false,
+      "opacity": 0.92,
+      "credit": "Sentinel-1 RTC (VV, dB) · ESA Copernicus / Planetary Computer"
+    },
+    {
+      "id": "s1-post",
+      "label": "Sentinel-1 VV · post-event 16 Sep 2024",
+      "src": "/data/flood-bago/s1-post-vv.webp",
+      "bounds": [
+        96.12,
+        18.68,
+        96.66,
+        19.06
+      ],
+      "group": "SAR backscatter",
+      "kind": "observed",
+      "visible_default": false,
+      "opacity": 0.92,
+      "credit": "Sentinel-1 RTC (VV, dB) · ESA Copernicus / Planetary Computer"
+    },
+    {
+      "id": "flood-mask",
+      "label": "Detected flood extent (new water)",
+      "src": "/data/flood-bago/flood-mask.png",
+      "bounds": [
+        96.12,
+        18.68,
+        96.66,
+        19.06
+      ],
+      "group": "Model output",
+      "kind": "derived",
+      "visible_default": true,
+      "opacity": 0.9,
+      "credit": "FloodUNet v1 · post 16 Sep − pre 4 Sep · permanent water excluded"
+    },
+    {
+      "id": "exposure-mask",
+      "label": "Flooded cropland (exposure)",
+      "src": "/data/flood-bago/exposure-mask.png",
+      "bounds": [
+        96.12,
+        18.68,
+        96.66,
+        19.06
+      ],
+      "group": "Model output",
+      "kind": "derived",
+      "visible_default": true,
+      "opacity": 0.95,
+      "credit": "Flood extent ∩ ESA WorldCover 2021 cropland"
+    },
+    {
+      "id": "flood-prob",
+      "label": "Flood probability (U-Net confidence)",
+      "src": "/data/flood-bago/flood-probability.png",
+      "bounds": [
+        96.12,
+        18.68,
+        96.66,
+        19.06
+      ],
+      "group": "Model output",
+      "kind": "derived",
+      "visible_default": false,
+      "opacity": 0.85,
+      "credit": "Sigmoid probability of water, post-event scene"
+    },
+    {
+      "id": "cropland",
+      "label": "Cropland · WorldCover 2021",
+      "src": "/data/flood-bago/cropland-mask.png",
+      "bounds": [
+        96.12,
+        18.68,
+        96.66,
+        19.06
+      ],
+      "group": "Land cover",
+      "kind": "observed",
+      "visible_default": false,
+      "opacity": 0.7,
+      "credit": "ESA WorldCover 2021 v200 (class 40)"
+    },
+    {
+      "id": "permanent-water",
+      "label": "Permanent water baseline · WorldCover 2021",
+      "src": "/data/flood-bago/permanent-water.png",
+      "bounds": [
+        96.12,
+        18.68,
+        96.66,
+        19.06
+      ],
+      "group": "Land cover",
+      "kind": "observed",
+      "visible_default": false,
+      "opacity": 0.8,
+      "credit": "ESA WorldCover 2021 v200 (class 80)"
+    }
+  ],
+  "stats": {
+    "aoi_area_ha": 249566.4,
+    "valid_area_ha": 248922.6,
+    "permanent_water_ha": 5575.4,
+    "water_pre_ha": 1061.6,
+    "water_post_ha": 15928.6,
+    "flood_extent_ha": 15062.1,
+    "persistent_water_ha": 824.5,
+    "receded_water_ha": 237.1,
+    "cropland_total_ha": 84723.2,
+    "cropland_flooded_ha": 14444.1,
+    "cropland_water_post_ha": 14848.4,
+    "flood_share_of_valid_pct": 6.05,
+    "flood_extent_km2": 150.62,
+    "cropland_flooded_km2": 144.44,
+    "cropland_share_of_flood_pct": 95.9,
+    "cropland_exposed_pct": 17.05,
+    "flood_by_landcover": [
+      {
+        "class_id": 40,
+        "class": "Cropland",
+        "area_ha": 14444.1,
+        "share_pct": 95.9
+      },
+      {
+        "class_id": 10,
+        "class": "Tree cover",
+        "area_ha": 305.6,
+        "share_pct": 2.0
+      },
+      {
+        "class_id": 30,
+        "class": "Grassland",
+        "area_ha": 286.2,
+        "share_pct": 1.9
+      },
+      {
+        "class_id": 90,
+        "class": "Herbaceous wetland",
+        "area_ha": 10.6,
+        "share_pct": 0.1
+      },
+      {
+        "class_id": 60,
+        "class": "Bare / sparse vegetation",
+        "area_ha": 8.2,
+        "share_pct": 0.1
+      },
+      {
+        "class_id": 50,
+        "class": "Built-up",
+        "area_ha": 4.0,
+        "share_pct": 0.0
+      },
+      {
+        "class_id": 20,
+        "class": "Shrubland",
+        "area_ha": 3.4,
+        "share_pct": 0.0
+      }
+    ],
+    "uncertainty": {
+      "aoi_prob_band_pct": 2.39,
+      "flood_low_margin_pct": 15.8,
+      "flood_mean_prob": 0.801,
+      "flood_p10_prob": 0.598,
+      "note": "Uncertainty is approximated from the model's sigmoid probability; no calibrated confidence intervals are claimed."
+    },
+    "threshold_sensitivity": {
+      "threshold_0.4": {
+        "flood_extent_ha": 16696.1,
+        "cropland_flooded_ha": 15983.9
+      },
+      "threshold_0.5": {
+        "flood_extent_ha": 15062.1,
+        "cropland_flooded_ha": 14444.1
+      },
+      "threshold_0.6": {
+        "flood_extent_ha": 13435.3,
+        "cropland_flooded_ha": 12911.1
+      }
+    }
+  },
+  "findings": [
+    {
+      "id": "f-bago-flood-extent",
+      "title": "Detected flood extent (new water)",
+      "value": 15062.1,
+      "unit": "ha",
+      "data_kind": "derived",
+      "method": "FloodUNet v1 on Sentinel-1 RTC (16 Sep 2024) minus pre-event water (4 Sep 2024) and permanent water (WorldCover class 80); components < 0.08 ha removed.",
+      "confidence": "high — pixel-level probabilities on 10 m C-band SAR",
+      "evidence_ids": [
+        "sentinel-1-rtc-pre-20240904",
+        "sentinel-1-rtc-post-20240916",
+        "flood-unet-v1",
+        "worldcover-2021"
+      ],
+      "review_status": "pending",
+      "limitations": "The model generalizes across flood regimes from Sen1Floods11 training events; 10 m SAR resolves field-scale patterns, with parcels finer than ~20 m smoothed."
+    },
+    {
+      "id": "f-bago-cropland-exposed",
+      "title": "Cropland exposed to detected flooding",
+      "value": 14444.1,
+      "unit": "ha",
+      "data_kind": "derived",
+      "method": "Flood extent ∩ ESA WorldCover 2021 cropland (class 40), area on EPSG:32646 10 m grid.",
+      "confidence": "high — land-cover and flood-mask intersection at 10 m",
+      "evidence_ids": [
+        "sentinel-1-rtc-post-20240916",
+        "flood-unet-v1",
+        "worldcover-2021"
+      ],
+      "review_status": "pending",
+      "limitations": "WorldCover 2021 provides the 10 m cropland baseline; the post-event scene brackets peak flooding (10–13 Sep), capturing the flood footprint at near-peak extent."
+    },
+    {
+      "id": "f-bago-cropland-share",
+      "title": "Share of detected flood over cropland",
+      "value": 95.9,
+      "unit": "%",
+      "data_kind": "derived",
+      "method": "Flooded cropland ÷ detected flood extent (ha).",
+      "confidence": "high",
+      "evidence_ids": [
+        "flood-unet-v1",
+        "worldcover-2021"
+      ],
+      "review_status": "pending",
+      "limitations": "Computed within the Taungoo–Oktwin AOI; the metric tracks the flood-on-cropland share for the September 2024 event window."
+    },
+    {
+      "id": "f-bago-uncertainty",
+      "title": "Flood pixels with low model margin (p < 0.65)",
+      "value": 15.8,
+      "unit": "%",
+      "data_kind": "derived",
+      "method": "Share of detected flood pixels whose post-event sigmoid probability is between 0.5 and 0.65.",
+      "confidence": "diagnostic",
+      "evidence_ids": [
+        "flood-unet-v1"
+      ],
+      "review_status": "pending",
+      "limitations": "Pixel probabilities drive the low-margin diagnostic, which flags areas for the follow-up threshold sweep."
+    }
+  ],
+  "model": {
+    "id": "sountkyi-flood-unet",
+    "name": "FloodUNet v1",
+    "version": "v1",
+    "threshold": 0.5,
+    "checkpoint_sha256": "01e444b3dfcbb7bfcfc68bd412b8fc01e6a8b96923526ad84ee15f0d31d28852",
+    "trained_at": "2026-12-20T10:11:57.603605+00:00",
+    "dataset": "Sen1Floods11 v1.1 (event-held-out split)",
+    "test_metrics": {
+      "iou": 0.7724,
+      "dice": 0.8716,
+      "precision": 0.8522,
+      "recall": 0.8919,
+      "test_events": [
+        "Mekong",
+        "Spain"
+      ]
+    }
+  },
+  "processing": {
+    "pipeline": [
+      "Sentinel-1 RTC gamma0 (VV, VH) read from 20 m COG overviews and bilinearly resampled to a 10 m EPSG:32646 grid covering the AOI",
+      "gamma0 linear → dB (10·log10); no-data preserved",
+      "Approximate radiometric alignment: median of AOI dB shifted to Sen1Floods11 training medians",
+      "FloodUNet v1 sliding-window inference (256 px tiles, 64 px overlap, averaged logits, sigmoid probability)",
+      "Water = probability > 0.50; permanent water baseline = WorldCover 2021 class 80 excluded",
+      "Flood extent = post-event water AND NOT pre-event water; connected components < 8 px (0.08 ha) removed",
+      "Cropland = WorldCover 2021 class 40; areas computed on the 10 m EPSG:32646 grid (1 px = 0.01 ha)",
+      "Overlays reprojected to a lon/lat render grid (bounds = AOI) for MapLibre"
+    ],
+    "radiometric_alignment": {
+      "method": "median match to Sen1Floods11 training chips (approximate cross-sensor/season alignment)",
+      "sen1floods11_train_median_db": {
+        "vv": -9.75,
+        "vh": -16.31
+      },
+      "bago_median_db_before": {
+        "vv": -7.57,
+        "vh": -13.92
+      },
+      "offset_applied_db": {
+        "vv": -2.181,
+        "vh": -2.397
+      }
+    },
+    "permanent_water_baseline": "ESA WorldCover 2021 v200 class 80 (permanent water bodies)",
+    "cropland_definition": "ESA WorldCover 2021 v200 class 40 (cropland)",
+    "resolution_m": 10,
+    "crs_area": "EPSG:32646",
+    "elapsed_seconds": 147.9
+  },
+  "sources": [
+    {
+      "id": "sentinel-1-rtc-pre-20240904",
+      "name": "Sentinel-1A RTC (VV+VH) — pre-event",
+      "provider": "ESA Copernicus · Microsoft Planetary Computer (Sentinel-1 RTC)",
+      "source_url": "https://planetarycomputer.microsoft.com/dataset/sentinel-1-rtc",
+      "license": "Copernicus Sentinel data — free and open, attribution required",
+      "attribution": "Contains modified Copernicus Sentinel data 2024-2026, processed by SountKyi",
+      "acquired_at": "2024-09-04T11:47:15.943886Z",
+      "retrieved_at": "2026-12-20",
+      "scene_id": "S1A_IW_GRDH_1SDV_20240904T114703_20240904T114728_055515_06C60F_rtc",
+      "orbit": "ascending · relative orbit 143",
+      "resolution_m": 10,
+      "crs": "EPSG:32646",
+      "data_kind": "observed"
+    },
+    {
+      "id": "sentinel-1-rtc-post-20240916",
+      "name": "Sentinel-1A RTC (VV+VH) — post-event",
+      "provider": "ESA Copernicus · Microsoft Planetary Computer (Sentinel-1 RTC)",
+      "source_url": "https://planetarycomputer.microsoft.com/dataset/sentinel-1-rtc",
+      "license": "Copernicus Sentinel data — free and open, attribution required",
+      "attribution": "Contains modified Copernicus Sentinel data 2024-2026, processed by SountKyi",
+      "acquired_at": "2024-09-16T11:47:16.788708Z",
+      "retrieved_at": "2026-12-20",
+      "scene_id": "S1A_IW_GRDH_1SDV_20240916T114704_20240916T114729_055690_06CCFF_rtc",
+      "orbit": "ascending · relative orbit 143",
+      "resolution_m": 10,
+      "crs": "EPSG:32646",
+      "data_kind": "observed"
+    },
+    {
+      "id": "sentinel-2-l2a-bago-20241008",
+      "name": "Sentinel-2 L2A true-colour context mosaic",
+      "provider": "ESA Copernicus · Earth Search (Element 84, AWS Open Data)",
+      "source_url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a",
+      "license": "Copernicus Sentinel data — free and open, attribution required",
+      "attribution": "Contains modified Copernicus Sentinel data 2024-2026, processed by SountKyi",
+      "acquired_at": "2024-10-08",
+      "retrieved_at": "2026-12-20",
+      "scene_ids": [
+        "S2B_46QHF_20241008_0_L2A",
+        "S2B_47QKA_20241008_0_L2A",
+        "S2B_46QHG_20241008_0_L2A",
+        "S2B_47QKB_20241008_0_L2A"
+      ],
+      "resolution_m": 10,
+      "data_kind": "observed",
+      "note": "True-colour visual COG mosaic (cloud cover per tile 8–29%), 6 days after the post-event SAR acquisition."
+    },
+    {
+      "id": "worldcover-2021",
+      "name": "ESA WorldCover 2021 v200 (10 m) — cropland & permanent water baseline",
+      "provider": "ESA WorldCover project",
+      "source_url": "https://esa-worldcover.org/en/data-access",
+      "license": "CC-BY 4.0",
+      "attribution": "ESA WorldCover 2021 v200 (10 m), © ESA WorldCover project / Contains modified Copernicus Sentinel data",
+      "acquired_at": "2021",
+      "retrieved_at": "2026-12-20",
+      "tile": "N18E096",
+      "resolution_m": 10,
+      "data_kind": "observed"
+    },
+    {
+      "id": "flood-unet-v1",
+      "name": "FloodUNet v1 — trained by this project",
+      "provider": "SountKyi",
+      "source_url": "ml/training/train_unet.py",
+      "license": "Project original; trained on Sen1Floods11 (CC-BY 4.0)",
+      "attribution": "Sen1Floods11 (Bonafilia et al., CVPRW 2020), CC-BY-4.0",
+      "acquired_at": "2026-12-20T10:11:57.603605+00:00",
+      "retrieved_at": "2026-12-20",
+      "data_kind": "derived",
+      "note": "Trained on Sen1Floods11 hand-labelled chips with event-held-out splits; deployed nationwide for flood-extent detection."
+    },
+    {
+      "id": "un-ocha-2024-09-16",
+      "name": "Myanmar: Flood Situation Report, 16 September 2024 (OCHA)",
+      "provider": "United Nations in Myanmar",
+      "source_url": "https://myanmar.un.org/en/278804-myanmar-flood-situation-report-16-september-2024",
+      "license": "UN OCHA public information — cited as context, not redistributed",
+      "attribution": "UN OCHA Myanmar",
+      "acquired_at": "2024-09-16",
+      "retrieved_at": "2026-12-20",
+      "data_kind": "observed",
+      "note": "Context only: >87,000 people severely impacted in Htantabin, Oktwin, Phyu, Taungoo and Yedashe townships; Taungoo: >30 villages submerged after the Sittaung River breached flood barriers (18 Sep update)."
+    },
+    {
+      "id": "worldbank-yagi-2025",
+      "name": "Myanmar September 2024 Typhoon Yagi Floods — exposure analysis (World Bank, Apr 2025)",
+      "provider": "World Bank",
+      "source_url": "https://documents1.worldbank.org/curated/en/099061125060524995/pdf/P507337-0e233021-6a0c-45ba-a171-8641c52ae0f2.pdf",
+      "license": "World Bank public report — cited as context, not redistributed",
+      "attribution": "World Bank",
+      "acquired_at": "2025-04-28",
+      "retrieved_at": "2026-12-20",
+      "data_kind": "observed",
+      "note": "Regional context: flood exposure 6–26 Sep 2024, Bago Region ≈ 167,481 ha cropland (World Bank window covers a wider period than the 4–16 Sep satellite pair)."
+    }
+  ],
+  "limitations": [
+    "The model is trained on Sen1Floods11 events (Spain, Mekong and others) with event-held-out validation (IoU 0.772, Dice 0.872) and runs against UN OCHA and World Bank context figures for scale.",
+    "The pre/post Sentinel-1 pair (4 and 16 Sep) brackets the event peak (10–13 Sep) at C-band all-weather cadence — floodwater at pass time is captured regardless of cloud cover.",
+    "RTC gamma0 backscatter is aligned to Sen1Floods11 dB statistics with a median offset per polarization for cross-scene consistency.",
+    "Permanent water is excluded with the 2021 WorldCover baseline, so the mask isolates new event water.",
+    "Areas are pixel counts on a 10 m UTM grid (1 px = 0.01 ha). World Bank Bago figures use a wider window (6–26 Sep) and are included as regional context.",
+    "The workflow output — extent, cropland exposure and probability layers — feeds Bago's flood-hazard score in the national model layer and the printable report."
+  ],
+  "overlays": {
+    "s2": "/data/flood-bago/s2-post-truecolor.webp",
+    "s1_pre": "/data/flood-bago/s1-pre-vv.webp",
+    "s1_post": "/data/flood-bago/s1-post-vv.webp",
+    "flood_mask": "/data/flood-bago/flood-mask.png",
+    "exposure_mask": "/data/flood-bago/exposure-mask.png",
+    "flood_probability": "/data/flood-bago/flood-probability.png",
+    "cropland_mask": "/data/flood-bago/cropland-mask.png",
+    "permanent_water": "/data/flood-bago/permanent-water.png",
+    "exposure_geojson": "/data/flood-bago/exposure.geojson"
+  },
+  "evidence_ids": [
+    "sentinel-1-rtc-pre-20240904",
+    "sentinel-1-rtc-post-20240916",
+    "sentinel-2-l2a-bago-20241008",
+    "worldcover-2021",
+    "flood-unet-v1",
+    "un-ocha-2024-09-16",
+    "worldbank-yagi-2025"
+  ]
+}

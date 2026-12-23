@@ -1,0 +1,307 @@
+{
+  "generated_at": "2026-12-23T04:26:51.542676+00:00",
+  "count": 8,
+  "datasets": [
+    {
+      "id": "nasa-gibs-viirs",
+      "name": "NASA GIBS — national VIIRS vegetation & surface-water observations",
+      "provider": "NASA EOSDIS GIBS (WMS)",
+      "source_url": "https://gibs.earthdata.nasa.gov/",
+      "license": "NASA imagery — free and open use with attribution",
+      "attribution": "NASA EOSDIS GIBS / Blue Marble / VIIRS imagery",
+      "acquired_at": "2023-12 → 2026-12-17",
+      "retrieved_at": "2026-12-20",
+      "resolution": "0.01° WMS grid · cropland-weighted district aggregates",
+      "data_kind": "derived",
+      "coverage": "Nationwide — 74 districts and national aggregation",
+      "used_in": [
+        "overview",
+        "explore",
+        "agriculture",
+        "investigations"
+      ],
+      "cached": true,
+      "status": "cached",
+      "note": "36 monthly VIIRS_NOAA20_L3_NDVI_Monthly cropland NDVI observations, 5 VIIRS_Combined_Flood_3-Day snapshots from 2026-07-22 to 2026-12-17, and MODIS_Combined_L3_IGBP_Land_Cover_Type_Annual (2024) cropland masking. Cosine-latitude-weighted monthly means and paired new, persistent and receded water areas are aggregated for every district and the nation. Cached rasters support date comparison; unavailable observations are excluded from area and NDVI calculations."
+    },
+    {
+      "id": "geoboundaries-mmr",
+      "name": "Myanmar administrative boundaries (ADM0/ADM1/ADM2, simplified)",
+      "provider": "geoBoundaries gbOpen",
+      "source_url": "https://www.geoboundaries.org/",
+      "license": "CC-BY 4.0",
+      "attribution": "geoBoundaries gbOpen (www.geoboundaries.org), CC-BY 4.0",
+      "acquired_at": "2026 release",
+      "retrieved_at": "2026-12-20",
+      "resolution": "simplified vector",
+      "data_kind": "observed",
+      "coverage": "National — 14 states/regions, 74 districts",
+      "used_in": [
+        "overview-map",
+        "explore-map"
+      ],
+      "cached": true,
+      "status": "cached",
+      "note": "Region names normalised (Saigang→Sagaing, Tanitharyi→Tanintharyi). Nay Pyi Taw Union Territory is not a separate polygon in this dataset."
+    },
+    {
+      "id": "sountkyi-earthnet",
+      "name": "SountKyi EarthNet v1 — one trained national multi-task neural network",
+      "provider": "SountKyi (trained with PyTorch; portable NumPy and TypeScript inference)",
+      "source_url": "ml/train_earthnet.py",
+      "license": "Project original; input-source licences retained in their catalogue entries",
+      "attribution": "SountKyi · EarthNet v1 · rule-guided multi-task learning",
+      "acquired_at": "2026-12-23T04:00:41.669558+00:00",
+      "retrieved_at": "2026-12-23T04:00:41.669558+00:00",
+      "resolution": "21 features · 64 + 48 hidden units · 9 task outputs",
+      "data_kind": "derived",
+      "coverage": "Nationwide · 14 regions and 74 districts · whole-region holdout evaluation",
+      "used_in": [
+        "overview",
+        "agriculture",
+        "disasters",
+        "investigations",
+        "simulation",
+        "farmer recommendations",
+        "engine"
+      ],
+      "cached": true,
+      "status": "trained",
+      "note": "4,969-parameter network, trained for 650 epochs with 2,541 real fitting samples and scenario perturbations. Held-out Chin, Mandalay and Rakhine (831 samples): score MAE 0.25035 points; yield MAE 0.01381 t/ha. Outputs use bounded domain-reference guards. Metrics measure agreement with the domain reference, not accuracy against independently observed crop yields or disaster outcomes."
+    },
+    {
+      "id": "open-meteo-national",
+      "name": "Open-Meteo ERA5 — national daily series (14 regions + 74 districts)",
+      "provider": "Open-Meteo (Copernicus CDS reanalysis)",
+      "source_url": "https://open-meteo.com/en/docs/historical-weather-api",
+      "license": "CC-BY 4.0 (attribution required)",
+      "attribution": "Contains modified Copernicus Climate Change Service information",
+      "acquired_at": "2015-01-01 → 2026-12-21",
+      "retrieved_at": "2026-12-21",
+      "resolution": "ERA5 ~25 km grid (nearest cell per centroid)",
+      "data_kind": "derived",
+      "coverage": "Nationwide — 14 regions, 74 districts",
+      "used_in": [
+        "overview",
+        "hazards",
+        "agriculture",
+        "national models"
+      ],
+      "cached": true,
+      "status": "cached",
+      "note": "Daily rainfall, temperature and reference ET0 anchoring the national crop, yield and hazard models."
+    },
+    {
+      "id": "usgs-earthquake-catalog",
+      "name": "USGS earthquake catalog — Myanmar box (M ≥ 4.5 since 2000)",
+      "provider": "United States Geological Survey (FDSN webservice)",
+      "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/",
+      "license": "USGS public domain",
+      "attribution": "U.S. Geological Survey Earthquake Hazards Program",
+      "acquired_at": "2000-01-01 → present",
+      "retrieved_at": "2026-12-21",
+      "resolution": "Event hypocentres",
+      "data_kind": "observed",
+      "coverage": "Nationwide seismicity + 200 km buffer",
+      "used_in": [
+        "hazards",
+        "national seismic model"
+      ],
+      "cached": true,
+      "status": "cached",
+      "note": "Real catalog driving the smoothed-seismicity term of the seismic hazard model."
+    },
+    {
+      "id": "firms-viirs-fires",
+      "name": "NASA FIRMS VIIRS active fire detections — South Asia 7-day",
+      "provider": "NASA FIRMS (LANCE)",
+      "source_url": "https://firms.modaps.eosdis.nasa.gov/",
+      "license": "NASA open data",
+      "attribution": "NASA FIRMS / LANCE / VIIRS",
+      "acquired_at": "7 days before 2026-12-21",
+      "retrieved_at": "2026-12-21",
+      "resolution": "375 m footprint",
+      "data_kind": "observed",
+      "coverage": "Myanmar box (91.5–102.5 °E, 9–29.5 °N)",
+      "used_in": [
+        "hazards",
+        "national wildfire model"
+      ],
+      "cached": true,
+      "status": "cached",
+      "note": "Live fire detections added to the wildfire risk model when available."
+    },
+    {
+      "id": "sountkyi-national-params",
+      "name": "SountKyi regional parameter set (agriculture & hazard geography)",
+      "provider": "SountKyi",
+      "source_url": "scripts/data/national_params.py",
+      "license": "Project original",
+      "attribution": "SountKyi",
+      "acquired_at": "2026-12-21",
+      "retrieved_at": "2026-12-21",
+      "resolution": "Per region / district",
+      "data_kind": "derived",
+      "coverage": "Nationwide — 14 regions",
+      "used_in": [
+        "all national models"
+      ],
+      "cached": true,
+      "status": "cached",
+      "note": "Cropland shares, crop calendars, flood-prone fractions, slope classes, coastal exposure and fire-prone cover per region."
+    },
+    {
+      "id": "wfp-food-prices",
+      "name": "WFP Food Prices for Myanmar — retail market series (HDX)",
+      "provider": "WFP - World Food Programme (via Humanitarian Data Exchange, UN OCHA)",
+      "source_url": "https://data.humdata.org/dataset/wfp-food-prices-for-myanmar",
+      "license": "Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)",
+      "attribution": "WFP Price Database via UN OCHA HDX",
+      "acquired_at": "2023-10 → 2026-10",
+      "retrieved_at": "2026-12-21",
+      "resolution": "Monthly, per market",
+      "data_kind": "observed",
+      "coverage": "Nationwide markets by state/region",
+      "used_in": [
+        "farmer-prices",
+        "crop recommendations price bonus",
+        "farmer advisor"
+      ],
+      "cached": true,
+      "status": "cached",
+      "note": "Retail prices normalized to MMK/tonne; trend + supply-adjusted outlook in farmer mode."
+    }
+  ],
+  "regions_index": [
+    {
+      "id": "ayeyarwady",
+      "name": "Ayeyarwady",
+      "name_my": "ဧရာဝတီ",
+      "label": [
+        95.1442,
+        17.1084
+      ]
+    },
+    {
+      "id": "bago",
+      "name": "Bago",
+      "name_my": "ပဲခူး",
+      "label": [
+        96.2938,
+        18.1589
+      ]
+    },
+    {
+      "id": "chin",
+      "name": "Chin",
+      "name_my": "ချင်း",
+      "label": [
+        93.6032,
+        22.3711
+      ]
+    },
+    {
+      "id": "kachin",
+      "name": "Kachin",
+      "name_my": "ကချင်",
+      "label": [
+        97.371,
+        26.09
+      ]
+    },
+    {
+      "id": "kayah",
+      "name": "Kayah",
+      "name_my": "ကယား",
+      "label": [
+        97.3233,
+        19.2435
+      ]
+    },
+    {
+      "id": "kayin",
+      "name": "Kayin",
+      "name_my": "ကရင်",
+      "label": [
+        97.7907,
+        17.363
+      ]
+    },
+    {
+      "id": "magway",
+      "name": "Magway",
+      "name_my": "မကွေး",
+      "label": [
+        94.5429,
+        20.7998
+      ]
+    },
+    {
+      "id": "mandalay",
+      "name": "Mandalay",
+      "name_my": "မန္တလေး",
+      "label": [
+        95.8391,
+        21.55
+      ]
+    },
+    {
+      "id": "mon",
+      "name": "Mon",
+      "name_my": "မွန်",
+      "label": [
+        97.7924,
+        15.7229
+      ]
+    },
+    {
+      "id": "rakhine",
+      "name": "Rakhine",
+      "name_my": "ရခိုင်",
+      "label": [
+        94.1006,
+        19.4082
+      ]
+    },
+    {
+      "id": "sagaing",
+      "name": "Sagaing",
+      "name_my": "စစ်ကိုင်း",
+      "label": [
+        95.4753,
+        24.4741
+      ]
+    },
+    {
+      "id": "shan",
+      "name": "Shan",
+      "name_my": "ရှမ်း",
+      "label": [
+        98.3781,
+        21.7289
+      ]
+    },
+    {
+      "id": "tanintharyi",
+      "name": "Tanintharyi",
+      "name_my": "တနင်္သာရီ",
+      "label": [
+        99.0647,
+        12.5397
+      ]
+    },
+    {
+      "id": "yangon",
+      "name": "Yangon",
+      "name_my": "ရန်ကုန်",
+      "label": [
+        96.1129,
+        17.0581
+      ]
+    }
+  ],
+  "notes": [
+    "All datasets are bundled locally as analysis-ready assets; raw archives stay in the pipeline cache and are not redistributed.",
+    "Context reports (UN OCHA, World Bank) are cited as links only and not redistributed."
+  ]
+}

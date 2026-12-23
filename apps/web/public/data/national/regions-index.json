@@ -1,0 +1,131 @@
+{
+  "generated_at": "2026-12-20",
+  "regions": [
+    {
+      "id": "ayeyarwady",
+      "name": "Ayeyarwady",
+      "name_my": "ဧရာဝတီ",
+      "label": [
+        95.1442,
+        17.1084
+      ]
+    },
+    {
+      "id": "bago",
+      "name": "Bago",
+      "name_my": "ပဲခူး",
+      "label": [
+        96.2938,
+        18.1589
+      ]
+    },
+    {
+      "id": "chin",
+      "name": "Chin",
+      "name_my": "ချင်း",
+      "label": [
+        93.6032,
+        22.3711
+      ]
+    },
+    {
+      "id": "kachin",
+      "name": "Kachin",
+      "name_my": "ကချင်",
+      "label": [
+        97.371,
+        26.09
+      ]
+    },
+    {
+      "id": "kayah",
+      "name": "Kayah",
+      "name_my": "ကယား",
+      "label": [
+        97.3233,
+        19.2435
+      ]
+    },
+    {
+      "id": "kayin",
+      "name": "Kayin",
+      "name_my": "ကရင်",
+      "label": [
+        97.7907,
+        17.363
+      ]
+    },
+    {
+      "id": "magway",
+      "name": "Magway",
+      "name_my": "မကွေး",
+      "label": [
+        94.5429,
+        20.7998
+      ]
+    },
+    {
+      "id": "mandalay",
+      "name": "Mandalay",
+      "name_my": "မန္တလေး",
+      "label": [
+        95.8391,
+        21.55
+      ]
+    },
+    {
+      "id": "mon",
+      "name": "Mon",
+      "name_my": "မွန်",
+      "label": [
+        97.7924,
+        15.7229
+      ]
+    },
+    {
+      "id": "rakhine",
+      "name": "Rakhine",
+      "name_my": "ရခိုင်",
+      "label": [
+        94.1006,
+        19.4082
+      ]
+    },
+    {
+      "id": "sagaing",
+      "name": "Sagaing",
+      "name_my": "စစ်ကိုင်း",
+      "label": [
+        95.4753,
+        24.4741
+      ]
+    },
+    {
+      "id": "shan",
+      "name": "Shan",
+      "name_my": "ရှမ်း",
+      "label": [
+        98.3781,
+        21.7289
+      ]
+    },
+    {
+      "id": "tanintharyi",
+      "name": "Tanintharyi",
+      "name_my": "တနင်္သာရီ",
+      "label": [
+        99.0647,
+        12.5397
+      ]
+    },
+    {
+      "id": "yangon",
+      "name": "Yangon",
+      "name_my": "ရန်ကုန်",
+      "label": [
+        96.1129,
+        17.0581
+      ]
+    }
+  ]
+}

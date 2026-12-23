@@ -1,0 +1,481 @@
+/* NASA context dashboard: clear metric hierarchy, chart-first comparison, and actionable soil screening. */
+.farm-process .climate-card {
+  margin-top: 20px;
+  padding: clamp(18px, 2.4vw, 30px);
+  border-radius: 24px;
+  background: linear-gradient(
+    145deg,
+    var(--card),
+    color-mix(in oklab, var(--secondary) 22%, var(--card))
+  );
+  box-shadow: 0 18px 42px -34px color-mix(in oklab, var(--primary) 48%, transparent);
+}
+.farm-process .climate-head {
+  margin-bottom: 20px;
+  align-items: center;
+}
+.farm-process .climate-icon {
+  border-radius: 14px;
+  background: color-mix(in oklab, var(--primary) 12%, var(--card));
+  color: var(--primary);
+  box-shadow: none;
+}
+.farm-process .climate-head .eyebrow {
+  font-size: 11px;
+  letter-spacing: 0.08em;
+}
+.farm-process .climate-head h2 {
+  font-size: clamp(18px, 2vw, 24px);
+  line-height: 1.35;
+}
+.farm-process .status-badge {
+  border-radius: 999px;
+  padding: 7px 12px;
+}
+.farm-process .climate-grid {
+  grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.32fr);
+  gap: 16px;
+  align-items: stretch;
+}
+.farm-process .climate-metrics {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.farm-process .climate-metric {
+  min-height: 290px;
+  padding: clamp(16px, 1.8vw, 24px);
+  border-radius: 20px;
+  gap: 10px;
+}
+.farm-process .climate-metric--rain {
+  background: linear-gradient(
+    160deg,
+    color-mix(in oklab, var(--secondary) 45%, var(--card)),
+    color-mix(in oklab, var(--primary) 8%, var(--card))
+  );
+}
+.farm-process .climate-metric--temp {
+  background: linear-gradient(
+    160deg,
+    color-mix(in oklab, var(--hazard) 14%, var(--card)),
+    color-mix(in oklab, var(--hazard) 6%, var(--card))
+  );
+}
+.farm-process .metric-topline {
+  color: var(--foreground);
+  font-size: 14px;
+  line-height: 1.45;
+}
+.farm-process .metric-topline svg {
+  width: 21px;
+  height: 21px;
+  padding: 3px;
+  box-sizing: content-box;
+  border-radius: 9px;
+  background: color-mix(in oklab, var(--primary) 12%, transparent);
+}
+.farm-process .climate-metric--temp .metric-topline svg {
+  background: color-mix(in oklab, var(--hazard) 16%, transparent);
+  color: var(--hazard-strong);
+}
+.farm-process .climate-metric .metric-value {
+  margin-top: 8px;
+  font-size: clamp(36px, 4vw, 54px);
+}
+.farm-process .metric-sub {
+  padding-top: 10px;
+  border-top: 1px solid color-mix(in oklab, var(--border) 72%, transparent);
+  font-size: 13px;
+}
+.farm-process .metric-anomaly {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: auto;
+  padding: 11px 12px;
+  border-radius: 14px;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.farm-process .metric-anomaly svg {
+  flex: none;
+  margin-top: 1px;
+}
+.farm-process .metric-anomaly.is-below {
+  background: color-mix(in oklab, var(--water) 11%, var(--card));
+  color: var(--water);
+}
+.farm-process .metric-anomaly.is-above {
+  background: color-mix(in oklab, var(--hazard) 14%, var(--card));
+  color: var(--hazard-strong);
+}
+.farm-process .climate-metric--rain .metric-anomaly.is-above {
+  background: color-mix(in oklab, var(--water) 14%, var(--card));
+  color: var(--water);
+}
+.farm-process .climate-chart-panel {
+  min-height: 100%;
+  padding: 18px 20px 10px;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  background: color-mix(in oklab, var(--card) 88%, var(--secondary));
+}
+.farm-process .chart-heading h3 {
+  color: var(--foreground);
+  font-size: 15px;
+  font-weight: 700;
+}
+.farm-process .chart-heading .fine-print {
+  max-width: 210px;
+  font-size: 11px;
+}
+.farm-process .rain-chart-legend {
+  gap: 18px;
+  padding-top: 8px;
+  font-size: 11px;
+}
+.farm-process .rain-chart-legend i {
+  width: 11px;
+  height: 11px;
+}
+.farm-process .legend-recent {
+  background: var(--primary);
+}
+.farm-process .legend-historic {
+  background: color-mix(in oklab, var(--primary) 15%, var(--card));
+  border: 0;
+}
+.farm-process .chart-axis-label {
+  font-size: 10px;
+}
+.farm-process .chart-month-label {
+  font-size: 12px;
+}
+.farm-process .chart-data {
+  margin-top: 0;
+}
+.farm-process .chart-data summary {
+  color: var(--primary);
+  font-size: 12px;
+}
+.farm-process .climate-source-row {
+  gap: 8px 16px;
+}
+.farm-process .source-chip {
+  background: transparent;
+  font-size: 11px;
+}
+
+.farm-process .soil-card {
+  position: relative;
+  overflow: hidden;
+  margin: 20px 0 28px;
+  padding: clamp(18px, 2.4vw, 30px);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  background: linear-gradient(
+    145deg,
+    var(--card) 48%,
+    color-mix(in oklab, var(--secondary) 30%, var(--card))
+  );
+  box-shadow: 0 18px 42px -34px color-mix(in oklab, var(--primary) 42%, transparent);
+}
+.farm-process .soil-card__head {
+  margin-bottom: 15px;
+}
+.farm-process .soil-card__title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+.farm-process .soil-card__icon {
+  width: 42px;
+  height: 42px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  color: var(--primary);
+  background: color-mix(in oklab, var(--primary) 11%, var(--card));
+}
+.farm-process .soil-card__head h2 {
+  font-size: clamp(20px, 2.2vw, 26px);
+  line-height: 1.25;
+}
+.farm-process .soil-card__title p {
+  margin-top: 3px;
+  color: var(--muted-foreground);
+  font-size: 12px;
+}
+.farm-process .soil-card__refresh {
+  min-height: 42px;
+  padding-inline: 14px;
+  border-radius: 999px;
+  background: var(--card);
+}
+.farm-process .soil-card__note {
+  margin: 0 0 16px;
+  padding: 10px 13px;
+  border: 1px solid color-mix(in oklab, var(--border) 70%, transparent);
+  border-radius: 12px;
+  background: color-mix(in oklab, var(--panel-3) 70%, var(--card));
+  color: var(--muted-foreground);
+  font-size: 12px;
+  line-height: 1.55;
+}
+.farm-process .soil-card__grid {
+  gap: 12px;
+}
+.farm-process .soil-stat {
+  min-height: 112px;
+  justify-content: space-between;
+  padding: 16px;
+  border: 1px solid transparent;
+  border-radius: 18px;
+  background: color-mix(in oklab, var(--secondary) 55%, var(--card));
+}
+.farm-process .soil-stat--surface,
+.farm-process .soil-stat--root {
+  background: linear-gradient(
+    145deg,
+    color-mix(in oklab, var(--secondary) 60%, var(--card)),
+    color-mix(in oklab, var(--primary) 9%, var(--card))
+  );
+}
+.farm-process .soil-stat--trend {
+  background: linear-gradient(
+    145deg,
+    color-mix(in oklab, var(--primary) 8%, var(--card)),
+    color-mix(in oklab, var(--secondary) 48%, var(--card))
+  );
+}
+.farm-process .soil-stat--risk {
+  background: linear-gradient(
+    145deg,
+    color-mix(in oklab, var(--soft-sky) 50%, var(--card)),
+    color-mix(in oklab, var(--secondary) 48%, var(--card))
+  );
+}
+.farm-process .soil-stat span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted-foreground);
+  font-size: 12px;
+  line-height: 1.4;
+}
+.farm-process .soil-stat span svg {
+  flex: none;
+  color: var(--primary);
+}
+.farm-process .soil-stat--risk span svg {
+  color: var(--water);
+}
+.farm-process .soil-stat strong {
+  color: var(--primary);
+  font-size: clamp(23px, 2.5vw, 31px);
+  line-height: 1.2;
+}
+.farm-process .soil-stat--trend strong,
+.farm-process .soil-stat--risk strong {
+  font-size: clamp(20px, 2.2vw, 27px);
+}
+.farm-process .soil-stat--high {
+  background: color-mix(in oklab, var(--critical) 14%, var(--card));
+}
+.farm-process .soil-stat--moderate {
+  background: color-mix(in oklab, var(--hazard) 14%, var(--card));
+}
+.farm-process .soil-stat--high strong {
+  color: var(--critical-strong);
+}
+.farm-process .soil-stat--moderate strong {
+  color: var(--hazard-strong);
+}
+.farm-process .soil-card__muted {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 13px 2px 0;
+  font-size: 12px;
+  line-height: 1.55;
+}
+.farm-process .soil-card__muted svg {
+  flex: none;
+  margin-top: 2px;
+  color: var(--muted-foreground);
+}
+.farm-process .soil-card__advice {
+  margin-top: 16px;
+  padding: 15px 17px;
+  border: 1px solid color-mix(in oklab, var(--primary) 11%, var(--border));
+  border-radius: 16px;
+  background: color-mix(in oklab, var(--secondary) 54%, var(--card));
+}
+.farm-process .soil-card__advice h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+  color: var(--foreground);
+  font-size: 15px;
+}
+.farm-process .soil-card__advice h3 svg {
+  color: var(--primary);
+}
+.farm-process .soil-card__advice ul {
+  list-style: none;
+  padding: 0;
+  gap: 7px;
+  font-size: 13px;
+  line-height: 1.55;
+}
+.farm-process .soil-card__advice li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+.farm-process .soil-card__advice li svg {
+  flex: none;
+  margin-top: 2px;
+  color: var(--primary);
+}
+.farm-process .soil-card__source {
+  margin-top: 14px;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.farm-process .soil-card__message {
+  margin-block: 12px;
+  padding: 16px;
+  border-radius: 14px;
+  background: color-mix(in oklab, var(--secondary) 50%, var(--card));
+  color: var(--muted-foreground);
+  font-size: 14px;
+}
+.farm-process .soil-card__message--error {
+  color: var(--critical-strong);
+  background: var(--critical-soft);
+  border: 1px solid color-mix(in oklab, var(--critical) 35%, transparent);
+}
+
+@media (max-width: 1050px) {
+  .farm-process .climate-grid {
+    grid-template-columns: 1fr;
+  }
+  .farm-process .climate-metric {
+    min-height: 245px;
+  }
+  .farm-process .climate-chart-panel {
+    min-height: auto;
+  }
+}
+@media (max-width: 700px) {
+  .farm-process .climate-card,
+  .farm-process .soil-card {
+    padding: 18px 15px;
+    border-radius: 19px;
+  }
+  .farm-process .climate-head {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .farm-process .climate-head-actions {
+    justify-content: flex-end;
+  }
+  .farm-process .climate-refresh {
+    white-space: nowrap;
+  }
+  .farm-process .climate-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .farm-process .climate-metric {
+    display: flex;
+    min-height: 230px;
+    padding: 15px 12px;
+  }
+  .farm-process .climate-metric .metric-value {
+    margin-top: 4px;
+    font-size: 34px;
+  }
+  .farm-process .metric-topline {
+    font-size: 12px;
+  }
+  .farm-process .metric-sub {
+    font-size: 11px;
+  }
+  .farm-process .metric-anomaly {
+    padding: 9px;
+    font-size: 11px;
+  }
+  .farm-process .climate-chart-panel {
+    padding: 14px 12px 8px;
+  }
+  .farm-process .chart-heading {
+    flex-direction: column;
+    gap: 4px;
+  }
+  .farm-process .chart-heading .fine-print {
+    max-width: none;
+    text-align: left;
+  }
+  .farm-process .soil-card__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .farm-process .soil-card__head {
+    align-items: flex-start;
+  }
+}
+@media (max-width: 460px) {
+  .farm-process .climate-head {
+    flex-direction: column;
+  }
+  .farm-process .climate-head-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .farm-process .climate-metrics {
+    grid-template-columns: 1fr;
+  }
+  .farm-process .climate-metric {
+    min-height: 0;
+  }
+  .farm-process .soil-card__head {
+    flex-direction: column;
+  }
+  .farm-process .soil-card__refresh {
+    align-self: flex-start;
+  }
+  .farm-process .soil-card__grid {
+    grid-template-columns: 1fr;
+  }
+}
+.farm-process .rotation-card .rotation-more {
+  border-top: 1px solid var(--border);
+  padding-top: 10px;
+  display: grid;
+  gap: 12px;
+}
+.farm-process .rotation-card .rotation-more > summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--primary);
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 0;
+}
+.farm-process .rotation-card .rotation-more > summary::-webkit-details-marker {
+  display: none;
+}
+.farm-process .rotation-card .rotation-more > summary::after {
+  content: "+";
+  font-size: 1.2rem;
+}
+.farm-process .rotation-card .rotation-more[open] > summary::after {
+  content: "\2212";
+}
+

@@ -1,0 +1,46 @@
+node_modules/
+.next/
+out/
+build/
+dist/
+coverage/
+
+# local env & secrets
+.env
+.env.local
+.env.*.local
+
+# python
+__pycache__/
+*.pyc
+.venv/
+services/api/.venv/
+*.egg-info/
+.pytest_cache/
+
+# data caches (large raw downloads stay out of the repo; curated assets live in apps/web/public/data)
+data/cache/
+data/raw/
+ml/checkpoints/*.pt.tmp
+
+# local runtime state
+data/jobs.db
+data/jobs.db-*
+
+# local QA browser profile
+.browser-check/
+
+# showcase working files (large intermediates, virtualenvs, frames); final videos live in showcase/
+showcase/work/
+
+# os / editor
+.DS_Store
+Thumbs.db
+*.log
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# next
+next-env.d.ts
+*.tsbuildinfo

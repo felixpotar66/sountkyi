@@ -1,0 +1,22 @@
+/* Field-notebook crop grid: 3 -> 2 columns on small phones, 1 below 360px,
+   with min-width / wrapping safeguards for long crop names. */
+@media (max-width: 480px) {
+  .farm-process .field-notebook .crop-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .farm-process .field-notebook .crop-grid > * {
+    min-width: 0;
+  }
+  .farm-process .field-notebook .crop-card-body,
+  .farm-process .field-notebook .crop-card-body strong,
+  .farm-process .field-notebook .crop-card-body > span {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+}
+@media (max-width: 359px) {
+  .farm-process .field-notebook .crop-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
