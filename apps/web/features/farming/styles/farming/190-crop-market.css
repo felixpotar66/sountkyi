@@ -92,12 +92,6 @@
   border-radius: 6px;
   font-size: 15px;
 }
-.farm-process .crop-market .market-price-notice {
-  padding: 12px 14px;
-  background: var(--market-gold-soft);
-  color: var(--market-gold);
-  border-left: 3px solid var(--market-gold);
-}
 .farm-process .crop-market .market-stats > article {
   border-radius: 8px;
   border-top: 3px solid var(--primary);

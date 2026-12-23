@@ -26,14 +26,7 @@ const STRINGS = {
   selectedMarket: { en: "Selected market", my: "ရွေးထားသောစျေးကွက်" },
   priceOutlook: { en: "Price outlook", my: "ဈေးနှုန်းခန့်မှန်းချက်" },
   next12Months: { en: "next 12 months", my: "လာမည့် ၁၂ လ" },
-  noticeReal: {
-    en: "Historical series uses WFP monthly retail observations; the 12-month forward curve uses the validated seasonal model with an 80% uncertainty band.",
-    my: "ယခင်မှတ်တမ်းသည် WFP လစဉ် လက်လီဈေး ဖြစ်ပြီး လာမည့် ၁၂ လ ခန့်မှန်းချက်သည် ၈၀% အပိုင်းအခြားပါရှိသော ရာသီမော်ဒယ် ဖြစ်သည်။",
-  },
-  noticeEstimate: {
-    en: "12-month projection computed by the SountKyi regional seasonal baseline model (calibrated to historical harvest cycles).",
-    my: "လာမည့် ၁၂ လ ခန့်မှန်းချက်ကို SountKyi ဒေသဆိုင်ရာ ရာသီမော်ဒယ် (ရိတ်သိမ်းချိန် သံသရာနှင့် ချိန်ညှိထားချက်) ဖြင့် တွက်ချက်ထားသည်။",
-  },
+
   historicalReferencePrice: {
     en: "Historical reference price",
     my: "ယခင်ကိုးကားဈေး",

@@ -703,11 +703,6 @@
 }
 
 /* Crop prices: distinct danger/warning/positive colors + single select arrow. */
-.farm-process .crop-market .market-price-notice {
-  color: var(--hazard-strong);
-  background: var(--hazard-soft);
-  border-left-color: var(--hazard);
-}
 .farm-process .crop-market .market-crop-shortcuts {
   grid-template-columns: repeat(5, minmax(0, 1fr));
 }

@@ -7,13 +7,6 @@ import { Button } from "@/features/farming/ui/button";
 import { useApp } from "@/features/farming/lib/AppContext";
 import { useSearchParams } from "@/features/farming/navigation";
 import { atlasIds } from "@/lib/data/places";
-import {
-  Bean,
-  Droplet,
-  Flame,
-  Sprout as RiceIcon,
-  Sun,
-} from "lucide-react";
 const greenGramPicture = "/data/farmer/img/green-gram.jpg";
 import { ChartCard } from "../components/charts/ChartCard";
 import { StatCard } from "../components/StatCard";
@@ -54,16 +47,13 @@ const PriceTrendChart = dynamic(
   },
 );
 
-const QUICK_CROPS = [
-  { id: "rice", name: "Rice", icon: RiceIcon, color: "var(--agri-strong)", bg: "var(--agri-soft)" },
+const QUICK_CROPS: Array<{ id: CropId; name: string; picture: string }> = [
+  { id: "rice", name: "Rice", picture: "/data/farmer/img/paddy.jpg" },
   { id: "pulses", name: "Pulses", picture: greenGramPicture },
-  { id: "onion", name: "Onion", icon: Sun, color: "var(--hazard-strong)", bg: "var(--hazard-soft)" },
-  { id: "tomato", name: "Tomato", icon: Flame, color: "var(--critical-strong)", bg: "var(--critical-soft)" },
-  { id: "palmOil", name: "Palm oil", icon: Droplet, color: "var(--water)", bg: "var(--water-soft)" },
-] satisfies Array<
-  | { id: CropId; name: string; picture: string; icon?: undefined; color?: undefined; bg?: undefined }
-  | { id: CropId; name: string; icon: typeof Bean; color: string; bg: string; picture?: undefined }
->;
+  { id: "onion", name: "Onion", picture: "/data/farmer/img/onion.jpg" },
+  { id: "tomato", name: "Tomato", picture: "/data/farmer/img/tomato.jpg" },
+  { id: "palmOil", name: "Palm oil", picture: "/data/farmer/img/palm-oil.jpg" },
+];
 
 const FARM_CROP_TO_PRICE_CROP: Record<string, CropId> = {
   sesame: "sesame",
@@ -269,43 +259,30 @@ export function CropPricePage() {
         </div>
 
         <div className="market-crop-shortcuts" aria-label={t("popularCrops")}>
-          {QUICK_CROPS.map((crop) => {
-            const Icon = crop.icon;
-            return (
-              <Button
-                key={crop.id}
-                variant="outline"
-                className="market-crop-choice"
-                aria-pressed={cropId === crop.id}
-                onClick={() => {
-                  setTouchedFilters(true);
-                  setCropId(crop.id);
-                }}
-              >
-                {crop.picture ? (
-                  <Image src={crop.picture} alt="" width={56} height={56} sizes="56px" />
-                ) : Icon ? (
-                  <span
-                    className="grid size-12 shrink-0 place-items-center rounded-md border border-line"
-                    style={{ background: crop.bg, color: crop.color }}
-                    aria-hidden="true"
-                  >
-                    <Icon className="size-6" />
-                  </span>
-                ) : null}
-                <span className="min-w-0">
-                  <span className="block font-semibold leading-tight">
-                    {cropLabel(crop.id, crop.name)}
-                  </span>
-                  <span className="mt-1 inline-flex items-center gap-1 rounded-full bg-agri-soft px-1.5 py-0.5 text-[10px] font-semibold text-agri-strong">
-                    <span className="size-1.5 rounded-full bg-agri-strong" aria-hidden="true" />
-                    {t("wfpLiveBadge")}
-                  </span>
+          {QUICK_CROPS.map((crop) => (
+            <Button
+              key={crop.id}
+              variant="outline"
+              className="market-crop-choice"
+              aria-pressed={cropId === crop.id}
+              onClick={() => {
+                setTouchedFilters(true);
+                setCropId(crop.id);
+              }}
+            >
+              <Image src={crop.picture} alt="" width={56} height={56} sizes="56px" />
+              <span className="min-w-0">
+                <span className="block font-semibold leading-tight">
+                  {cropLabel(crop.id, crop.name)}
                 </span>
-                {cropId === crop.id ? <Check className="market-crop-check" /> : null}
-              </Button>
-            );
-          })}
+                <span className="mt-1 inline-flex items-center gap-1 rounded-full bg-agri-soft px-1.5 py-0.5 text-[10px] font-semibold text-agri-strong">
+                  <span className="size-1.5 rounded-full bg-agri-strong" aria-hidden="true" />
+                  {t("wfpLiveBadge")}
+                </span>
+              </span>
+              {cropId === crop.id ? <Check className="market-crop-check" /> : null}
+            </Button>
+          ))}
         </div>
 
         <div className="mt-4 grid gap-4 sm:grid-cols-3">
@@ -411,14 +388,6 @@ export function CropPricePage() {
           </p>
         </div>
 
-        <p className="market-price-notice mt-3 flex items-start gap-2 text-sm leading-6 text-muted-foreground">
-          <Info className="mt-1 size-4 shrink-0" />
-          {isRealData
-            ? isMy
-              ? `${t("noticeReal")} (${forecast.referenceMonthLabel})`
-              : `Reference prices are historical retail observations (${forecast.referenceMonthLabel}), not today’s farm-gate prices. Forecasts are estimates.`
-            : t("noticeEstimate")}
-        </p>
         <div className="market-stats mt-4 grid gap-4 sm:grid-cols-2 2xl:grid-cols-4">
           <StatCard
             icon={CircleDollarSign}
