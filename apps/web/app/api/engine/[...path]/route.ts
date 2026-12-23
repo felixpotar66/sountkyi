@@ -2,12 +2,12 @@ import { NextRequest, NextResponse } from "next/server";
 
 export const dynamic = "force-dynamic";
 
-const BASE = process.env.SOUNTKYI_API_URL || "http://127.0.0.1:8787";
-
 /** Optional same-origin proxy for synchronous EarthNet inference and metadata. */
 async function proxy(req: NextRequest, ctx: { params: Promise<{ path: string[] }> }) {
   const { path } = await ctx.params;
-  const target = `${BASE}/api/v1/${path.join("/")}${req.nextUrl.search}`;
+  // Read at request time: service bindings inject SOUNTKYI_API_URL in the function runtime.
+  const base = (process.env.SOUNTKYI_API_URL || "http://127.0.0.1:8787").replace(/\/+$/, "");
+  const target = `${base}/api/v1/${path.map(encodeURIComponent).join("/")}${req.nextUrl.search}`;
   try {
     const headers: Record<string, string> = {
       accept: req.headers.get("accept") ?? "*/*",

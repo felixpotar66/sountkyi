@@ -2,19 +2,18 @@
 from __future__ import annotations
 
 import os
-import sys
-from pathlib import Path
 
 from dotenv import load_dotenv
 
-ROOT = Path(__file__).resolve().parents[3]
-API_DIR = Path(__file__).resolve().parents[1]
+from . import API_DIR, DATA_DIR, REPO_ROOT
+
+ROOT = REPO_ROOT
 
 load_dotenv(API_DIR / ".env")
 load_dotenv(ROOT / ".env.local")
 load_dotenv(ROOT / ".env")
 
-PUBLIC_DATA = ROOT / "apps" / "web" / "public" / "data"
+PUBLIC_DATA = DATA_DIR
 MODELS_JSON = PUBLIC_DATA / "models.json"
 EARTHNET_ARTIFACT = PUBLIC_DATA / "earthnet.json"
 INVESTIGATIONS = PUBLIC_DATA / "investigations.json"
@@ -26,11 +25,6 @@ CORS_ORIGINS = [
     ).split(",")
     if origin.strip()
 ]
-
-for path in (ROOT / "ml", ROOT / "scripts" / "data"):
-    value = str(path)
-    if value not in sys.path:
-        sys.path.insert(0, value)
 
 try:
     import certifi

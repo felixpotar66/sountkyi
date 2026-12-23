@@ -34,6 +34,17 @@ DEEPSEEK_API_KEY=…
 
 Do not expose the key in client code or commit environment files. `SOUNTKYI_API_URL`, `SOUNTKYI_API_PORT`, `SOUNTKYI_WEB_PORT` and `SOUNTKYI_CORS_ORIGINS` are optional service settings.
 
+For a fresh local Python environment with model-training and geospatial extras, install `services/api/requirements-dev.txt`; `services/api/requirements.txt` holds only the lightweight NumPy runtime dependencies used on Vercel.
+
+## Deploying to Vercel (Services)
+
+`vercel.json` at the repository root defines two services (keep Vercel's **Root Directory** at the repository root and select the Services framework preset):
+
+- `web` (`apps/web`, Next.js): public catch-all `/(.*)`. Declares a service binding to `api` that injects `SOUNTKYI_API_URL` at runtime — do **not** set `SOUNTKYI_API_URL` manually in project environment variables.
+- `api` (`services/api`, FastAPI, entrypoint `app.main:app`): runs `python prepare_vercel.py` at build time to bundle `ml/earthnet.py` and its three JSON data artifacts, since Vercel only bundles files inside the service root. Its `/api/v1/*` endpoints are exposed publicly via a `/api/v1/(.*)` rewrite, while all other `/api/*` paths stay on Next.js route handlers. Browser calls reach FastAPI through the existing same-origin `/api/engine/*` proxy and `/api/system` probe using the private binding.
+
+Set `DEEPSEEK_API_KEY` in Vercel Project Settings → Environment Variables (Production and Preview) for AI chat. Run services together locally with `vercel dev` (on Windows, Developer Mode or symlink privileges are needed for the Vercel CLI builder cache).
+
 ## Workspaces
 
 | Route | Experience |

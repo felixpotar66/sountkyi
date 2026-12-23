@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import os
 from functools import lru_cache
 from pathlib import Path
 from typing import Any, Iterable
@@ -9,7 +10,10 @@ from typing import Any, Iterable
 import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
-ARTIFACT_PATH = ROOT / "apps" / "web" / "public" / "data" / "earthnet.json"
+ARTIFACT_PATH = Path(
+    os.environ.get("SOUNTKYI_EARTHNET_ARTIFACT")
+    or ROOT / "apps" / "web" / "public" / "data" / "earthnet.json"
+)
 MODEL_ID = "sountkyi-earthnet-v1"
 MODEL_NAME = "SountKyi EarthNet v1"
 FEATURE_SPECS = [

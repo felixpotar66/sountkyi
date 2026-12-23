@@ -1,14 +1,11 @@
-# SountKyi local model service — Python 3.11+ (tested on 3.13)
-# Install:  python -m venv .venv && .venv/bin/pip install -r requirements.txt
+# SountKyi EarthNet API runtime dependencies (NumPy inference only).
+# Heavy training/geospatial packages are in requirements-dev.txt so Vercel's
+# Python function bundle stays small. Python 3.12+.
 fastapi>=0.115
 uvicorn[standard]>=0.30
 pydantic>=2.7
 python-dotenv>=1.0
+httpx>=0.27
 requests>=2.32
 certifi>=2024.2
 numpy>=1.26,<3
-scipy>=1.11
-pillow>=10
-rasterio>=1.3
-pyproj>=3.6
-torch>=2.3

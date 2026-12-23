@@ -7,7 +7,7 @@ export const dynamic = "force-dynamic";
  * "cached" means the bundled EarthNet predictions and local TypeScript inference are available.
  */
 export async function GET() {
-  const base = process.env.SOUNTKYI_API_URL || "http://127.0.0.1:8787";
+  const base = (process.env.SOUNTKYI_API_URL || "http://127.0.0.1:8787").replace(/\/+$/, "");
   const ai_configured = Boolean(process.env.DEEPSEEK_API_KEY?.trim());
   try {
     const ctrl = new AbortController();

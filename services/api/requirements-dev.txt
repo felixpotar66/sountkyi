@@ -1,0 +1,8 @@
+# Local development, tests and model-training extras (not installed on Vercel).
+-r requirements.txt
+pytest>=8
+scipy>=1.11
+pillow>=10
+rasterio>=1.3
+pyproj>=3.6
+torch>=2.3
