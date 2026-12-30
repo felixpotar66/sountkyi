@@ -1,4 +1,5 @@
 import { OfflineShell } from "@/components/providers/OfflineShell";
+import { Analytics } from "@vercel/analytics/next";
 import type { Metadata, Viewport } from "next";
 import { IBM_Plex_Mono, Inter, Noto_Sans_Myanmar } from "next/font/google";
 import "maplibre-gl/dist/maplibre-gl.css";
@@ -58,7 +59,11 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       <head>
         <script dangerouslySetInnerHTML={{ __html: prefsScript }} />
       </head>
-      <body><OfflineShell/>{children}</body>
+      <body>
+        <OfflineShell/>
+        {children}
+        <Analytics />
+      </body>
     </html>
   );
 }
